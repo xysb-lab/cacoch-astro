@@ -1,0 +1,42 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+import Badge from '../../../components/Badge.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="NYAM OHLCV Analysis Program"
+  description="NYAM OHLCV 分析程式 — Databento 資料管線、清洗、特徵工程"
+  status="待看稿"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="NYAM OHLCV Analysis Program"
+    description="NYAM OHLCV 資料分析程式 — Databento 管線、清洗自動化、特徵工程"
+    eyebrow="HITL 提案"
+    status="待看稿"
+  />
+
+  <SectionLabel label="Pipeline" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Data" title="Databento OHLCV" description="NQ 1m 歷史資料，520K rows" status="運作中" date="2020-2026" />
+    <Card eyebrow="Cleaning" title="fswatch Daemon" description="新資料自動清洗、去重、校驗" status="運作中" />
+    <Card eyebrow="Features" title="Technical Indicators" description="ATR, RSI, ADX, VWAP, ICT" status="運作中" />
+    <Card eyebrow="Store" title="SQLite + Parquet" description="SQLite 查詢 + Parquet 分析" status="運作中" />
+  </div>
+
+  <SectionLabel label="Tech Stack" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="clay">Databento</Tag>
+    <Tag tone="cactus">SQLite</Tag>
+    <Tag>pandas</Tag>
+    <Tag tone="cactus">numpy</Tag>
+    <Badge tone="official">production</Badge>
+  </div>
+
+</ProposalLayout>

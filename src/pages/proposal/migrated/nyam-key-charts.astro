@@ -1,0 +1,38 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import Card from '../../../components/Card.astro';
+import KPICard from '../../../components/KPICard.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="NYAM Key Charts"
+  description="NYAM 關鍵圖表 — OHLCV 視覺化、volatility brackets、session analysis"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="NYAM Key Charts"
+    description="NYAM 關鍵圖表 — OHLCV 視覺化、volatility brackets、session analysis"
+    eyebrow="CacoCh 儀表板"
+    status="已完成"
+  />
+
+  <KPICard items={[
+    { label: 'Data Rows', value: '520K', trend: 'flat' },
+    { label: 'Date Range', value: '2020-2026', trend: 'flat' },
+    { label: 'Interval', value: '1m', trend: 'flat' },
+  ]} />
+
+  <SectionLabel label="Chart Categories" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Session" title="NYAM Session Analysis" description="21:30-22:59 TPE 夜盤時段分析" status="運作中" />
+    <Card eyebrow="Volatility" title="Volatility Brackets" description="ATR-based volatility regime classification" status="運作中" />
+    <Card eyebrow="Trend" title="Trend Strength" description="ADX/RSI 多週期趨勢過濾" status="運作中" />
+    <Card eyebrow="ICT" title="ICT Concepts" description="FVG/OB/MSS/BPR 標註" status="運作中" />
+  </div>
+
+</ProposalLayout>

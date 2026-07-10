@@ -1,0 +1,53 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Badge from '../../../components/Badge.astro';
+import Tag from '../../../components/Tag.astro';
+import Card from '../../../components/Card.astro';
+import LifecycleLane from '../../../components/LifecycleLane.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Claudestyle Loop Diagrams"
+  description="迴圈工程學與 Loops 圖表元件化特展 — Mermaid.js + Claudestyle SVG"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Claudestyle Loop Diagrams"
+    description="迴圈工程學與 Loops 圖表元件化特展 — Mermaid.js + Claudestyle SVG/Grid 進行元件化對接與 HTML 策展"
+    eyebrow="HITL 常設展"
+    status="已完成"
+    tags={[{ label: 'loop-engineering', tone: 'clay' }, { label: 'G5' }]}
+  />
+
+  <SectionLabel label="Overview" />
+  <p>將 Loop Engineering 系統圖與 Loops 白板圖，以開源方案（Mermaid.js + Claudestyle SVG/Grid）進行元件化對接與 HTML 策展。</p>
+
+  <SectionLabel label="Core Loops" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+    <Card eyebrow="Loop Type 1" title="Quality Loop" description="輸出品質不足時觸發。檢查 → 修正 → 重新生成。" status="active" />
+    <Card eyebrow="Loop Type 2" title="Tool Loop" description="工具呼叫失敗或回傳異常時觸發。重試、換參數、換工具。" status="active" />
+    <Card eyebrow="Loop Type 3" title="Context Loop" description="上下文不足時觸發。補充資訊、重新框架。" status="active" />
+    <Card eyebrow="Loop Type 4" title="Strategy Loop" description="整體策略偏離時觸發。重新評估目標、換策略。" status="active" />
+  </div>
+
+  <SectionLabel label="Pipeline" />
+  <div style="display:flex;align-items:center;gap:8px;padding:12px 16px;background:var(--white);border:1px solid var(--line);border-radius:10px;flex-wrap:wrap">
+    <Tag tone="clay">Raw Intel</Tag><span style="color:var(--slate-4)">→</span>
+    <Tag tone="cactus">Distill</Tag><span style="color:var(--slate-4)">→</span>
+    <Tag>Test</Tag><span style="color:var(--slate-4)">→</span>
+    <Tag tone="clay">Inject</Tag><span style="color:var(--slate-4)">→</span>
+    <Badge tone="cactus">CKI</Badge>
+  </div>
+
+  <LifecycleLane items={[
+    { title: 'Loop Engineering 論文', desc: 'LangChain 發表 "The Art of Loop Engineering"', status: 'done', tags: ['2026-06'] },
+    { title: 'Claudestyle 元件化', desc: 'Mermaid 圖表轉換為 Claudestyle HTML 元件', status: 'done', tags: ['2026-06'] },
+    { title: 'HITL 展廳策展', desc: '以特展形式上架至展廳', status: 'active', tags: ['2026-07'] },
+  ]} />
+
+</ProposalLayout>

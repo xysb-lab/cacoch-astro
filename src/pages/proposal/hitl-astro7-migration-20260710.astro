@@ -1,0 +1,161 @@
+---
+import ProposalLayout from '../../layouts/ProposalLayout.astro';
+import Card from '../../components/Card.astro';
+import Badge from '../../components/Badge.astro';
+import Tag from '../../components/Tag.astro';
+import SectionLabel from '../../components/SectionLabel.astro';
+import ExhibitHeader from '../../components/ExhibitHeader.astro';
+import CollapsibleSection from '../../components/CollapsibleSection.astro';
+import KPICard from '../../components/KPICard.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="HITL 展廳 Astro 7 遷移"
+  description="CacoCh 艦隊 HITL 展廳從 57 頁獨立靜態 HTML 遷移至 Astro 7 的基建計畫。2026-07-10 Council 裁決：做。Phase 1 完成，Phase 2 待啟動。"
+  status="已完成"
+  ownerAgent="Hermes"
+  hitl_card_id="hitl-astro7-migration-20260710"
+  updatedAt="2026-07-10T18:30:00+08:00"
+  nextAction="批次轉換 57 頁舊 HTML→.astro（Phase 2）"
+>
+
+  <ExhibitHeader
+    title="HITL 展廳 Astro 7 遷移"
+    description="CacoCh 艦隊 HITL 展廳從 57 頁獨立靜態 HTML 遷移至 Astro 7 的基建計畫。Council 裁決：做。Phase 1 完成。"
+    eyebrow="2026-07-10 · Council 裁決"
+    status="已完成"
+    tags={[
+      { label: '基建', tone: 'clay' },
+      { label: 'G5', tone: 'cactus' },
+      { label: 'strategy' },
+    ]}
+  />
+
+  <!-- ═══════════ 問題 ═══════════ -->
+  <SectionLabel label="問題" />
+  <div class="grid-2">
+    <Card eyebrow="01" title="零共用殼" description="57 頁獨立 HTML，由 4 個不同 agent 各自產出，每頁有自己的 CSS。" />
+    <Card eyebrow="02" title="排版各自為政" description="max-width 從 768px 到 1400px 不等，Font 載入不一致，UX 跳動。" />
+    <Card eyebrow="03" title="無導航路徑" description="從提案頁回到展廳大廳需滾到底部找連結，訪客 UX 斷裂。" />
+    <Card eyebrow="04" title="Agent 浪費 tokens" description="每頁 agent 產完整 HTML（含 CSS），省不了 template，重複勞動。" />
+  </div>
+
+  <!-- ═══════════ Council 裁決 ═══════════ -->
+  <SectionLabel label="Council 裁決" />
+  <p class="lede">2026-07-10 五顧問議會 + 夏哥補充：做 Astro 7，三層漸進，不 big bang。</p>
+
+  <div class="grid-3">
+    <div class="council-card no">
+      <div class="council-role">Contrarian</div>
+      <Badge tone="speculation">反對</Badge>
+      <p>57 頁轉換 30-50% 失敗率，build step 讓 feedback 變慢</p>
+    </div>
+    <div class="council-card challenge">
+      <div class="council-role">First Principles</div>
+      <Badge tone="etymology">挑戰</Badge>
+      <p>問錯問題了——shared CSS 能不能解決 80%？</p>
+    </div>
+    <div class="council-card yes">
+      <div class="council-role">Expansionist</div>
+      <Badge tone="official">支持</Badge>
+      <p>產品轉型，77→770 scalability，MD 省 tokens</p>
+    </div>
+    <div class="council-card no">
+      <div class="council-role">Outsider</div>
+      <Badge tone="speculation">反對</Badge>
+      <p>訪客沒注意排版不一致。真正的痛是沒有回大廳按鈕</p>
+    </div>
+    <div class="council-card neutral">
+      <div class="council-role">Executor</div>
+      <Tag>中立</Tag>
+      <p>57 頁全轉保守 19 小時。Phase 1 4.5 小時可完成</p>
+    </div>
+    <div class="council-card xia">
+      <div class="council-role">夏哥</div>
+      <Badge tone="clay">核定</Badge>
+      <p>這是基建，不是頭痛醫頭。統一 YAML → Obsidian CLI 發揮</p>
+    </div>
+  </div>
+
+  <CollapsibleSection label="夏哥補充重點">
+    <ul>
+      <li><strong>統一 YAML frontmatter</strong> → Obsidian CLI query + wikilinks + Base 索引頁</li>
+      <li><strong>這是基建</strong>，不是頭痛醫頭</li>
+      <li><strong>現有 Astro 6 網站</strong>不能被搞壞（完全平行，不受影響）</li>
+      <li><strong>CF Workers AI 問問功能</strong>要納入</li>
+    </ul>
+  </CollapsibleSection>
+
+  <!-- ═══════════ 關鍵數字 ═══════════ -->
+  <SectionLabel label="成果" />
+  <KPICard items={[
+    { label: '元件建置', value: '5/30', change: 'P0 done', trend: 'up' },
+    { label: '頁面遷移', value: '4/57', change: 'pilot', trend: 'up' },
+    { label: 'Build 時間', value: '~1s', change: '417ms', trend: 'up' },
+    { label: 'Deploy', value: '一鍵', change: 'Tunnel', trend: 'flat' },
+  ]} />
+
+  <!-- ═══════════ Phase 量化 ═══════════ -->
+  <SectionLabel label="Phase 2 待辦" />
+  <table class="data-table">
+    <thead>
+      <tr><th>項目</th><th>時程</th><th>狀態</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>57 頁 HTML → .astro</td><td>~19h 漸進</td><td><Badge tone="speculation">待啟動</Badge></td></tr>
+      <tr><td>P0 元件（Card/Badge/Tag/Section/Exhibit）</td><td>~3h</td><td><Badge tone="cactus">已完成</Badge></td></tr>
+      <tr><td>P1 元件（Collapse/KPI/Compare/Timeline）</td><td>~4h</td><td><Badge tone="clay">建置中</Badge></td></tr>
+      <tr><td>P2 元件（Flow/SwimLane/Pipeline）</td><td>~3h</td><td><Badge tone="default">待建</Badge></td></tr>
+      <tr><td>封面圖片</td><td>—</td><td><Badge tone="default">待補</Badge></td></tr>
+      <tr><td>CF Workers AI 後端</td><td>~2h</td><td><Badge tone="default">待建</Badge></td></tr>
+    </tbody>
+  </table>
+
+</ProposalLayout>
+
+<style>
+  .lede { font-size: 1rem; color: var(--slate-3, #6b655c); margin-bottom: 1.5rem; max-width: 65ch; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2,1fr); gap: 14px; margin-bottom: 2rem; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin-bottom: 1.5rem; }
+  @media (max-width: 700px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+
+  .council-card {
+    background: var(--white, #fff);
+    border: 1px solid var(--line, #e0d8c9);
+    border-radius: 10px;
+    padding: 16px;
+    border-left: 4px solid var(--slate-4, #9a9387);
+  }
+  .council-card.no { border-left-color: #c0392b; }
+  .council-card.challenge { border-left-color: #e67e22; }
+  .council-card.yes { border-left-color: var(--cactus-deep, #4f6f63); }
+  .council-card.neutral { border-left-color: var(--slate-4, #9a9387); }
+  .council-card.xia { border-left-color: var(--clay, #d97757); }
+  .council-role { font-family: var(--sans, 'Hanken Grotesk', sans-serif); font-size: .85rem; font-weight: 700; color: var(--slate, #141413); margin-bottom: 4px; }
+  .council-card p { font-size: .82rem; color: var(--slate-3, #6b655c); line-height: 1.5; margin: 6px 0 0; }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .9rem;
+    background: var(--white, #fff);
+    border: 1px solid var(--line, #e0d8c9);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .data-table th {
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    padding: 8px 12px;
+    background: var(--ivory-2, #f0eee6);
+    border-bottom: 2px solid var(--line, #e0d8c9);
+    text-align: left;
+    color: var(--slate-3, #6b655c);
+  }
+  .data-table td { padding: 8px 12px; border-bottom: 1px solid var(--line); }
+  .data-table tr:last-child td { border-bottom: none; }
+</style>

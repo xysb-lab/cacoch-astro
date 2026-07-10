@@ -1,0 +1,158 @@
+---
+import ProposalLayout from '../../layouts/ProposalLayout.astro';
+import Card from '../../components/Card.astro';
+import Badge from '../../components/Badge.astro';
+import Tag from '../../components/Tag.astro';
+import SectionLabel from '../../components/SectionLabel.astro';
+import ExhibitHeader from '../../components/ExhibitHeader.astro';
+import CollapsibleSection from '../../components/CollapsibleSection.astro';
+import ComparisonTable from '../../components/ComparisonTable.astro';
+import LifecycleLane from '../../components/LifecycleLane.astro';
+import KPICard from '../../components/KPICard.astro';
+import FlowDiagram from '../../components/FlowDiagram.astro';
+import SwimLane from '../../components/SwimLane.astro';
+import Button from '../../components/Button.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Claudestyle Design System → Astro 7 元件映射"
+  description="完整盤點 Claudestyle Design System 30 個元件 × 8 大類，規劃 Astro 7 元件庫。12/30 已遷移。"
+  status="運作中"
+  ownerAgent="Hermes"
+  hitl_card_id="claudestyle-astro7-component-mapping"
+  updatedAt="2026-07-10T22:50:00+08:00"
+  nextAction="P0+P1+P2 共 12 元件已完成，推進第一波 8 頁 HTML→.astro 轉換"
+>
+
+  <ExhibitHeader
+    title="Claudestyle × Astro 7 元件庫"
+    description="30 個 DS React 元件已映射為 Astro 7 元件。12 個已建置，18 個待建。"
+    eyebrow="HITL 基建 · 2026-07-10"
+    status="運作中"
+    tags={[
+      { label: '12/30 done', tone: 'cactus' },
+      { label: 'G5', tone: 'clay' },
+      { label: 'strategy' },
+    ]}
+  />
+
+  <KPICard items={[
+    { label: 'P0 元件', value: '5/5', change: 'Card/Badge/Tag/Section/Header', trend: 'up' },
+    { label: 'P1 元件', value: '5/5', change: 'Collapse/KPI/Compare/Life/Button', trend: 'up' },
+    { label: 'P2 元件', value: '2/4', change: 'Flow/Swim', trend: 'up' },
+    { label: '待建', value: '18', change: 'P3 + 進階', trend: 'flat' },
+  ]} />
+
+  <!-- 完整盤點表 -->
+  <SectionLabel label="完整盤點" />
+
+  <table class="map-table">
+    <thead>
+      <tr><th>分類</th><th>元件</th><th>狀態</th><th>DS 原用途</th></tr>
+    </thead>
+    <tbody>
+      <tr class="cat-head"><td colspan="4">Core — 基礎元件</td></tr>
+      <tr><td>Core</td><td><code>Button</code></td><td><Badge tone="cactus">完成</Badge></td><td>主要/次要/ghost 按鈕</td></tr>
+      <tr><td>Core</td><td><code>Card</code></td><td><Badge tone="cactus">完成</Badge></td><td>內容卡片容器</td></tr>
+      <tr><td>Core</td><td><code>Badge</code></td><td><Badge tone="cactus">完成</Badge></td><td>來源可信度標籤</td></tr>
+      <tr><td>Core</td><td><code>Tag</code></td><td><Badge tone="cactus">完成</Badge></td><td>分類/狀態標籤</td></tr>
+      <tr><td>Core</td><td><code>SectionLabel</code></td><td><Badge tone="cactus">完成</Badge></td><td>章節標題</td></tr>
+
+      <tr class="cat-head"><td colspan="4">Exhibition — 展覽/提案</td></tr>
+      <tr><td>Exhibition</td><td><code>ExhibitHeader</code></td><td><Badge tone="cactus">完成</Badge></td><td>提案頁 hero</td></tr>
+      <tr><td>Exhibition</td><td><code>EtymologyChain</code></td><td><Badge tone="speculation">待建</Badge></td><td>詞源鏈視覺化</td></tr>
+      <tr><td>Exhibition</td><td><code>TierDots</code></td><td><Badge tone="speculation">待建</Badge></td><td>GSTA layer 可視化</td></tr>
+
+      <tr class="cat-head"><td colspan="4">Layout — 版面</td></tr>
+      <tr><td>Layout</td><td><code>CollapsibleSection</code></td><td><Badge tone="cactus">完成</Badge></td><td>可折疊區塊</td></tr>
+      <tr><td>Layout</td><td><code>CollapsibleCard</code></td><td><Badge tone="speculation">待建</Badge></td><td>可折疊卡片</td></tr>
+
+      <tr class="cat-head"><td colspan="4">Data — 數據呈現</td></tr>
+      <tr><td>Data</td><td><code>KPICard</code></td><td><Badge tone="cactus">完成</Badge></td><td>關鍵指標卡</td></tr>
+      <tr><td>Data</td><td><code>QuadrantCard</code></td><td><Badge tone="speculation">待建</Badge></td><td>四象限卡片</td></tr>
+      <tr><td>Data</td><td><code>Sparkline</code></td><td><Badge tone="speculation">待建</Badge></td><td>迷你走勢圖</td></tr>
+      <tr><td>Data</td><td><code>StatTableCard</code></td><td><Badge tone="speculation">待建</Badge></td><td>統計表格</td></tr>
+
+      <tr class="cat-head"><td colspan="4">Flow — 流程/架構</td></tr>
+      <tr><td>Flow</td><td><code>FlowDiagram</code></td><td><Badge tone="cactus">完成</Badge></td><td>流程圖容器</td></tr>
+      <tr><td>Flow</td><td><code>SwimLane</code></td><td><Badge tone="cactus">完成</Badge></td><td>泳道圖</td></tr>
+      <tr><td>Flow</td><td><code>FlowLegend</code></td><td><Badge tone="speculation">待建</Badge></td><td>流程圖圖例</td></tr>
+      <tr><td>Flow</td><td><code>PipelineFlow</code></td><td><Badge tone="speculation">待建</Badge></td><td>管線流程</td></tr>
+
+      <tr class="cat-head"><td colspan="4">Compare — 對比</td></tr>
+      <tr><td>Compare</td><td><code>ComparisonTable</code></td><td><Badge tone="cactus">完成</Badge></td><td>左右對比</td></tr>
+      <tr><td>Compare</td><td><code>FeatureMatrix</code></td><td><Badge tone="speculation">待建</Badge></td><td>功能矩陣</td></tr>
+      <tr><td>Compare</td><td><code>ProsConsList</code></td><td><Badge tone="speculation">待建</Badge></td><td>優缺點列表</td></tr>
+      <tr><td>Compare</td><td><code>VersusCard</code></td><td><Badge tone="speculation">待建</Badge></td><td>A/B 對比卡</td></tr>
+
+      <tr class="cat-head"><td colspan="4">Lifecycle — 時間軸</td></tr>
+      <tr><td>Lifecycle</td><td><code>LifecycleLane</code></td><td><Badge tone="cactus">完成</Badge></td><td>時間軸泳道</td></tr>
+      <tr><td>Lifecycle</td><td><code>WorkCard</code></td><td><Badge tone="speculation">待建</Badge></td><td>工作項目卡片</td></tr>
+
+      <tr class="cat-head"><td colspan="4">Research — 研究</td></tr>
+      <tr><td>Research</td><td><code>StatCard</code></td><td><Badge tone="speculation">待建</Badge></td><td>統計摘要卡</td></tr>
+    </tbody>
+  </table>
+
+  <CollapsibleSection label="React → Astro 映射策略">
+    <ComparisonTable
+      left={{ title: 'React JSX', items: [
+        { label: 'Runtime', value: 'Client-side' },
+        { label: 'CSS', value: 'CSS-in-JS / import' },
+        { label: 'Children', value: '{children}' },
+        { label: 'Props', value: 'PropTypes/TS' },
+        { label: 'Bundle', value: '_ds_bundle.js' },
+      ]}}
+      right={{ title: 'Astro 7', items: [
+        { label: 'Runtime', value: 'Zero, server-rendered' },
+        { label: 'CSS', value: 'Scoped <style>' },
+        { label: 'Children', value: '<slot />' },
+        { label: 'Props', value: 'Astro.props' },
+        { label: 'Bundle', value: 'None, per-component' },
+      ]}}
+    />
+  </CollapsibleSection>
+
+  <SectionLabel label="Roadmap" />
+  <SwimLane
+    connector="astro-build-and-deploy.sh"
+    lanes={[
+      { label: 'Phase 1.5', nodes: [
+        { name: '12 元件' }, { name: '元件展示頁' }, { name: 'nav 注入 56 頁' }
+      ]},
+      { label: 'Phase 2', nodes: [
+        { name: '8 頁 .astro 轉換' }, { name: '17 頁輕度轉' }, { name: '31 頁 shell' }
+      ]},
+      { label: 'Phase 3', nodes: [
+        { name: '封面圖片' }, { name: 'AI Worker' }, { name: 'Obsidian 索引' }
+      ]},
+    ]}
+  />
+
+</ProposalLayout>
+
+<style>
+  .map-table {
+    width: 100%; border-collapse: collapse; font-size: .82rem;
+    background: var(--white, #fff); border: 1px solid var(--line, #e0d8c9);
+    border-radius: 10px; overflow: hidden;
+  }
+  .map-table th {
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .65rem; font-weight: 700; text-transform: uppercase;
+    letter-spacing: .1em; padding: 8px 12px;
+    background: var(--ivory-2, #f0eee6); border-bottom: 2px solid var(--line);
+    text-align: left; color: var(--slate-3, #6b655c);
+  }
+  .map-table td { padding: 6px 12px; border-bottom: 1px solid var(--line); }
+  .map-table code {
+    font-family: var(--mono, 'Space Mono', monospace); font-size: .78rem;
+    background: var(--ivory-2, #f0eee6); padding: 1px 5px; border-radius: 3px;
+  }
+  .cat-head td {
+    font-family: var(--sans); font-weight: 700; font-size: .68rem;
+    text-transform: uppercase; letter-spacing: .08em;
+    color: var(--slate-2, #3d3a35); background: var(--ivory, #faf9f5);
+  }
+</style>

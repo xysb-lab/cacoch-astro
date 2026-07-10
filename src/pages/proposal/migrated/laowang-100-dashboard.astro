@@ -1,0 +1,38 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import KPICard from '../../../components/KPICard.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Laowang 100 Stock Dashboard"
+  description="老王 100 檔股票池儀表板 — Streamlit 原型"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Laowang 100 Stock Dashboard"
+    description="老王 100 檔股票池儀表板 — Streamlit 原型，包含選股策略與績效追蹤"
+    eyebrow="HITL 提案"
+    status="已完成"
+  />
+
+  <KPICard items={[
+    { label: 'Stock Pool', value: '100', trend: 'flat' },
+    { label: 'Win Rate', value: '62%', change: '+3%', trend: 'up' },
+    { label: 'Avg Hold', value: '4.2d', trend: 'flat' },
+  ]} />
+
+  <SectionLabel label="Methodology" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="篩選條件" title="成交量篩選" description="日均成交量 > 1000 張" />
+    <Card eyebrow="篩選條件" title="振幅篩選" description="近 5 日振幅 > 3%" />
+    <Card eyebrow="篩選條件" title="題材篩選" description="近期熱門題材股" />
+    <Card eyebrow="篩選條件" title="技術面" description="均線多頭排列" />
+  </div>
+
+</ProposalLayout>

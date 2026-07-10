@@ -1,0 +1,47 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Badge from '../../../components/Badge.astro';
+import Card from '../../../components/Card.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Market Council Report"
+  description="每日市場總經掃描報告 — 由 cacoch 研考會自動產出"
+  status="運作中"
+  ownerAgent="研考會"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Market Council Report"
+    description="每日市場總經掃描報告 — 由 cacoch 研考會自動產出"
+    eyebrow="CacoCh 儀表板"
+    status="運作中"
+  />
+
+  <SectionLabel label="Sources" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="鉅亨網" title="US/Global Markets" description="美股、全球市場晨報" status="運作中" date="每日" />
+    <Card eyebrow="鉅亨網" title="TW Markets" description="台股盤前/盤中/盤後" status="運作中" date="每日" />
+    <Card eyebrow="KOL" title="陸行之" description="半導體產業分析" status="運作中" date="不定期" />
+  </div>
+
+  <SectionLabel label="Report Schedule" />
+  <table class="mt">
+    <thead><tr><th>時段</th><th>內容</th><th>Agent</th></tr></thead>
+    <tbody>
+      <tr><td>08:30</td><td>盤前總經掃描</td><td>Hermes</td></tr>
+      <tr><td>12:00</td><td>盤中快報</td><td>Hermes</td></tr>
+      <tr><td>15:00</td><td>收盤摘要</td><td>研考會</td></tr>
+    </tbody>
+  </table>
+
+</ProposalLayout>
+
+<style>
+  .mt { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .9rem; background: var(--white); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .mt th { font-family: var(--sans); font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; padding: 8px 12px; background: var(--ivory-2); border-bottom: 2px solid var(--line); text-align: left; color: var(--slate-3); }
+  .mt td { padding: 8px 12px; border-bottom: 1px solid var(--line); }
+</style>

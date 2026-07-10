@@ -1,0 +1,38 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+import Badge from '../../../components/Badge.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Agent OS 90 Day Course"
+  description="「會建 Expert Agent 的工程能力」生產線課程 — 90 天從零到活產"
+  status="active"
+  ownerAgent="Mac CLI 小克 2"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Agent OS 90 Day Course"
+    description="「會建 Expert Agent 的工程能力」生產線課程 — 90 天從零到活產"
+    eyebrow="HITL 常設展"
+    status="active"
+    tags={[{ label: 'training', tone: 'clay' }]}
+  />
+
+  <SectionLabel label="Course Structure" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Phase 1" title="Foundation" description="Harness / Context / Loop Engineering" status="運作中" />
+    <Card eyebrow="Phase 2" title="Production" description="FN: Fleet Navigator — 第一件作品" status="運作中" />
+    <Card eyebrow="Phase 3" title="Research" description="R: Research Agent — 第二件作品" status="運作中" />
+  </div>
+
+  <SectionLabel label="Slogan" />
+  <div style="background:var(--clay-tint);border:1px solid var(--clay);border-radius:10px;padding:16px;font-size:1rem;text-align:center;color:var(--clay-deep);font-weight:600">
+    週週痛點被解決，週週成長有進步
+  </div>
+
+</ProposalLayout>

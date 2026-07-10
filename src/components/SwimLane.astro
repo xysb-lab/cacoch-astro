@@ -1,0 +1,106 @@
+---
+interface Lane {
+  label: string;
+  nodes: { name: string; accent?: boolean }[];
+}
+
+interface Props {
+  lanes: Lane[];
+  connector?: string;
+}
+
+const { lanes, connector } = Astro.props;
+---
+
+<div class="cl-swim">
+  {lanes.map((lane, i) => (
+    <>
+      <div class="cl-swim-row">
+        <div class="cl-swim-label">{lane.label}</div>
+        <div class="cl-swim-nodes">
+          {lane.nodes.map((node, j) => (
+            <>
+              {j > 0 && <span class="cl-swim-arrow">→</span>}
+              <span class={`cl-swim-node${node.accent ? ' cl-swim-accent' : ''}`}>{node.name}</span>
+            </>
+          ))}
+        </div>
+      </div>
+      {connector && i < lanes.length - 1 && (
+        <div class="cl-swim-connector">
+          <span class="cl-swim-connector-label">{connector}</span>
+        </div>
+      )}
+    </>
+  ))}
+</div>
+
+<style>
+  .cl-swim {
+    background: var(--white, #fff);
+    border: 1px solid var(--line, #e0d8c9);
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 1.5rem 0;
+    box-shadow: 0 2px 12px rgba(20,20,19,.05);
+  }
+  .cl-swim-row {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+  }
+  .cl-swim-label {
+    background: var(--ivory-2, #f0eee6);
+    padding: 14px 10px;
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    color: var(--slate-3, #6b655c);
+    border-right: 1px solid var(--line, #e0d8c9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .cl-swim-nodes {
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .cl-swim-node {
+    background: var(--ivory-2, #f0eee6);
+    border: 1px solid var(--line, #e0d8c9);
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .78rem;
+    font-weight: 600;
+    color: var(--slate-2, #3d3a35);
+    white-space: nowrap;
+  }
+  .cl-swim-accent {
+    background: var(--clay, #d97757);
+    color: var(--white, #fff);
+    border-color: var(--clay-deep, #a64a2c);
+  }
+  .cl-swim-arrow {
+    color: var(--slate-4, #9a9387);
+    font-size: .9rem;
+    font-weight: 700;
+  }
+  .cl-swim-connector {
+    border-top: 1px dashed var(--line, #e0d8c9);
+    border-bottom: 1px dashed var(--line, #e0d8c9);
+    background: var(--ivory, #faf9f5);
+    text-align: center;
+    padding: 3px 0;
+  }
+  .cl-swim-connector-label {
+    font-family: var(--mono, 'Space Mono', monospace);
+    font-size: .62rem;
+    color: var(--slate-4, #9a9387);
+  }
+</style>

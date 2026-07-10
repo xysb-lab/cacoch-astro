@@ -1,0 +1,41 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+import Badge from '../../../components/Badge.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="CACOCH Desktop Notifier"
+  description="macOS 桌面通知系統 — cron-triggered, launchd-managed"
+  status="待看稿"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="CACOCH Desktop Notifier"
+    description="macOS 桌面通知系統 — 額度監控、交易日提醒、策略通知"
+    eyebrow="HITL 提案"
+    status="待看稿"
+  />
+
+  <SectionLabel label="Components" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="System" title="Launchd Agent" description="com.superportia.* 定時觸發" status="運作中" />
+    <Card eyebrow="Channel" title="Notification Center" description="macOS 原生通知 + Telegram 備份" status="運作中" />
+    <Card eyebrow="Watch" title="Quota Monitor" description="API 額度使用率通知" status="運作中" />
+    <Card eyebrow="Alert" title="Trade Alert" description="NYAM 訊號通知" status="待看稿" />
+  </div>
+
+  <SectionLabel label="Tech" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="clay">launchd</Tag>
+    <Tag tone="cactus">osascript</Tag>
+    <Tag>Telegram</Tag>
+    <Badge tone="official">macOS native</Badge>
+  </div>
+
+</ProposalLayout>

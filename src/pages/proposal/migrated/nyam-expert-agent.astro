@@ -1,0 +1,42 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+import FlowDiagram from '../../../components/FlowDiagram.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="NYAM Expert Agent Proposal"
+  description="四 Expert Agent 量化研究體系 — SPSS/Highcharts/Stats/NQ Expert"
+  status="待看稿"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="NYAM Expert Agent Proposal"
+    description="四 Expert Agent 量化研究體系 — SPSS/Highcharts/Stats/NQ Expert"
+    eyebrow="HITL 提案"
+    status="待看稿"
+  />
+
+  <SectionLabel label="The Four Agents" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Agent 1" title="SPSS Engine" description="統計引擎 — 回歸、相關性、假設檢定" status="待看稿" />
+    <Card eyebrow="Agent 2" title="Highcharts Viz" description="視覺化引擎 — K 線、指標、儀表板" status="待看稿" />
+    <Card eyebrow="Agent 3" title="Stats Methods" description="高階統計方法論 — ARIMA, GARCH, ML" status="待看稿" />
+    <Card eyebrow="Agent 4" title="NQ Quant" description="NQ 量化專家 — ICT, order flow, DOM" status="待看稿" />
+  </div>
+
+  <SectionLabel label="Dependency Order" />
+  <FlowDiagram
+    title="Agent Build Order"
+    layers={[
+      { label: 'Phase 0', nodes: ['Harness', 'Context + Loop', 'Goal'] },
+      { label: 'Phase 1', nodes: ['SPSS', 'Highcharts', 'Stats', 'NQ'] },
+    ]}
+  />
+
+</ProposalLayout>

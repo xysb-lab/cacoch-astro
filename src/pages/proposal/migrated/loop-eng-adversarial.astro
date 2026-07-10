@@ -1,0 +1,38 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Loop Engineering Adversarial"
+  description="Loop Engineering 對抗審 — Fusion 2 輪 4 模型 blind review"
+  status="待看稿"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Loop Engineering Adversarial"
+    description="Loop Engineering 對抗審 — Fusion 2 輪 4 模型 blind review 與品質門檻"
+    eyebrow="HITL 提案"
+    status="待看稿"
+  />
+
+  <SectionLabel label="Review Rounds" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Round 1" title="GLM Judge" description="4/5 advisors, council consensus + clashes" status="已完成" />
+    <Card eyebrow="Round 2" title="4 Models" description="blind peer review, 4 new blind spots" status="已完成" />
+  </div>
+
+  <SectionLabel label="Blind Spots Caught" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="clay">deprecation blindness</Tag>
+    <Tag tone="cactus">diff illusion</Tag>
+    <Tag>cross-shell pollination</Tag>
+    <Tag tone="cactus">marketing vs reality</Tag>
+  </div>
+
+</ProposalLayout>

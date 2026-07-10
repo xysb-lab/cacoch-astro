@@ -1,0 +1,44 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Badge from '../../../components/Badge.astro';
+import Tag from '../../../components/Tag.astro';
+import Card from '../../../components/Card.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Proposal Tags"
+  description="HITL 展廳標籤分類系統 — proposal-tags 索引頁"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Proposal Tags"
+    description="HITL 展廳標籤分類系統 — 依 GSTA layer、purpose_id、狀態分類"
+    eyebrow="HITL 常設展"
+    status="已完成"
+    tags={[{ label: 'taxonomy', tone: 'cactus' }]}
+  />
+
+  <SectionLabel label="Purpose IDs" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+    <Card eyebrow="G1" title="老王分析方法論→agent" description="老王方法學自動化" status="運作中" />
+    <Card eyebrow="G2" title="NYAM OHLCV/交易訓練" description="夜盤振幅監控系統" status="運作中" />
+    <Card eyebrow="G3" title="台股大盤連動分析" description="TAIEX correlation system" status="運作中" />
+    <Card eyebrow="G4" title="陸行之分析 agent" description="KOL briefs 自動化" status="運作中" />
+    <Card eyebrow="G5" title="cacoch 工作夥伴" description="公司職能化自動化" status="運作中" />
+    <Card eyebrow="G6" title="研究/學習/知識沈澱" description="CKI + 晨報 + UB + Reading" status="運作中" />
+  </div>
+
+  <SectionLabel label="GSTA Layers" />
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <Badge tone="official">Goal</Badge>
+    <Badge tone="etymology">Strategy</Badge>
+    <Badge tone="clay">Tactic</Badge>
+    <Badge tone="speculation">Action</Badge>
+  </div>
+
+</ProposalLayout>

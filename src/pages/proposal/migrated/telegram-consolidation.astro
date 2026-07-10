@@ -1,0 +1,40 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Telegram Consolidation"
+  description="Telegram 代理群與通知渠道治理 — Codex 接手版"
+  status="待看稿"
+  ownerAgent="Codex"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Telegram Consolidation"
+    description="Telegram 代理群與通知渠道治理 — 6 個入口散落聊天室的 UX 整合"
+    eyebrow="HITL 提案"
+    status="待看稿"
+    tags={[{ label: 'tactic', tone: 'clay' }, { label: 'G5' }]}
+  />
+
+  <SectionLabel label="Current State" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Bot 1" title="Hermes_SS1" description="@Hermes_SP_bot 互動式 Agent" status="運作中" />
+    <Card eyebrow="Bot 2" title="OpenCodeBot" description="@xyOpenCodeBot 互動式 Agent" status="運作中" />
+    <Card eyebrow="Bot 3" title="XyAntigravityBot" description="@XyAntigravityBot 互動式 Agent" status="運作中" />
+    <Card eyebrow="Bot 4" title="TEE_0830" description="@TEE_0830_Morning_Post_bot 推送" status="運作中" />
+  </div>
+
+  <SectionLabel label="Issues" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="clay">Token collision</Tag>
+    <Tag tone="cactus">UX 混亂</Tag>
+    <Tag>命名不一致</Tag>
+  </div>
+
+</ProposalLayout>

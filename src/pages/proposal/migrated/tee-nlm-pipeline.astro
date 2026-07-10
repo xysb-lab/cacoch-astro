@@ -1,0 +1,39 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="TEE NLM Pipeline Proposal"
+  description="王老師 TEE/NLM pipeline 整合提案 — Morning Post 自動化"
+  status="待看稿"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="TEE NLM Pipeline Proposal"
+    description="王老師 TEE/NLM pipeline 整合提案 — Morning Post 自動化產出"
+    eyebrow="HITL 提案"
+    status="待看稿"
+  />
+
+  <SectionLabel label="Pipeline Stages" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Stage 1" title="TEE Pipeline" description="王老師策略通知 pipeline" status="運作中" />
+    <Card eyebrow="Stage 2" title="NLM Research" description="NotebookLM 深層研究生成" status="運作中" />
+    <Card eyebrow="Stage 3" title="Morning Post" description="0830 Telegram 晨報推送" status="運作中" />
+  </div>
+
+  <SectionLabel label="Tech" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="clay">NotebookLM</Tag>
+    <Tag tone="cactus">Telegram</Tag>
+    <Tag>n8n</Tag>
+    <Tag tone="cactus">LangGraph</Tag>
+  </div>
+
+</ProposalLayout>

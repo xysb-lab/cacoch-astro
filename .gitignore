@@ -1,0 +1,7 @@
+node_modules/
+.wrangler/
+astro-server.log
+build-deploy.log
+dist/
+.dev.vars
+*.bak

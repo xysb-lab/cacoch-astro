@@ -1,0 +1,43 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Global Agent Harness — Loop Engineering"
+  description="全殼 Agent Harness 統一框架 — loop engineering, gate mechanism, agent engineering"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Global Agent Harness"
+    description="全殼 Agent Harness 統一框架 — loop engineering, gate mechanism, agent engineering"
+    eyebrow="HITL 提案 · 基建"
+    status="已完成"
+  />
+
+  <SectionLabel label="Harness Components" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Gate" title="Mechanical Gates" description="Shell identity verify / image fallback / tool pre-check" status="運作中" />
+    <Card eyebrow="Loop" title="Session Harness" description="Error recovery, iteration budget, cross-shell handoff" status="運作中" />
+    <Card eyebrow="Check" title="Verification Gate" description="Build pass / HTTP 200 / external evidence required" status="運作中" />
+    <Card eyebrow="Solidify" title="Skill Extraction" description="After complex task, save as reusable skill" status="運作中" />
+  </div>
+
+  <SectionLabel label="Cross-Shell Gates" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="clay">pre_llm_call</Tag>
+    <Tag tone="cactus">image-fallback</Tag>
+    <Tag tone="clay">shell-identify</Tag>
+    <Tag tone="cactus">verify-before-build</Tag>
+    <Tag tone="clay">session-end</Tag>
+    <Tag>checkpoint</Tag>
+    <Tag tone="cactus">clock-out</Tag>
+  </div>
+
+</ProposalLayout>

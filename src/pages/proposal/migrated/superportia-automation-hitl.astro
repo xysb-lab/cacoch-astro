@@ -1,0 +1,39 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="SuperPortia Automation HITL Domain"
+  description="SuperPortia 自動化 HITL 領域盤點 — Claude Code 生態系能力卡"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="SuperPortia Automation HITL Domain"
+    description="SuperPortia 自動化 HITL 領域盤點 — Claude Code Artifacts / Routines / Cowork / Claude Design"
+    eyebrow="HITL 常設展"
+    status="已完成"
+  />
+
+  <SectionLabel label="Capability Cards" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Anthropic" title="Artifacts" description="一鍵發布互動私有頁" status="已完成" />
+    <Card eyebrow="Anthropic" title="Routines" description="雲端排程 Agent" status="已完成" />
+    <Card eyebrow="Anthropic" title="Cowork" description="零 Terminal Agentic 工作" status="已完成" />
+    <Card eyebrow="Anthropic" title="Claude Design" description="視覺設計畫布 + DesignSync" status="已完成" />
+  </div>
+
+  <SectionLabel label="Source" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="cactus">official_doc</Tag>
+    <Tag tone="clay">CKI active</Tag>
+    <Tag>5 殼共享</Tag>
+  </div>
+
+</ProposalLayout>

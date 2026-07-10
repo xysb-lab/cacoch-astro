@@ -1,0 +1,40 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+import Badge from '../../../components/Badge.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="TAIEX Correlation Dashboard"
+  description="台股大盤相關性分析 + 盤前量化觀測系統"
+  status="運作中"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="TAIEX Correlation Dashboard"
+    description="台股大盤相關性分析 + 盤前量化觀測系統 — 每日 08:45 v1 → 08:58 freeze"
+    eyebrow="CacoCh 儀表板"
+    status="運作中"
+  />
+
+  <SectionLabel label="System Components" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="08:45" title="Morning Scan v1" description="SOX/VIX/DXY/台指期夜盤" status="運作中" />
+    <Card eyebrow="08:58" title="Freeze + Predict" description="開盤缺口預測 + BIAS 計算" status="運作中" />
+    <Card eyebrow="14:30" title="Post-Close" description="收盤驗證 vs 預測" status="運作中" />
+  </div>
+
+  <SectionLabel label="Key Metrics" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="cactus">SOX correlation</Tag>
+    <Tag tone="clay">夜盤基差</Tag>
+    <Tag>開盤缺口</Tag>
+    <Badge tone="official">daily cron</Badge>
+  </div>
+
+</ProposalLayout>

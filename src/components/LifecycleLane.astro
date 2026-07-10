@@ -1,0 +1,98 @@
+---
+interface Item {
+  title: string;
+  desc: string;
+  status?: 'done' | 'active' | 'pending';
+  tags?: string[];
+}
+
+interface Props {
+  items: Item[];
+}
+
+const { items } = Astro.props;
+---
+
+<div class="cl-lifecycle">
+  {items.map((item) => (
+    <div class={`cl-lifecycle-item${item.status ? ` cl-lifecycle-${item.status}` : ''}`}>
+      <div class="cl-lifecycle-dot"></div>
+      <div class="cl-lifecycle-body">
+        <div class="cl-lifecycle-title">{item.title}</div>
+        <div class="cl-lifecycle-desc">{item.desc}</div>
+        {item.tags && (
+          <div class="cl-lifecycle-tags">
+            {item.tags.map((t) => <span class="cl-lifecycle-tag">{t}</span>)}
+          </div>
+        )}
+      </div>
+    </div>
+  ))}
+</div>
+
+<style>
+  .cl-lifecycle {
+    position: relative;
+    padding: 0;
+    margin: 1.5rem 0;
+  }
+  .cl-lifecycle::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 6px;
+    bottom: 6px;
+    width: 2px;
+    background: var(--line, #e0d8c9);
+  }
+  .cl-lifecycle-item {
+    position: relative;
+    padding: 0 0 20px 28px;
+  }
+  .cl-lifecycle-item:last-child { padding-bottom: 0; }
+  .cl-lifecycle-dot {
+    position: absolute;
+    left: 0;
+    top: 4px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--cactus-deep, #4f6f63);
+    border: 3px solid var(--white, #fff);
+    box-shadow: 0 0 0 2px var(--cactus-deep, #4f6f63);
+  }
+  .cl-lifecycle-active .cl-lifecycle-dot {
+    background: var(--clay, #d97757);
+    box-shadow: 0 0 0 2px var(--clay, #d97757);
+  }
+  .cl-lifecycle-pending .cl-lifecycle-dot {
+    background: var(--ivory-2, #f0eee6);
+    box-shadow: 0 0 0 2px var(--line, #e0d8c9);
+  }
+  .cl-lifecycle-title {
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .88rem;
+    font-weight: 700;
+    color: var(--slate, #141413);
+    margin-bottom: 2px;
+  }
+  .cl-lifecycle-desc {
+    font-size: .8rem;
+    color: var(--slate-3, #6b655c);
+    line-height: 1.5;
+  }
+  .cl-lifecycle-tags {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-top: 6px;
+  }
+  .cl-lifecycle-tag {
+    font-family: var(--mono, 'Space Mono', monospace);
+    font-size: .62rem;
+    color: var(--slate-3, #6b655c);
+    background: var(--ivory-2, #f0eee6);
+    padding: 2px 7px;
+    border-radius: 4px;
+  }
+</style>

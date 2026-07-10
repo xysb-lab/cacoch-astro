@@ -1,0 +1,41 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Laowang Method Mastery"
+  description="老王方法掌握與進出場驗證 — 篩選策略、技術指標、績效追蹤"
+  status="待看稿"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Laowang Method Mastery"
+    description="老王方法掌握與進出場驗證 — 篩選策略、技術指標、績效追蹤"
+    eyebrow="HITL 提案"
+    status="待看稿"
+  />
+
+  <SectionLabel label="Core Methods" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Screen" title="Volume + Range" description="成交量篩選 + 振幅條件" status="運作中" />
+    <Card eyebrow="Entry" title="FVG + OB" description="ICT FVG / Order Block 進場" status="運作中" />
+    <Card eyebrow="Exit" title="Trailing Stop" description="動態停利 / ATR 停損" status="運作中" />
+    <Card eyebrow="Verify" title="Backtest Engine" description="歷史回測驗證策略績效" status="運作中" />
+  </div>
+
+  <SectionLabel label="Tags" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="clay">ICT</Tag>
+    <Tag tone="cactus">老王</Tag>
+    <Tag>FVG</Tag>
+    <Tag tone="cactus">OB</Tag>
+    <Tag>ATR</Tag>
+  </div>
+
+</ProposalLayout>

@@ -1,0 +1,57 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Badge from '../../../components/Badge.astro';
+import Tag from '../../../components/Tag.astro';
+import Card from '../../../components/Card.astro';
+import LifecycleLane from '../../../components/LifecycleLane.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Agent Ecosystem Reference"
+  description="CacoCh 艦隊 Agent 生態系參考 — 各 agent 能力、工具、routing 對照"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Agent Ecosystem Reference"
+    description="CacoCh 艦隊 Agent 生態系參考 — Claude Code / Codex / Hermes / Antigravity / OpenCode 能力對照"
+    eyebrow="HITL 常設展"
+    status="已完成"
+  />
+
+  <SectionLabel label="Fleet Agents" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Ring 1" title="Claude Code" description="Opus 4.8 / Sonnet — synthesis, planning, architecture" status="運作中" tags={['Anthropic']} />
+    <Card eyebrow="Ring 2" title="Codex CLI" description="GPT-5.5 — full implementation, code review" status="運作中" tags={['OpenAI']} />
+    <Card eyebrow="Ring 3" title="Hermes" description="53 MCP tools, cron, Telegram, 24/7 VPS" status="運作中" tags={['OpenRouter']} />
+    <Card eyebrow="Ring 4" title="Antigravity" description="Gemini 3.x / Claude 4.6 — multi-model research" status="運作中" tags={['Google']} />
+  </div>
+
+  <SectionLabel label="Routing Priority" />
+  <table class="mt">
+    <thead><tr><th>Layer</th><th>Primary</th><th>Cost</th></tr></thead>
+    <tbody>
+      <tr><td>Layer 1</td><td>NLM CLI / NotebookLM</td><td>零成本</td></tr>
+      <tr><td>Layer 2</td><td>Antigravity / OpenCode</td><td>訂閱制</td></tr>
+      <tr><td>Layer 3</td><td>Claude Opus / Codex</td><td>高階訂閱</td></tr>
+      <tr><td>Layer 4</td><td>Hermes (OpenRouter)</td><td>按量計費</td></tr>
+    </tbody>
+  </table>
+
+  <LifecycleLane items={[
+    { title: 'cacoch 艦隊成立', desc: '5 殼路線圖確立', status: 'done', tags: ['2026-06'] },
+    { title: '跨殼 checkpoint 上線', desc: '記憶共享機制', status: 'done', tags: ['2026-07'] },
+    { title: '全殼 HITL 邊界固化', desc: 'soul.md §1.10', status: 'active', tags: ['2026-07'] },
+  ]} />
+
+</ProposalLayout>
+
+<style>
+  .mt { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .9rem; background: var(--white); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .mt th { font-family: var(--sans); font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; padding: 8px 12px; background: var(--ivory-2); border-bottom: 2px solid var(--line); text-align: left; color: var(--slate-3); }
+  .mt td { padding: 8px 12px; border-bottom: 1px solid var(--line); }
+</style>

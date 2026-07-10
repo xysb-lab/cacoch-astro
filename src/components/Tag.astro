@@ -1,0 +1,39 @@
+---
+interface Props {
+  tone?: 'clay' | 'cactus' | 'default';
+}
+
+const { tone = 'default' } = Astro.props;
+const cls = `cl-tag${tone !== 'default' ? ` cl-tag-${tone}` : ''}`;
+---
+
+<span class={cls}>
+  <slot />
+</span>
+
+<style>
+  .cl-tag {
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .65rem;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 4px;
+    background: var(--ivory-2, #f0eee6);
+    color: var(--slate-3, #6b655c);
+    border: 1px solid var(--line, #e0d8c9);
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+  }
+  .cl-tag-clay {
+    background: var(--clay-tint, #f3e3db);
+    color: var(--clay-deep, #a64a2c);
+    border-color: var(--clay, #d97757);
+  }
+  .cl-tag-cactus {
+    background: var(--cactus, #d8e5df);
+    color: var(--cactus-deep, #4f6f63);
+    border-color: var(--cactus-deep, #4f6f63);
+  }
+</style>

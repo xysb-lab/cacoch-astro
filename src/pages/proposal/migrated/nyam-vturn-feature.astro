@@ -1,0 +1,39 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="NYAM V-Turn Feature Model"
+  description="NYAM 夏令 21:30-22:59 V 轉特徵研究"
+  status="待看稿"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="NYAM V-Turn Feature Model"
+    description="NYAM 夏令 21:30-22:59 九十根 1K 中 V 轉發生的位置、時間、前序列特徵"
+    eyebrow="HITL 提案"
+    status="待看稿"
+    tags={[{ label: 'research', tone: 'cactus' }, { label: 'G2' }]}
+  />
+
+  <SectionLabel label="Research Scope" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Time" title="21:30-22:59 TPE" description="NYAM 核心時段，90 根 1K" status="運作中" />
+    <Card eyebrow="Pattern" title="V-Turn Detection" description="反轉 K 線組合識別" status="待看稿" />
+    <Card eyebrow="ICT" title="FVG/OB/MSS" description="ICT 概念與 V 轉共振" status="待看稿" />
+  </div>
+
+  <SectionLabel label="Scope Boundary" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="clay">in scope: V-turn location</Tag>
+    <Tag tone="cactus">in scope: time distribution</Tag>
+    <Tag>not in scope: entry/SL/TP</Tag>
+  </div>
+
+</ProposalLayout>

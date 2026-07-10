@@ -1,0 +1,93 @@
+---
+interface Props {
+  title: string;
+  layers: { label: string; nodes: string[] }[];
+}
+
+const { title, layers } = Astro.props;
+---
+
+<div class="cl-flow">
+  {title && <div class="cl-flow-title">{title}</div>}
+  <div class="cl-flow-diagram">
+    {layers.map((layer, i) => (
+      <div class="cl-flow-layer">
+        <div class="cl-flow-layer-label">{layer.label}</div>
+        <div class="cl-flow-layer-nodes">
+          {layer.nodes.map((node, j) => (
+            <>
+              {j > 0 && <span class="cl-flow-arrow">→</span>}
+              <span class="cl-flow-node">{node}</span>
+            </>
+          ))}
+        </div>
+      </div>
+    ))}
+  </div>
+</div>
+
+<style>
+  .cl-flow {
+    margin: 1.5rem 0;
+    background: var(--white, #fff);
+    border: 1px solid var(--line, #e0d8c9);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(20,20,19,.05);
+  }
+  .cl-flow-title {
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    color: var(--slate-3, #6b655c);
+    padding: 12px 16px;
+    background: var(--ivory-2, #f0eee6);
+    border-bottom: 1px solid var(--line, #e0d8c9);
+  }
+  .cl-flow-layer {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    border-bottom: 1px solid var(--line, #e0d8c9);
+  }
+  .cl-flow-layer:last-child { border-bottom: none; }
+  .cl-flow-layer-label {
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--slate-3, #6b655c);
+    background: var(--ivory, #faf9f5);
+    padding: 12px;
+    border-right: 1px solid var(--line, #e0d8c9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .cl-flow-layer-nodes {
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .cl-flow-node {
+    background: var(--ivory-2, #f0eee6);
+    border: 1px solid var(--line, #e0d8c9);
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .78rem;
+    font-weight: 600;
+    color: var(--slate-2, #3d3a35);
+    white-space: nowrap;
+  }
+  .cl-flow-arrow {
+    color: var(--slate-4, #9a9387);
+    font-size: .9rem;
+    font-weight: 700;
+  }
+</style>

@@ -1,0 +1,46 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Hermes DeepSeek Optimization"
+  description="Hermes Agent 與 DeepSeek 模型整合優化記錄"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Hermes DeepSeek Optimization"
+    description="Hermes Agent 與 DeepSeek 模型整合優化記錄 — 模型切換、成本控制、效能調教"
+    eyebrow="HITL 常設展"
+    status="已完成"
+  />
+
+  <SectionLabel label="Optimizations" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="2026-07-09" title="Default model: deepseek-v4-flash" description="從 qwen3-235b 切換，降低成本 70%" status="已完成" />
+    <Card eyebrow="2026-07-10" title="Peak pricing monitoring" description="自動偵測峰谷定價上線" status="已完成" />
+    <Card eyebrow="2026-07-10" title="CKI card registered" description="deepseek-peak-pricing-2026-07 全殼共享" status="已完成" />
+  </div>
+
+  <SectionLabel label="模型對照" />
+  <table class="mt">
+    <thead><tr><th>Model</th><th>Input (cache miss)</th><th>Output</th></tr></thead>
+    <tbody>
+      <tr><td>deepseek-v4-flash</td><td>$0.14/M</td><td>$0.28/M</td></tr>
+      <tr><td>deepseek-v4-pro</td><td>$0.435/M</td><td>$0.87/M</td></tr>
+    </tbody>
+  </table>
+
+</ProposalLayout>
+
+<style>
+  .mt { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .9rem; background: var(--white); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .mt th { font-family: var(--sans); font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; padding: 8px 12px; background: var(--ivory-2); border-bottom: 2px solid var(--line); text-align: left; color: var(--slate-3); }
+  .mt td { padding: 8px 12px; border-bottom: 1px solid var(--line); }
+</style>

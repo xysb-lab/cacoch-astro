@@ -1,0 +1,33 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+import Badge from '../../../components/Badge.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="CACOCH Portal Design Mock"
+  description="CACOCH 入口網站設計 mockup — 首頁改版提案"
+  status="待看稿"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="CACOCH Portal Design Mock"
+    description="CACOCH 入口網站設計 mockup — 月/週/日視角、SDS Core token 系統、監控儀表板"
+    eyebrow="HITL 提案"
+    status="待看稿"
+    tags={[{ label: 'design', tone: 'clay' }]}
+  />
+
+  <SectionLabel label="Design Elements" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="View" title="月/週/日視角" description="時間軸三種切片" status="待看稿" />
+    <Card eyebrow="System" title="SDS Core Token" description="設計系統核心 token" status="待看稿" />
+    <Card eyebrow="Dashboard" title="監控儀表板" description="系統狀態即時顯示" status="待看稿" />
+  </div>
+
+</ProposalLayout>

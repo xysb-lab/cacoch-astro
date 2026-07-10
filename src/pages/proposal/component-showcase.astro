@@ -1,0 +1,172 @@
+---
+import ProposalLayout from '../../layouts/ProposalLayout.astro';
+import Card from '../../components/Card.astro';
+import Badge from '../../components/Badge.astro';
+import Tag from '../../components/Tag.astro';
+import SectionLabel from '../../components/SectionLabel.astro';
+import ExhibitHeader from '../../components/ExhibitHeader.astro';
+import CollapsibleSection from '../../components/CollapsibleSection.astro';
+import KPICard from '../../components/KPICard.astro';
+import ComparisonTable from '../../components/ComparisonTable.astro';
+import LifecycleLane from '../../components/LifecycleLane.astro';
+import Button from '../../components/Button.astro';
+import FlowDiagram from '../../components/FlowDiagram.astro';
+import SwimLane from '../../components/SwimLane.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Claudestyle 元件展示"
+  description="P0 + P1 元件實際運作展示，每個元件皆有使用範例。"
+  status="運作中"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+
+  <!-- Hero -->
+  <SectionLabel label="元件庫 v1" />
+
+  <!-- ═══════════ ExhibitHeader ═══════════ -->
+  <SectionLabel>ExhibitHeader</SectionLabel>
+  <ExhibitHeader
+    title="Astro 7 元件庫"
+    description="Claudestyle Design System 的 30 個 React 元件已映射為 Astro 7 元件。P0 已完成，P1 建置中。"
+    eyebrow="Claudestyle · Astro 7"
+    status="運作中"
+    tags={[
+      { label: 'G5', tone: 'clay' },
+      { label: 'strategy', tone: 'cactus' },
+      { label: '2026-07-10' }
+    ]}
+  />
+
+  <!-- ═══════════ Card ═══════════ -->
+  <SectionLabel>Card（2 欄網格）</SectionLabel>
+  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px' }}>
+    <Card
+      eyebrow="提案"
+      title="NYAM Expert Agent"
+      description="建造四個 Expert Agent 組成量化研究體系。資料庫 520K 根 K 棒已完備。"
+      status="待看稿"
+      date="2026-07-04"
+    />
+    <Card
+      eyebrow="展品"
+      title="Fleet Self-Growth Loop"
+      description="v2.2 雙感知源 + 收斂加權 + 完整評估三態。GATE 1 PASS。"
+      status="已完成"
+      date="2026-07-09"
+      tags={['CKI']}
+    />
+  </div>
+
+  <!-- 3 col grid -->
+  <SectionLabel>Card（3 欄網格）</SectionLabel>
+  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '12px', marginTop: '12px' }}>
+    <Card title="Agent R" description="Research Expert Agent 第二件作品" status="待看稿" date="2026-07-09" />
+    <Card title="迴圈圖表元件化" description="Mermaid.js + Claudestyle SVG" status="已完成" date="2026-07-08" />
+    <Card title="費半相關性研究" description="SOX 與台指期夜盤基差分析" status="待看稿" date="2026-07-07" />
+  </div>
+
+  <!-- ═══════════ Badge ═══════════ -->
+  <SectionLabel>Badge（來源可信度 / 狀態）</SectionLabel>
+  <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '12px' }}>
+    <Badge tone="official">官方</Badge>
+    <Badge tone="etymology">語源學</Badge>
+    <Badge tone="speculation">推測</Badge>
+    <Badge tone="clay">待看稿</Badge>
+    <Badge tone="cactus">已完成</Badge>
+    <Badge tone="active">運作中</Badge>
+    <Badge tone="default">預設</Badge>
+  </div>
+
+  <!-- ═══════════ Tag ═══════════ -->
+  <SectionLabel>Tag（分類 / 標籤）</SectionLabel>
+  <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap', marginBottom: '12px' }}>
+    <Tag tone="clay">提案</Tag>
+    <Tag tone="cactus">展品</Tag>
+    <Tag>儀表板</Tag>
+    <Tag>工具</Tag>
+    <Tag tone="clay">G5</Tag>
+    <Tag tone="cactus">strategy</Tag>
+  </div>
+
+  <!-- ═══════════ CollapsibleSection ═══════════ -->
+  <SectionLabel>CollapsibleSection（可折疊區塊）</SectionLabel>
+  <CollapsibleSection label="展開查看完整內容">
+    <p>這是折疊區域內的內容。點擊上方按鈕可展開/收起。適合放 fusion transcript、詳細規格、較長的附錄。</p>
+    <ul>
+      <li>支援任意 HTML 內容</li>
+      <li>可巢狀</li>
+      <li>無外部依賴</li>
+    </ul>
+  </CollapsibleSection>
+  <CollapsibleSection label="第二個折疊區塊">
+    <p>多個區塊可獨立控制，互不影響。</p>
+  </CollapsibleSection>
+
+  <!-- ═══════════ ComparisonTable ═══════════ -->
+  <SectionLabel>ComparisonTable（左右對比）</SectionLabel>
+  <ComparisonTable
+    left={{ title: 'Before（獨立 HTML）', items: [
+      { label: 'Layout', value: '各頁自訂' },
+      { label: 'Nav', value: '無' },
+      { label: 'Sidebar', value: '無' },
+      { label: 'font-size', value: '不一致' },
+      { label: '維護', value: '手動' },
+    ]}}
+    right={{ title: 'After（Astro 7）', items: [
+      { label: 'Layout', value: 'ProposalLayout' },
+      { label: 'Nav', value: 'Sticky + 回展廳' },
+      { label: 'Sidebar', value: 'Metadata + TOC' },
+      { label: 'font-size', value: '16px 統一' },
+      { label: '維護', value: '一鍵 build' },
+    ]}}
+  />
+
+  <!-- ═══════════ LifecycleLane ═══════════ -->
+  <SectionLabel>LifecycleLane（時間軸）</SectionLabel>
+  <LifecycleLane items={[
+    { title: 'Phase 1 完成', desc: 'Astro 7 專案 + Pipeline + 8 元件', status: 'done', tags: ['2026-07-10'] },
+    { title: 'P1 元件建置', desc: 'CollapsibleSection / KPICard / ComparisonTable / Button / LifecycleLane', status: 'active', tags: ['進行中'] },
+    { title: 'P2 元件建置', desc: 'FlowDiagram / SwimLane / PipelineFlow', status: 'pending', tags: ['待啟動'] },
+    { title: '57 頁遷移', desc: 'HTML→.astro 批次轉換', status: 'pending', tags: ['~19h'] },
+  ]} />
+
+  <!-- ═══════════ Button ═══════════ -->
+  <SectionLabel>Button</SectionLabel>
+  <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap' }}>
+    <Button>主要按鈕</Button>
+    <Button tone="ghost">次要按鈕</Button>
+    <Button href="https://hitl.superportia.dev">連結按鈕</Button>
+  </div>
+
+  <!-- ═══════════ FlowDiagram ═══════════ -->
+  <SectionLabel>FlowDiagram（流程圖）</SectionLabel>
+  <FlowDiagram
+    title="系統架構流程"
+    layers={[
+      { label: 'AGENT', nodes: ['Claude Code', 'Codex', 'Hermes', 'Antigravity'] },
+      { label: 'BUILD', nodes: ['Astro 7', 'Rust Compiler', 'Static HTML'] },
+      { label: 'DEPLOY', nodes: ['Cloudflare Tunnel', 'hitl.superportia.dev'] },
+    ]}
+  />
+
+  <!-- ═══════════ SwimLane ═══════════ -->
+  <SectionLabel>SwimLane（泳道圖）</SectionLabel>
+  <SwimLane
+    connector="astro-build-and-deploy.sh"
+    lanes={[
+      { label: 'Agent', nodes: [
+        { name: 'Claude Code' }, { name: 'Codex' }, { name: 'Hermes' }, { name: 'Antigravity' }
+      ]},
+      { label: 'Build', nodes: [
+        { name: 'Astro 7', accent: true }, { name: 'Content Layer' }, { name: 'Layout' }, { name: 'Static HTML' }
+      ]},
+      { label: 'Deploy', nodes: [
+        { name: 'Cloudflare' }, { name: 'portal/' }, { name: 'Users' }
+      ]},
+    ]}
+  />
+
+</ProposalLayout>

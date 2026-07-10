@@ -1,0 +1,43 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+import Badge from '../../../components/Badge.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="HITL CMS v4"
+  description="HITL 內容管理系統 v4 — registry, board, cover, overlay 統一管理"
+  status="待看稿"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="HITL CMS v4"
+    description="HITL 內容管理系統 v4 — registry, board, cover, overlay 統一管理"
+    eyebrow="HITL 提案"
+    status="待看稿"
+  />
+
+  <SectionLabel label="Components" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Registry" title="hitl-registry.json" description="v3-gstac schema，77 cards" status="運作中" />
+    <Card eyebrow="Board" title="瀑布流 SPA" description="卡片展廳，5 展覽群組" status="運作中" />
+    <Card eyebrow="Covers" title="SVG 封面圖" description="每張卡片封面圖" status="待看稿" />
+    <Card eyebrow="Overlay" title="Card Detail Overlay" description="點卡片彈出細節" status="待看稿" />
+  </div>
+
+  <SectionLabel label="HRS Pipeline" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="cactus">council fusion</Tag>
+    <Tag tone="clay">vault note</Tag>
+    <Tag>HTML/MD</Tag>
+    <Tag tone="cactus">registry</Tag>
+    <Tag>curl verify</Tag>
+    <Badge tone="official">v3-gstac</Badge>
+  </div>
+
+</ProposalLayout>

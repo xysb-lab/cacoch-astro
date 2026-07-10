@@ -1,0 +1,598 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+  status?: string;
+  ownerAgent?: string;
+  updatedAt?: string;
+  hitl_card_id?: string;
+  nextAction?: string;
+  cover?: string;
+  showTitle?: boolean;
+}
+const {
+  title,
+  description,
+  status,
+  ownerAgent,
+  updatedAt,
+  hitl_card_id,
+  nextAction,
+  cover,
+  showTitle = true,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} — CacoCh HITL 展廳</title>
+    <meta name="description" content={description || ''} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Noto+Serif+TC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+    <style>
+      /* ═══════════════ Tokens ═══════════════ */
+      :root {
+        --ivory: #faf9f5;
+        --ivory-2: #f0eee6;
+        --oat: #e3dacc;
+        --clay: #d97757;
+        --clay-deep: #a64a2c;
+        --clay-tint: #f3e3db;
+        --slate: #141413;
+        --slate-2: #3d3a35;
+        --slate-3: #6b655c;
+        --slate-4: #9a9387;
+        --white: #ffffff;
+        --cactus: #d8e5df;
+        --cactus-deep: #4f6f63;
+        --line: #e0d8c9;
+        --shadow: 0 2px 12px rgba(20,20,19,0.06);
+        --radius: 10px;
+        --serif: 'Newsreader', 'Noto Serif TC', Georgia, serif;
+        --sans: 'Hanken Grotesk', 'Noto Sans TC', system-ui, sans-serif;
+        --mono: 'Space Mono', ui-monospace, monospace;
+      }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html { scroll-behavior: smooth; }
+      body {
+        background: var(--ivory);
+        color: var(--slate-2);
+        font-family: var(--serif);
+        font-size: 16px;
+        line-height: 1.75;
+        -webkit-font-smoothing: antialiased;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* ═══════════════ Nav Bar ═══════════════ */
+      nav.top-nav {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: var(--white);
+        border-bottom: 1px solid var(--line);
+        padding: 0 20px;
+        font-family: var(--sans);
+        backdrop-filter: blur(8px);
+      }
+      nav.top-nav .inner {
+        max-width: 1300px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        height: 48px;
+      }
+      nav.top-nav .brand {
+        font: 600 14px/1 var(--serif);
+        color: var(--slate);
+        letter-spacing: -0.01em;
+        margin-right: auto;
+      }
+      nav.top-nav .brand em {
+        font-style: normal;
+        color: var(--clay-deep);
+      }
+      nav.top-nav a {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--slate-2);
+        text-decoration: none;
+        padding: 4px 10px;
+        border-radius: 6px;
+        transition: background 0.15s;
+      }
+      nav.top-nav a:hover {
+        background: var(--ivory-2);
+        color: var(--clay-deep);
+      }
+      nav.top-nav .back {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        color: var(--clay-deep);
+      }
+
+      /* ═══════════════ Page Layout ═══════════════ */
+      .page-wrap {
+        flex: 1;
+        display: flex;
+        max-width: 1360px;
+        margin: 0 auto;
+        width: 100%;
+        padding: 0 20px;
+        gap: 30px;
+      }
+
+      /* ═══════════════ Sidebar ═══════════════ */
+      aside.sidebar {
+        width: 240px;
+        flex-shrink: 0;
+        padding: 32px 0 0 0;
+        font-family: var(--sans);
+      }
+      aside.sidebar .sticky {
+        position: sticky;
+        top: 68px;
+      }
+      /* Card metadata */
+      .meta-card {
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 16px;
+        margin-bottom: 18px;
+        font-size: 13px;
+        box-shadow: var(--shadow);
+      }
+      .meta-card .label {
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--slate-3);
+        margin-bottom: 2px;
+      }
+      .meta-card .value {
+        margin-bottom: 10px;
+        color: var(--slate-2);
+      }
+      .meta-card .value:last-child {
+        margin-bottom: 0;
+      }
+      .meta-card .status-badge {
+        display: inline-block;
+        font-size: 11px;
+        font-weight: 700;
+        padding: 2px 8px;
+        border-radius: 999px;
+        background: var(--clay-tint);
+        color: var(--clay-deep);
+      }
+      .meta-card .status-badge.done {
+        background: var(--cactus);
+        color: var(--cactus-deep);
+      }
+      .meta-card .cover-img {
+        width: 100%;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 6px;
+        margin-bottom: 10px;
+        background: var(--ivory-2);
+      }
+      /* TOC */
+      .toc { font-size: 13px; }
+      .toc .toc-label {
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+        color: var(--slate-3);
+        margin-bottom: 8px;
+        padding-bottom: 6px;
+        border-bottom: 1px solid var(--line);
+      }
+      .toc a {
+        display: block;
+        padding: 4px 0;
+        color: var(--slate-3);
+        text-decoration: none;
+        transition: color 0.12s;
+        line-height: 1.4;
+      }
+      .toc a:hover, .toc a.active {
+        color: var(--clay-deep);
+      }
+      .toc .h2-link { padding-left: 0; font-weight: 600; }
+      .toc .h3-link { padding-left: 12px; font-size: 12px; }
+
+      /* ═══════════════ Main Content ═══════════════ */
+      main.content {
+        flex: 1;
+        min-width: 0;
+        padding: 32px 0 60px;
+        max-width: 880px;
+      }
+      /* Article typography */
+      .article h1 {
+        font-family: var(--serif);
+        font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+        font-weight: 600;
+        line-height: 1.15;
+        color: var(--slate);
+        margin: 0 0 8px;
+        letter-spacing: -0.02em;
+      }
+      .article .lead {
+        font-size: 1.05rem;
+        color: var(--slate-3);
+        margin-bottom: 28px;
+        max-width: 65ch;
+        line-height: 1.6;
+      }
+      .article h2 {
+        font-family: var(--serif);
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: var(--slate);
+        margin: 2rem 0 0.75rem;
+        padding-top: 0.5rem;
+        line-height: 1.2;
+      }
+      .article h3 {
+        font-family: var(--serif);
+        font-size: 1.15rem;
+        font-weight: 600;
+        color: var(--slate-2);
+        margin: 1.5rem 0 0.5rem;
+        line-height: 1.25;
+      }
+      .article h4 {
+        font-size: 1rem;
+        font-weight: 600;
+        margin: 1.2rem 0 0.4rem;
+      }
+      .article p {
+        margin-bottom: 1rem;
+        max-width: 70ch;
+      }
+      .article ul, .article ol {
+        margin: 0 0 1rem 1.4rem;
+      }
+      .article li {
+        margin-bottom: 0.3rem;
+      }
+      .article strong {
+        font-weight: 600;
+        color: var(--slate);
+      }
+      .article a {
+        color: var(--clay-deep);
+        text-decoration: underline;
+        text-underline-offset: 0.15em;
+        text-decoration-color: color-mix(in oklab, var(--clay) 50%, transparent);
+      }
+      .article a:hover {
+        text-decoration-color: var(--clay-deep);
+      }
+      .article code {
+        font-family: var(--mono);
+        font-size: 0.85em;
+        background: var(--ivory-2);
+        padding: 0.15em 0.4em;
+        border-radius: 4px;
+      }
+      .article pre {
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 16px;
+        overflow-x: auto;
+        font-family: var(--mono);
+        font-size: 0.82rem;
+        line-height: 1.5;
+        margin-bottom: 1rem;
+      }
+      .article blockquote {
+        border-left: 3px solid var(--clay);
+        padding: 8px 16px;
+        margin: 0 0 1rem;
+        color: var(--slate-3);
+        background: var(--clay-tint);
+        border-radius: 0 var(--radius) var(--radius) 0;
+      }
+      .article table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 1rem;
+        font-size: 0.9rem;
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        overflow: hidden;
+      }
+      .article th {
+        text-align: left;
+        font-family: var(--sans);
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--slate-3);
+        padding: 10px 12px;
+        border-bottom: 2px solid var(--line);
+        background: var(--ivory-2);
+      }
+      .article td {
+        padding: 8px 12px;
+        border-bottom: 1px solid var(--line);
+      }
+      .article tr:last-child td {
+        border-bottom: none;
+      }
+      .article hr {
+        border: none;
+        border-top: 1px solid var(--line);
+        margin: 2rem 0;
+      }
+      .article img {
+        max-width: 100%;
+        border-radius: var(--radius);
+        margin: 1rem 0;
+      }
+      .article .eyebrow {
+        font-family: var(--sans);
+        font-size: 0.72rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+        color: var(--clay-deep);
+        margin-bottom: 6px;
+      }
+
+      /* ═══════════════ Footer ═══════════════ */
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 18px 24px;
+        font-family: var(--sans);
+        font-size: 12px;
+        color: var(--slate-3);
+        text-align: center;
+      }
+      footer a {
+        color: var(--clay-deep);
+        text-decoration: none;
+      }
+      footer a:hover {
+        text-decoration: underline;
+      }
+
+      /* ═══════════════ AI Widget ═══════════════ */
+      .ai-widget {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        z-index: 200;
+      }
+      .ai-widget .toggle {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: var(--clay);
+        color: var(--white);
+        border: none;
+        cursor: pointer;
+        font-size: 20px;
+        box-shadow: 0 4px 14px rgba(20,20,19,0.15);
+        transition: transform 0.2s;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .ai-widget .toggle:hover {
+        transform: scale(1.08);
+      }
+      .ai-widget .panel {
+        display: none;
+        position: absolute;
+        bottom: 54px;
+        right: 0;
+        width: 320px;
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        box-shadow: 0 8px 30px rgba(20,20,19,0.12);
+        padding: 16px;
+        font-family: var(--sans);
+      }
+      .ai-widget .panel.open { display: block; }
+      .ai-widget .panel .q {
+        font-size: 13px;
+        font-weight: 600;
+        margin-bottom: 8px;
+      }
+      .ai-widget .panel input {
+        width: 100%;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 8px 10px;
+        font-size: 13px;
+        font-family: var(--sans);
+        margin-bottom: 8px;
+        outline: none;
+      }
+      .ai-widget .panel input:focus {
+        border-color: var(--clay);
+      }
+      .ai-widget .panel .answer {
+        font-size: 13px;
+        color: var(--slate-2);
+        line-height: 1.5;
+        max-height: 200px;
+        overflow-y: auto;
+      }
+      .ai-widget .panel .answer .loading {
+        color: var(--slate-3);
+      }
+
+      /* ═══════════════ Responsive ═══════════════ */
+      @media (max-width: 860px) {
+        .page-wrap { flex-direction: column; padding: 0 14px; }
+        aside.sidebar { width: 100%; padding-top: 16px; }
+        aside.sidebar .sticky { position: static; }
+        main.content { padding-top: 16px; }
+        .ai-widget .panel { width: 280px; right: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Nav Bar -->
+    <nav class="top-nav">
+      <div class="inner">
+        <a href="/" class="back">← 回展廳</a>
+        <span class="brand">CacoCh · <em>HITL</em></span>
+        <a href="/">瀑布流</a>
+      </div>
+    </nav>
+
+    <!-- Page Layout -->
+    <div class="page-wrap">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="sticky">
+          <div class="meta-card">
+            {cover && <img src={cover} alt="" class="cover-img" />}
+            <div class="label">狀態</div>
+            <div class="value"><span class="status-badge">{status || '—'}</span></div>
+            {ownerAgent && <><div class="label">提案者</div><div class="value">{ownerAgent}</div></>}
+            {updatedAt && <><div class="label">更新時間</div><div class="value">{updatedAt}</div></>}
+            {hitl_card_id && <><div class="label">卡片 ID</div><div class="value" style="font-family:var(--mono);font-size:11px">{hitl_card_id}</div></>}
+            {nextAction && <><div class="label">下一步</div><div class="value" style="font-size:12px">{nextAction}</div></>}
+          </div>
+          <div class="toc" id="toc">
+            <div class="toc-label">目錄</div>
+            <!-- Filled by JS -->
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="content">
+        <article class="article">
+          {showTitle && <h1>{title}</h1>}
+          {description && <p class="lead">{description}</p>}
+          <slot />
+        </article>
+      </main>
+    </div>
+
+    <!-- AI Widget -->
+    <div class="ai-widget" id="aiWidget">
+      <div class="panel" id="aiPanel">
+        <div class="q">問提案內容</div>
+        <input type="text" id="aiInput" placeholder="例如：下一步是什麼？" />
+        <div class="answer" id="aiAnswer"></div>
+      </div>
+      <button class="toggle" id="aiToggle" aria-label="AI 助手">✦</button>
+    </div>
+
+    <footer>
+      <a href="/">← 返回 HITL 展廳</a>
+      <span style="margin:0 8px">·</span>
+      CacoCh 艦隊 · HITL Registry v3
+    </footer>
+
+    <script>
+      // ── TOC auto-generation ──
+      document.addEventListener('DOMContentLoaded', () => {
+        const toc = document.getElementById('toc');
+        if (!toc) return;
+        const headings = document.querySelectorAll('.article h2, .article h3');
+        if (headings.length === 0) {
+          toc.style.display = 'none';
+          return;
+        }
+        headings.forEach((h, i) => {
+          if (!h.id) {
+            h.id = 'section-' + i;
+          }
+          const a = document.createElement('a');
+          a.href = '#' + h.id;
+          a.textContent = h.textContent;
+          a.className = h.tagName === 'H2' ? 'h2-link' : 'h3-link';
+          toc.appendChild(a);
+        });
+
+        // ── Scroll spy ──
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              toc.querySelectorAll('a').forEach((a) => a.classList.remove('active'));
+              const id = entry.target.id;
+              const link = toc.querySelector(`a[href="#${id}"]`);
+              if (link) link.classList.add('active');
+            }
+          });
+        }, { rootMargin: '-80px 0px -70% 0px' });
+        headings.forEach((h) => observer.observe(h));
+      });
+
+      // ── AI Widget ──
+      const aiToggle = document.getElementById('aiToggle');
+      const aiPanel = document.getElementById('aiPanel');
+      const aiInput = document.getElementById('aiInput');
+      const aiAnswer = document.getElementById('aiAnswer');
+
+      aiToggle.addEventListener('click', () => {
+        aiPanel.classList.toggle('open');
+        if (aiPanel.classList.contains('open')) {
+          aiInput.focus();
+        }
+      });
+
+      aiInput.addEventListener('keydown', async (e) => {
+        if (e.key !== 'Enter' || !aiInput.value.trim()) return;
+        const question = aiInput.value.trim();
+        aiAnswer.innerHTML = '<div class="loading">思考中…</div>';
+
+        // Try CF Workers AI endpoint if available
+        try {
+          const res = await fetch('/api/ask', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              question,
+              context: document.title + ' — ' + (document.querySelector('.article')?.textContent?.substring(0, 2000) || ''),
+            }),
+          });
+          if (res.ok) {
+            const data = await res.json();
+            aiAnswer.textContent = data.answer || '無法回答';
+          } else {
+            throw new Error('API unavailable');
+          }
+        } catch {
+          // Fallback: extract relevant text from page
+          const article = document.querySelector('.article');
+          if (article) {
+            const text = article.textContent || '';
+            const words = question.split(/\s+/).filter((w) => w.length > 1);
+            const found = words.some((w) => text.includes(w));
+            aiAnswer.textContent = found
+              ? '找到相關內容，請參考上方文章段落。'
+              : '此問題未在當前提案中直接提及。請試著在頁面中搜尋關鍵字。';
+          } else {
+            aiAnswer.textContent = '無法取得頁面內容進行分析。';
+          }
+        }
+      });
+    </script>
+  </body>
+</html>

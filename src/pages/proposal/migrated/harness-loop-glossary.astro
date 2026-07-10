@@ -1,0 +1,40 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+import Badge from '../../../components/Badge.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Harness Loop Glossary"
+  description="Harness & Loop Engineering 術語表 — 全殼共用詞彙定義"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Harness Loop Glossary"
+    description="Harness & Loop Engineering 術語表 — 全殼共用詞彙定義"
+    eyebrow="HITL 常設展"
+    status="已完成"
+  />
+
+  <SectionLabel label="Key Terms" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="H" title="Harness" description="Agent 的行為框架、安全邊界、回饋迴路" status="已定義" />
+    <Card eyebrow="L" title="Loop" description="品質/工具/上下文/策略四型重複工作循環" status="已定義" />
+    <Card eyebrow="G" title="Gate" description="機械化閘門，不依賴 agent 記憶" status="已定義" />
+    <Card eyebrow="C" title="Checkpoint" description="跨殼記憶共享，append-only JSONL" status="已定義" />
+  </div>
+
+  <SectionLabel label="Status" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="cactus">active</Tag>
+    <Tag tone="clay">全殼共用</Tag>
+    <Badge tone="official">SSoT</Badge>
+  </div>
+
+</ProposalLayout>

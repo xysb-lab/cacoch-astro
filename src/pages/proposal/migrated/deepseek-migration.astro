@@ -1,0 +1,52 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Badge from '../../../components/Badge.astro';
+import Card from '../../../components/Card.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="DeepSeek Migration"
+  description="DeepSeek API 遷移計畫 — 從 OpenAI 相容 API 遷移至 DeepSeek 原生 API"
+  status="運作中"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="DeepSeek Migration"
+    description="DeepSeek API 遷移計畫 — 從 OpenAI 相容 API 遷移至 DeepSeek 原生 API，含峰谷定價因應策略"
+    eyebrow="HITL 提案"
+    status="運作中"
+    tags={[{ label: 'infra', tone: 'clay' }]}
+  />
+
+  <SectionLabel label="Migration Status" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="已完成" title="Hermes 模型切換" description="deepseek-v4-flash 已設為預設模型" status="已完成" date="2026-07-09" />
+    <Card eyebrow="已完成" title="峰谷定價監控" description="deepseek-price-watch cron 每週一 09:00" status="已完成" date="2026-07-10" />
+    <Card eyebrow="待辦" title="DeepSeek CKI 卡" description="deepseek-peak-pricing-2026-07 已註冊" status="已完成" date="2026-07-10" />
+  </div>
+
+  <SectionLabel label="Pricing Strategy" />
+  <table class="mt">
+    <thead><tr><th>時段</th><th>北京時間</th><th>價格倍率</th></tr></thead>
+    <tbody>
+      <tr><td>高峰</td><td>09:00-12:00, 14:00-18:00</td><td>2x</td></tr>
+      <tr><td>離峰</td><td>其他時段</td><td>1x</td></tr>
+    </tbody>
+  </table>
+
+  <div style="margin-top:1rem;display:flex;gap:6px">
+    <Badge tone="cactus">monitor active</Badge>
+    <Badge tone="clay">peak pricing</Badge>
+  </div>
+
+</ProposalLayout>
+
+<style>
+  .mt { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .9rem; background: var(--white); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .mt th { font-family: var(--sans); font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; padding: 8px 12px; background: var(--ivory-2); border-bottom: 2px solid var(--line); text-align: left; color: var(--slate-3); }
+  .mt td { padding: 8px 12px; border-bottom: 1px solid var(--line); }
+</style>

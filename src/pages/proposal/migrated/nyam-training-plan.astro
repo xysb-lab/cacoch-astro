@@ -1,0 +1,53 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import Card from '../../../components/Card.astro';
+import Badge from '../../../components/Badge.astro';
+import Tag from '../../../components/Tag.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+const body = `在 HITL 展廳的架構下，NYAM（Night Yield Amplitude Monitor，夜盤振幅監控）是 CacoCh 艦隊在量化交易領域的核心能力。本文將完整介紹 NYAM 的訓練計畫。`;
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="NYAM Training Plan"
+  description="NYAM 量化交易訓練計畫 — 從資料清洗到策略回測的完整路徑"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+
+  <ExhibitHeader
+    title="NYAM Training Plan"
+    description="NYAM 量化交易訓練計畫 — 從資料清洗到策略回測的完整路徑"
+    eyebrow="HITL 提案 · 遷移測試"
+    status="已完成"
+  />
+
+  <SectionLabel label="Overview" />
+  <p>在 HITL 展廳的架構下，NYAM（Night Yield Amplitude Monitor，夜盤振幅監控）是 CacoCh 艦隊在量化交易領域的核心能力。本文將完整介紹 NYAM 的訓練計畫。</p>
+
+  <SectionLabel label="Pipeline" />
+  <table class="mt">
+    <thead><tr><th>階段</th><th>內容</th><th>時程</th></tr></thead>
+    <tbody>
+      <tr><td>Phase 0</td><td>資料清洗自動化（fswatch daemon）</td><td>已完成</td></tr>
+      <tr><td>Phase 1</td><td>SPSS 統計引擎</td><td>進行中</td></tr>
+      <tr><td>Phase 2</td><td>Highcharts 視覺化</td><td>待啟動</td></tr>
+      <tr><td>Phase 3</td><td>NQ 量化專家 agent</td><td>待啟動</td></tr>
+    </tbody>
+  </table>
+
+  <div style="display:flex;gap:8px;margin-top:1rem">
+    <Badge tone="cactus">active</Badge>
+    <Badge tone="clay">NYAM</Badge>
+    <Badge tone="speculation">training</Badge>
+  </div>
+
+</ProposalLayout>
+
+<style>
+  .mt { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .9rem; }
+  .mt th { font-family: var(--sans); font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; padding: 8px 12px; background: var(--ivory-2); border-bottom: 2px solid var(--line); text-align: left; color: var(--slate-3); }
+  .mt td { padding: 8px 12px; border-bottom: 1px solid var(--line); }
+</style>

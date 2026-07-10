@@ -1,0 +1,38 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+import Badge from '../../../components/Badge.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Claudestyle Design System"
+  description="Claudestyle 設計系統盤點 — 色票、字體、元件、指南"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Claudestyle Design System"
+    description="Claudestyle 設計系統完整盤點 — 30 元件 × 8 分類 × tokens × guidelines"
+    eyebrow="HITL 常設展"
+    status="已完成"
+  />
+
+  <SectionLabel label="Token Categories" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Tokens" title="Colors" description="ivory/clay/slate/cactus 系統" status="✅ 已映射" />
+    <Card eyebrow="Tokens" title="Typography" description="Newsreader/Hanken/Space Mono" status="✅ 已映射" />
+    <Card eyebrow="Tokens" title="Spacing" description="8px scale system" status="✅ 已映射" />
+    <Card eyebrow="Tokens" title="Elevation" description="shadow soft/warm/diffuse" status="✅ 已映射" />
+  </div>
+
+  <SectionLabel label="DS Location" />
+  <div style="background:var(--white);border:1px solid var(--line);border-radius:8px;padding:12px 16px;font-family:var(--mono);font-size:.78rem;color:var(--slate-3)">
+    /Volumes/AG/Claudestyle Design System/
+  </div>
+
+</ProposalLayout>

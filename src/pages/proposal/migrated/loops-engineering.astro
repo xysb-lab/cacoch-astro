@@ -1,0 +1,47 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Badge from '../../../components/Badge.astro';
+import Card from '../../../components/Card.astro';
+import KPICard from '../../../components/KPICard.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Loops Engineering"
+  description="Loop Engineering 系統圖與白板圖 — 四型迴圈、品質心法、token 管理"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Loops Engineering"
+    description="Loop Engineering 系統圖與白板圖 — 四型迴圈、品質心法、token 管理"
+    eyebrow="HITL 常設展"
+    status="已完成"
+  />
+
+  <KPICard items={[
+    { label: 'Loop Types', value: '4', trend: 'flat' },
+    { label: 'Quality Gates', value: '3', trend: 'flat' },
+    { label: 'Fusion Rounds', value: '2', trend: 'flat' },
+  ]} />
+
+  <SectionLabel label="Four Loop Types" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Type 1" title="Quality Loop" description="輸出品質不足 → 檢查 → 修正 → 重新生成" status="運作中" />
+    <Card eyebrow="Type 2" title="Tool Loop" description="工具失敗 → 重試/換參數/換工具" status="運作中" />
+    <Card eyebrow="Type 3" title="Context Loop" description="上下文不足 → 補充資訊 → 重新框架" status="運作中" />
+    <Card eyebrow="Type 4" title="Strategy Loop" description="策略偏離 → 重新評估目標 → 換策略" status="運作中" />
+  </div>
+
+  <SectionLabel label="Design Rules" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1rem">
+    <Badge tone="official">KISS</Badge>
+    <Badge tone="etymology">DRY</Badge>
+    <Badge tone="clay">Fail-fast</Badge>
+    <Badge tone="speculation">Evidence-first</Badge>
+  </div>
+
+</ProposalLayout>

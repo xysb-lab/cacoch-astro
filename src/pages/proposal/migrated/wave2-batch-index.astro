@@ -1,0 +1,39 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+
+const pages = [
+  { slug: 'hierarchy-board-visio-mockup', title: 'Hierarchy Board Visio Mockup', desc: '層級式白板 Visio 原型' },
+  { slug: 'hierarchy-board-visio-proposal', title: 'Hierarchy Board Visio Proposal', desc: '層級式白板視覺化提案' },
+  { slug: 'council-memory-proposal', title: 'Council Memory Proposal', desc: '統一入口提案評估' },
+  { slug: 'tee-nlm-pipeline-proposal', title: 'TEE NLM Pipeline Proposal', desc: '老王 pipeline 整合' },
+  { slug: 'clippings-weekly-loop', title: 'Clippings Weekly Loop', desc: '每週情報消化與 CKI 升級' },
+  { slug: 'laowang-method-mastery', title: 'Laowang Method Mastery', desc: '老王方法掌握與驗證' },
+];
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Wave 2 Batch Migration Index"
+  description="第二波 6 頁遷移索引"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Wave 2 Migration Index"
+    description="第二波輕度互動頁面遷移 — 6 頁一次性轉換"
+    eyebrow="HITL 遷移"
+    status="已完成"
+  />
+
+  <SectionLabel label="Pages" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    {pages.map(p => (
+      <Card eyebrow={p.slug} title={p.title} description={p.desc} status="已完成" date="2026-07-10" />
+    ))}
+  </div>
+
+</ProposalLayout>

@@ -1,0 +1,38 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="WorkBuddy Research Exhibition"
+  description="WorkBuddy 研究展 — 工具評估、架構規劃、POC 結果"
+  status="待看稿"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="WorkBuddy Research Exhibition"
+    description="WorkBuddy 研究展 — 工具評估、架構規劃、POC 結果"
+    eyebrow="HITL 提案"
+    status="待看稿"
+  />
+
+  <SectionLabel label="Research Areas" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Tool" title="WorkBuddy Evaluation" description="功能對照、成本分析、整合難度" status="已完成" />
+    <Card eyebrow="Arch" title="Integration Plan" description="與現有 cacoch 架構對接" status="已完成" />
+    <Card eyebrow="POC" title="Proof of Concept" description="最小可用原型驗證" status="已完成" />
+  </div>
+
+  <SectionLabel label="Tags" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="clay">research</Tag>
+    <Tag tone="cactus">tool</Tag>
+    <Tag>POC</Tag>
+  </div>
+
+</ProposalLayout>

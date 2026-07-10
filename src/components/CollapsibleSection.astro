@@ -1,0 +1,59 @@
+---
+interface Props {
+  label: string;
+  open?: boolean;
+}
+
+const { label, open = false } = Astro.props;
+const attrs = open ? { open: '' } : {};
+---
+
+<details class="cl-collapse" {...attrs}>
+  <summary class="cl-collapse-toggle"><span>{label}</span></summary>
+  <div class="cl-collapse-body">
+    <slot />
+  </div>
+</details>
+
+<style>
+  .cl-collapse {
+    margin-bottom: .75rem;
+    border: 1px solid var(--line, #e0d8c9);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--white, #fff);
+  }
+  .cl-collapse-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .85rem;
+    font-weight: 600;
+    color: var(--slate, #141413);
+    cursor: pointer;
+    list-style: none;
+    transition: background .12s;
+    user-select: none;
+  }
+  .cl-collapse-toggle::-webkit-details-marker { display: none; }
+  .cl-collapse-toggle::after {
+    content: '+';
+    font-family: var(--mono, 'Space Mono', monospace);
+    font-size: 1rem;
+    color: var(--clay, #d97757);
+    margin-left: 8px;
+  }
+  .cl-collapse[open] .cl-collapse-toggle::after {
+    content: '\2212';
+  }
+  .cl-collapse-toggle:hover {
+    background: var(--ivory-2, #f0eee6);
+  }
+  .cl-collapse-body {
+    padding: 14px 16px;
+    border-top: 1px solid var(--line, #e0d8c9);
+    background: var(--ivory, #faf9f5);
+  }
+</style>

@@ -1,0 +1,97 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+  eyebrow?: string;
+  status?: string;
+  tags?: { label: string; tone?: string }[];
+}
+
+const { title, description, eyebrow, status, tags = [] } = Astro.props;
+---
+
+<div class="cl-exhibit-header">
+  {eyebrow && <div class="cl-exhibit-eyebrow">{eyebrow}</div>}
+  <h1 class="cl-exhibit-title">{title}</h1>
+  {description && <p class="cl-exhibit-desc">{description}</p>}
+  {(status || tags.length > 0) && (
+    <div class="cl-exhibit-meta">
+      {status && <span class="cl-exhibit-status">{status}</span>}
+      {tags.map((t) => (
+        <span class={`cl-exhibit-tag${t.tone ? ` cl-exhibit-tag-${t.tone}` : ''}`}>{t.label}</span>
+      ))}
+    </div>
+  )}
+</div>
+
+<style>
+  .cl-exhibit-header {
+    text-align: center;
+    padding: 2rem 0 1.5rem;
+    border-bottom: 1px solid var(--line, #e0d8c9);
+    margin-bottom: 2rem;
+  }
+  .cl-exhibit-eyebrow {
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .18em;
+    color: var(--clay-deep, #a64a2c);
+    margin-bottom: .4rem;
+  }
+  .cl-exhibit-title {
+    font-family: var(--serif, 'Newsreader', serif);
+    font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+    font-weight: 600;
+    color: var(--slate, #141413);
+    line-height: 1.08;
+    margin: 0 auto .5rem;
+    max-width: 800px;
+  }
+  .cl-exhibit-desc {
+    font-size: .95rem;
+    color: var(--slate-3, #6b655c);
+    max-width: 600px;
+    margin: 0 auto 1rem;
+    line-height: 1.6;
+  }
+  .cl-exhibit-meta {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .cl-exhibit-status {
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .6rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--clay-tint, #f3e3db);
+    color: var(--clay-deep, #a64a2c);
+    border: 1px solid var(--clay, #d97757);
+  }
+  .cl-exhibit-tag {
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .6rem;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 4px;
+    background: var(--ivory-2, #f0eee6);
+    color: var(--slate-3, #6b655c);
+    border: 1px solid var(--line, #e0d8c9);
+  }
+  .cl-exhibit-tag-clay {
+    background: var(--clay-tint, #f3e3db);
+    color: var(--clay-deep, #a64a2c);
+    border-color: var(--clay, #d97757);
+  }
+  .cl-exhibit-tag-cactus {
+    background: var(--cactus, #d8e5df);
+    color: var(--cactus-deep, #4f6f63);
+    border-color: var(--cactus-deep, #4f6f63);
+  }
+</style>

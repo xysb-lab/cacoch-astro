@@ -1,0 +1,35 @@
+---
+interface Props {
+  label?: string;
+}
+
+const { label } = Astro.props;
+---
+
+<div class="cl-section-label">
+  {label && <span class="cl-section-label-text">{label}</span>}
+  <slot />
+</div>
+
+<style>
+  .cl-section-label {
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .16em;
+    color: var(--clay-deep, #a64a2c);
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--line, #e0d8c9);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .cl-section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--line, #e0d8c9);
+  }
+</style>

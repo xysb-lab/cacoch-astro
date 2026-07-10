@@ -1,0 +1,55 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+import Badge from '../../../components/Badge.astro';
+import KPICard from '../../../components/KPICard.astro';
+import LifecycleLane from '../../../components/LifecycleLane.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Fleet Self-Growth Loop"
+  description="殼自我成長迴路 — 雙感知源、收斂加權、三閘驗證、HOTL 轉向"
+  status="已完成"
+  ownerAgent="Mac CLI 小克 2"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Fleet Self-Growth Loop"
+    description="殼自我成長迴路 — v2.2 雙感知源 + 收斂加權 + HOTL 成果制"
+    eyebrow="HITL 提案"
+    status="已完成"
+    tags={[{ label: 'G6', tone: 'cactus' }, { label: 'strategy' }]}
+  />
+
+  <KPICard items={[
+    { label: 'CKI Cards', value: '40', trend: 'flat' },
+    { label: 'Active', value: '19', change: '+5 新卡', trend: 'up' },
+    { label: '雙源命中', value: '19/34', change: '56%', trend: 'up' },
+  ]} />
+
+  <SectionLabel label="Three Gates" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="W1 ✅" title="知識入庫" description="5 張 Anthropic 能力卡入 CKI，44 條積壓歸檔" status="已完成" date="2026-07-09" />
+    <Card eyebrow="W2 ✅" title="消化自動化" description="intel-digest-weekly.sh，Gemma 4 免費層" status="已完成" date="2026-07-10" />
+    <Card eyebrow="W3 ✅" title="能力驗證" description="growth-demo-gate.sh，跨殼抽卡驗證" status="已完成" date="2026-07-10" />
+  </div>
+
+  <LifecycleLane items={[
+    { title: 'HITL→HOTL 轉向', desc: '夏哥從審批者改為否決者', status: 'done', tags: ['2026-07-10'] },
+    { title: '雙源收斂', desc: 'clipping × intel 跨源撞卡升權', status: 'done', tags: ['W1'] },
+    { title: '每日 Clippings', desc: '03:00 launchd 自動掃描', status: 'active', tags: ['W2'] },
+  ]} />
+
+  <SectionLabel label="Tags" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="clay">self-growth</Tag>
+    <Tag tone="cactus">HOTL</Tag>
+    <Tag>CKI</Tag>
+    <Badge tone="official">三閘全過</Badge>
+  </div>
+
+</ProposalLayout>

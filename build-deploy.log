@@ -1,0 +1,3170 @@
+[18:30:49] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+18:30:50 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+18:30:50 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+18:30:50 [types] Generated 25ms
+18:30:50 [build] output: "static"
+18:30:50 [build] mode: "static"
+18:30:50 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+18:30:50 [build] adapter: @astrojs/cloudflare
+18:30:50 [build] Collecting build info...
+18:30:50 [build] ✓ Completed in 54ms.
+18:30:50 [build] Building static entrypoints...
+18:30:50 [vite] ✓ built in 148ms
+18:30:50 [vite] ✓ built in 9ms
+18:30:50 [build] Rearranging server assets...
+
+ generating static routes 
+18:30:50   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+12ms) 
+18:30:51   ├─ /proposal/index.html (+6ms) 
+18:30:51   ├─ /index.html (+7ms) 
+18:30:51 ✓ Completed in 199ms.
+
+18:30:51 [build] ✓ Completed in 378ms.
+18:30:51 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+18:30:51 [build] 3 page(s) built in 436ms
+18:30:51 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        3 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 18:30:51
+[18:43:15] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+18:43:16 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+18:43:16 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+18:43:16 [types] Generated 25ms
+18:43:16 [build] output: "static"
+18:43:16 [build] mode: "static"
+18:43:16 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+18:43:16 [build] adapter: @astrojs/cloudflare
+18:43:16 [build] Collecting build info...
+18:43:16 [build] ✓ Completed in 51ms.
+18:43:16 [build] Building static entrypoints...
+18:43:16 [vite] ✓ built in 131ms
+18:43:16 [vite] ✓ built in 11ms
+18:43:16 [build] Rearranging server assets...
+
+ generating static routes 
+18:43:17   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+12ms) 
+18:43:17   ├─ /proposal/index.html (+6ms) 
+18:43:17   ├─ /index.html (+7ms) 
+18:43:17 ✓ Completed in 197ms.
+
+18:43:17 [build] ✓ Completed in 364ms.
+18:43:17 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+18:43:17 [build] 3 page(s) built in 417ms
+18:43:17 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        3 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 18:43:17
+[18:43:32] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+18:43:33 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+18:43:33 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+18:43:33 [types] Generated 25ms
+18:43:33 [build] output: "static"
+18:43:33 [build] mode: "static"
+18:43:33 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+18:43:33 [build] adapter: @astrojs/cloudflare
+18:43:33 [build] Collecting build info...
+18:43:33 [build] ✓ Completed in 51ms.
+18:43:33 [build] Building static entrypoints...
+18:43:33 [vite] ✓ built in 123ms
+18:43:33 [vite] ✓ built in 9ms
+18:43:33 [build] Rearranging server assets...
+
+ generating static routes 
+18:43:33   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+13ms) 
+18:43:33   ├─ /proposal/index.html (+7ms) 
+18:43:33   ├─ /index.html (+7ms) 
+18:43:33 ✓ Completed in 208ms.
+
+18:43:33 [build] ✓ Completed in 363ms.
+18:43:33 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+18:43:33 [build] 3 page(s) built in 417ms
+18:43:33 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        3 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 18:43:33
+[18:48:00] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+18:48:01 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+18:48:01 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+18:48:01 [types] Generated 25ms
+18:48:01 [build] output: "static"
+18:48:01 [build] mode: "static"
+18:48:01 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+18:48:01 [build] adapter: @astrojs/cloudflare
+18:48:01 [build] Collecting build info...
+18:48:01 [build] ✓ Completed in 52ms.
+18:48:01 [build] Building static entrypoints...
+18:48:02 [vite] ✓ built in 131ms
+18:48:02 [vite] ✓ built in 9ms
+18:48:02 [build] Rearranging server assets...
+
+ generating static routes 
+18:48:02   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+13ms) 
+18:48:02   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+6ms) 
+18:48:02   ├─ /proposal/index.html (+6ms) 
+18:48:02   ├─ /index.html (+9ms) 
+18:48:02 ✓ Completed in 208ms.
+
+18:48:02 [build] ✓ Completed in 372ms.
+18:48:02 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+18:48:02 [build] 4 page(s) built in 427ms
+18:48:02 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        4 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 18:48:02
+[21:40:09] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+21:40:11 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+21:40:11 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+21:40:11 [types] Generated 41ms
+21:40:11 [build] output: "static"
+21:40:11 [build] mode: "static"
+21:40:11 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+21:40:11 [build] adapter: @astrojs/cloudflare
+21:40:11 [build] Collecting build info...
+21:40:11 [build] ✓ Completed in 73ms.
+21:40:11 [build] Building static entrypoints...
+21:40:11 [vite] ✓ built in 158ms
+21:40:11 [vite] ✓ built in 9ms
+21:40:11 [build] Rearranging server assets...
+
+ generating static routes 
+21:40:11   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+13ms) 
+21:40:11   ├─ /proposal/component-showcase/index.html (+10ms) 
+21:40:11   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+21:40:11   ├─ /proposal/index.html (+9ms) 
+21:40:11   ├─ /index.html (+8ms) 
+21:40:11 ✓ Completed in 242ms.
+
+21:40:11 [build] ✓ Completed in 439ms.
+21:40:11 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+21:40:11 [build] 5 page(s) built in 517ms
+21:40:11 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        5 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 21:40:11
+[22:41:01] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+22:41:03 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+22:41:03 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+22:41:03 [types] Generated 26ms
+22:41:03 [build] output: "static"
+22:41:03 [build] mode: "static"
+22:41:03 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+22:41:03 [build] adapter: @astrojs/cloudflare
+22:41:03 [build] Collecting build info...
+22:41:03 [build] ✓ Completed in 52ms.
+22:41:03 [build] Building static entrypoints...
+22:41:03 [vite] ✓ built in 151ms
+22:41:03 [vite] ✓ built in 9ms
+22:41:03 [build] Rearranging server assets...
+
+ generating static routes 
+22:41:03   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+18ms) 
+22:41:03   ├─ /proposal/component-showcase/index.html (+13ms) 
+22:41:03   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+9ms) 
+22:41:03   ├─ /proposal/index.html (+15ms) 
+22:41:03   ├─ /index.html (+14ms) 
+22:41:03 ✓ Completed in 266ms.
+
+22:41:03 [build] ✓ Completed in 451ms.
+22:41:03 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+22:41:03 [build] 5 page(s) built in 507ms
+22:41:03 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        5 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 22:41:03
+[22:48:44] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+22:48:45 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+22:48:45 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+22:48:45 [types] Generated 34ms
+22:48:45 [build] output: "static"
+22:48:45 [build] mode: "static"
+22:48:45 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+22:48:45 [build] adapter: @astrojs/cloudflare
+22:48:45 [build] Collecting build info...
+22:48:45 [build] ✓ Completed in 64ms.
+22:48:45 [build] Building static entrypoints...
+22:48:45 [vite] ✓ built in 163ms
+22:48:45 [vite] ✓ built in 11ms
+22:48:45 [build] Rearranging server assets...
+
+ generating static routes 
+22:48:45   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+11ms) 
+22:48:45   ├─ /proposal/component-showcase/index.html (+9ms) 
+22:48:45   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+22:48:45   ├─ /proposal/index.html (+7ms) 
+22:48:45   ├─ /index.html (+7ms) 
+22:48:45 ✓ Completed in 268ms.
+
+22:48:45 [build] ✓ Completed in 470ms.
+22:48:45 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+22:48:45 [build] 5 page(s) built in 538ms
+22:48:45 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        5 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 22:48:45
+[22:50:53] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+22:50:54 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+22:50:54 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+22:50:54 [types] Generated 27ms
+22:50:54 [build] output: "static"
+22:50:54 [build] mode: "static"
+22:50:54 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+22:50:54 [build] adapter: @astrojs/cloudflare
+22:50:54 [build] Collecting build info...
+22:50:54 [build] ✓ Completed in 54ms.
+22:50:54 [build] Building static entrypoints...
+22:50:54 [vite] ✓ built in 149ms
+22:50:54 [vite] ✓ built in 11ms
+22:50:54 [build] Rearranging server assets...
+
+ generating static routes 
+22:50:55   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+14ms) 
+22:50:55   ├─ /proposal/component-showcase/index.html (+13ms) 
+22:50:55   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+22:50:55   ├─ /proposal/index.html (+7ms) 
+22:50:55   ├─ /index.html (+8ms) 
+22:50:55 ✓ Completed in 261ms.
+
+22:50:55 [build] ✓ Completed in 444ms.
+22:50:55 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+22:50:55 [build] 5 page(s) built in 502ms
+22:50:55 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        5 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 22:50:55
+[23:31:17] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+23:31:19 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+23:31:19 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+23:31:19 [types] Generated 99ms
+23:31:19 [build] output: "static"
+23:31:19 [build] mode: "static"
+23:31:19 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+23:31:19 [build] adapter: @astrojs/cloudflare
+23:31:19 [build] Collecting build info...
+23:31:19 [build] ✓ Completed in 147ms.
+23:31:19 [build] Building static entrypoints...
+23:31:20 [vite] ✓ built in 289ms
+23:31:20 [vite] ✓ built in 21ms
+23:31:20 [build] Rearranging server assets...
+
+ generating static routes 
+23:31:20   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+28ms) 
+23:31:20   ├─ /proposal/component-showcase/index.html (+20ms) 
+23:31:20   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+13ms) 
+23:31:20   ├─ /proposal/index.html (+16ms) 
+23:31:20   ├─ /index.html (+18ms) 
+23:31:20 ✓ Completed in 430ms.
+
+23:31:20 [build] ✓ Completed in 789ms.
+23:31:20 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+23:31:20 [build] 5 page(s) built in 941ms
+23:31:20 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        5 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 23:31:20
+[23:31:59] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+23:32:02 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+23:32:02 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+23:32:03 [types] Generated 74ms
+23:32:03 [build] output: "static"
+23:32:03 [build] mode: "static"
+23:32:03 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+23:32:03 [build] adapter: @astrojs/cloudflare
+23:32:03 [build] Collecting build info...
+23:32:03 [build] ✓ Completed in 151ms.
+23:32:03 [build] Building static entrypoints...
+23:32:03 [vite] ✓ built in 451ms
+23:32:03 [vite] ✓ built in 29ms
+23:32:03 [build] Rearranging server assets...
+
+ generating static routes 
+23:32:04   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+56ms) 
+23:32:04   ├─ /proposal/component-showcase/index.html (+45ms) 
+23:32:04   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+31ms) 
+23:32:04   ├─ /proposal/migrated/nyam-training-plan/index.html (+43ms) 
+23:32:04   ├─ /proposal/index.html (+38ms) 
+23:32:04   ├─ /index.html (+45ms) 
+23:32:04 ✓ Completed in 854ms.
+
+23:32:04 [build] ✓ Completed in 1.42s.
+23:32:04 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+23:32:04 [build] 6 page(s) built in 1.58s
+23:32:04 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        6 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 23:32:04
+[23:34:08] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+23:34:09 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+23:34:09 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+23:34:09 [types] Generated 27ms
+23:34:09 [build] output: "static"
+23:34:09 [build] mode: "static"
+23:34:09 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+23:34:09 [build] adapter: @astrojs/cloudflare
+23:34:09 [build] Collecting build info...
+23:34:09 [build] ✓ Completed in 59ms.
+23:34:09 [build] Building static entrypoints...
+23:34:10 [vite] ✓ built in 165ms
+23:34:10 [vite] ✓ built in 9ms
+23:34:10 [build] Rearranging server assets...
+
+ generating static routes 
+23:34:10   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+16ms) 
+23:34:10   ├─ /proposal/component-showcase/index.html (+11ms) 
+23:34:10   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+8ms) 
+23:34:10   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+10ms) 
+23:34:10   ├─ /proposal/migrated/nyam-training-plan/index.html (+8ms) 
+23:34:10   ├─ /proposal/index.html (+6ms) 
+23:34:10   ├─ /index.html (+7ms) 
+23:34:10 ✓ Completed in 249ms.
+
+23:34:10 [build] ✓ Completed in 449ms.
+23:34:10 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+23:34:10 [build] 7 page(s) built in 513ms
+23:34:10 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        7 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 23:34:10
+[23:34:27] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+23:34:29 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+23:34:29 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+23:34:29 [types] Generated 40ms
+23:34:29 [build] output: "static"
+23:34:29 [build] mode: "static"
+23:34:29 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+23:34:29 [build] adapter: @astrojs/cloudflare
+23:34:29 [build] Collecting build info...
+23:34:29 [build] ✓ Completed in 81ms.
+23:34:29 [build] Building static entrypoints...
+23:34:29 [vite] ✓ built in 217ms
+23:34:29 [vite] ✓ built in 65ms
+23:34:29 [build] Rearranging server assets...
+
+ generating static routes 
+23:34:30   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+29ms) 
+23:34:30   ├─ /proposal/component-showcase/index.html (+26ms) 
+23:34:30   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+15ms) 
+23:34:30   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+16ms) 
+23:34:30   ├─ /proposal/migrated/nyam-training-plan/index.html (+12ms) 
+23:34:30   ├─ /proposal/migrated/proposal-tags/index.html (+12ms) 
+23:34:30   ├─ /proposal/index.html (+13ms) 
+23:34:30   ├─ /index.html (+16ms) 
+23:34:30 ✓ Completed in 486ms.
+
+23:34:30 [build] ✓ Completed in 818ms.
+23:34:30 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+23:34:30 [build] 8 page(s) built in 904ms
+23:34:30 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        8 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 23:34:30
+[23:34:54] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+23:34:58 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+23:34:58 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+23:34:58 [types] Generated 84ms
+23:34:58 [build] output: "static"
+23:34:58 [build] mode: "static"
+23:34:58 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+23:34:58 [build] adapter: @astrojs/cloudflare
+23:34:58 [build] Collecting build info...
+23:34:58 [build] ✓ Completed in 184ms.
+23:34:58 [build] Building static entrypoints...
+23:34:58 [vite] ✓ built in 438ms
+23:34:58 [vite] ✓ built in 35ms
+23:34:59 [build] Rearranging server assets...
+
+ generating static routes 
+23:34:59   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+58ms) 
+23:34:59   ├─ /proposal/component-showcase/index.html (+31ms) 
+23:34:59   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+29ms) 
+23:34:59   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+36ms) 
+23:34:59   ├─ /proposal/migrated/nyam-training-plan/index.html (+31ms) 
+23:34:59   ├─ /proposal/migrated/proposal-db-schema/index.html (+31ms) 
+23:34:59   ├─ /proposal/migrated/proposal-tags/index.html (+26ms) 
+23:34:59   ├─ /proposal/index.html (+35ms) 
+23:34:59   ├─ /index.html (+35ms) 
+23:34:59 ✓ Completed in 958ms.
+
+23:34:59 [build] ✓ Completed in 1.52s.
+23:35:00 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+23:35:00 [build] 9 page(s) built in 1.75s
+23:35:00 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        9 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 23:35:00
+[23:35:23] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+23:35:28 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+23:35:28 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+23:35:28 [types] Generated 124ms
+23:35:28 [build] output: "static"
+23:35:28 [build] mode: "static"
+23:35:28 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+23:35:28 [build] adapter: @astrojs/cloudflare
+23:35:28 [build] Collecting build info...
+23:35:28 [build] ✓ Completed in 252ms.
+23:35:28 [build] Building static entrypoints...
+23:35:29 [vite] ✓ built in 693ms
+23:35:29 [vite] ✓ built in 58ms
+23:35:29 [build] Rearranging server assets...
+
+ generating static routes 
+23:35:30   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+141ms) 
+23:35:30   ├─ /proposal/component-showcase/index.html (+49ms) 
+23:35:30   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+44ms) 
+23:35:30   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+58ms) 
+23:35:30   ├─ /proposal/migrated/market-council-report/index.html (+68ms) 
+23:35:30   ├─ /proposal/migrated/nyam-training-plan/index.html (+29ms) 
+23:35:30   ├─ /proposal/migrated/proposal-db-schema/index.html (+31ms) 
+23:35:30   ├─ /proposal/migrated/proposal-tags/index.html (+34ms) 
+23:35:30   ├─ /proposal/index.html (+26ms) 
+23:35:30   ├─ /index.html (+26ms) 
+23:35:31 ✓ Completed in 1.37s.
+
+23:35:31 [build] ✓ Completed in 2.25s.
+23:35:31 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+23:35:31 [build] 10 page(s) built in 2.52s
+23:35:31 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       10 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 23:35:31
+[23:35:49] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+23:35:52 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+23:35:52 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+23:35:52 [types] Generated 54ms
+23:35:52 [build] output: "static"
+23:35:52 [build] mode: "static"
+23:35:52 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+23:35:52 [build] adapter: @astrojs/cloudflare
+23:35:52 [build] Collecting build info...
+23:35:52 [build] ✓ Completed in 114ms.
+23:35:52 [build] Building static entrypoints...
+23:35:53 [vite] ✓ built in 360ms
+23:35:53 [vite] ✓ built in 22ms
+23:35:53 [build] Rearranging server assets...
+
+ generating static routes 
+23:35:53   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+34ms) 
+23:35:53   ├─ /proposal/component-showcase/index.html (+20ms) 
+23:35:53   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+18ms) 
+23:35:53   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+23ms) 
+23:35:53   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+18ms) 
+23:35:53   ├─ /proposal/migrated/market-council-report/index.html (+17ms) 
+23:35:53   ├─ /proposal/migrated/nyam-training-plan/index.html (+14ms) 
+23:35:53   ├─ /proposal/migrated/proposal-db-schema/index.html (+17ms) 
+23:35:53   ├─ /proposal/migrated/proposal-tags/index.html (+14ms) 
+23:35:53   ├─ /proposal/index.html (+10ms) 
+23:35:53   ├─ /index.html (+13ms) 
+23:35:53 ✓ Completed in 586ms.
+
+23:35:53 [build] ✓ Completed in 1.03s.
+23:35:53 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+23:35:53 [build] 11 page(s) built in 1.15s
+23:35:53 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       11 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 23:35:54
+[23:36:10] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+23:36:12 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+23:36:12 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+23:36:12 [types] Generated 46ms
+23:36:12 [build] output: "static"
+23:36:12 [build] mode: "static"
+23:36:12 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+23:36:12 [build] adapter: @astrojs/cloudflare
+23:36:12 [build] Collecting build info...
+23:36:12 [build] ✓ Completed in 96ms.
+23:36:12 [build] Building static entrypoints...
+23:36:12 [vite] ✓ built in 285ms
+23:36:12 [vite] ✓ built in 17ms
+23:36:12 [build] Rearranging server assets...
+
+ generating static routes 
+23:36:13   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+28ms) 
+23:36:13   ├─ /proposal/component-showcase/index.html (+19ms) 
+23:36:13   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+13ms) 
+23:36:13   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+18ms) 
+23:36:13   ├─ /proposal/migrated/icon-preview/index.html (+16ms) 
+23:36:13   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+14ms) 
+23:36:13   ├─ /proposal/migrated/market-council-report/index.html (+14ms) 
+23:36:13   ├─ /proposal/migrated/nyam-training-plan/index.html (+15ms) 
+23:36:13   ├─ /proposal/migrated/proposal-db-schema/index.html (+11ms) 
+23:36:13   ├─ /proposal/migrated/proposal-tags/index.html (+10ms) 
+23:36:13   ├─ /proposal/index.html (+8ms) 
+23:36:13   ├─ /index.html (+11ms) 
+23:36:13 ✓ Completed in 509ms.
+
+23:36:13 [build] ✓ Completed in 858ms.
+23:36:13 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+23:36:13 [build] 12 page(s) built in 964ms
+23:36:13 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       12 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 23:36:13
+[01:59:30] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+01:59:31 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+01:59:31 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+01:59:31 [types] Generated 29ms
+01:59:31 [build] output: "static"
+01:59:31 [build] mode: "static"
+01:59:31 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+01:59:31 [build] adapter: @astrojs/cloudflare
+01:59:31 [build] Collecting build info...
+01:59:31 [build] ✓ Completed in 60ms.
+01:59:31 [build] Building static entrypoints...
+01:59:31 [vite] ✓ built in 184ms
+01:59:31 [vite] ✓ built in 11ms
+01:59:31 [build] Rearranging server assets...
+
+ generating static routes 
+01:59:32   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+17ms) 
+01:59:32   ├─ /proposal/component-showcase/index.html (+11ms) 
+01:59:32   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+8ms) 
+01:59:32   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+10ms) 
+01:59:32   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+9ms) 
+01:59:32   ├─ /proposal/migrated/icon-preview/index.html (+7ms) 
+01:59:32   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+8ms) 
+01:59:32   ├─ /proposal/migrated/market-council-report/index.html (+6ms) 
+01:59:32   ├─ /proposal/migrated/nyam-training-plan/index.html (+7ms) 
+01:59:32   ├─ /proposal/migrated/proposal-db-schema/index.html (+5ms) 
+01:59:32   ├─ /proposal/migrated/proposal-tags/index.html (+4ms) 
+01:59:32   ├─ /proposal/index.html (+4ms) 
+01:59:32   ├─ /index.html (+6ms) 
+01:59:32 ✓ Completed in 333ms.
+
+01:59:32 [build] ✓ Completed in 561ms.
+01:59:32 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+01:59:32 [build] 13 page(s) built in 625ms
+01:59:32 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       13 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 01:59:32
+[01:59:48] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+01:59:49 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+01:59:49 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+01:59:49 [types] Generated 28ms
+01:59:49 [build] output: "static"
+01:59:49 [build] mode: "static"
+01:59:49 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+01:59:49 [build] adapter: @astrojs/cloudflare
+01:59:49 [build] Collecting build info...
+01:59:49 [build] ✓ Completed in 57ms.
+01:59:49 [build] Building static entrypoints...
+01:59:49 [vite] ✓ built in 195ms
+01:59:49 [vite] ✓ built in 11ms
+01:59:49 [build] Rearranging server assets...
+
+ generating static routes 
+01:59:50   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+16ms) 
+01:59:50   ├─ /proposal/component-showcase/index.html (+10ms) 
+01:59:50   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+8ms) 
+01:59:50   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+9ms) 
+01:59:50   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+7ms) 
+01:59:50   ├─ /proposal/migrated/global-agent-harness/index.html (+7ms) 
+01:59:50   ├─ /proposal/migrated/icon-preview/index.html (+5ms) 
+01:59:50   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+7ms) 
+01:59:50   ├─ /proposal/migrated/market-council-report/index.html (+6ms) 
+01:59:50   ├─ /proposal/migrated/nyam-training-plan/index.html (+5ms) 
+01:59:50   ├─ /proposal/migrated/proposal-db-schema/index.html (+4ms) 
+01:59:50   ├─ /proposal/migrated/proposal-tags/index.html (+4ms) 
+01:59:50   ├─ /proposal/index.html (+4ms) 
+01:59:50   ├─ /index.html (+5ms) 
+01:59:50 ✓ Completed in 288ms.
+
+01:59:50 [build] ✓ Completed in 525ms.
+01:59:50 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+01:59:50 [build] 14 page(s) built in 587ms
+01:59:50 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       14 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 01:59:50
+[02:00:05] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:00:06 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:00:06 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:00:06 [types] Generated 27ms
+02:00:06 [build] output: "static"
+02:00:06 [build] mode: "static"
+02:00:06 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:00:06 [build] adapter: @astrojs/cloudflare
+02:00:06 [build] Collecting build info...
+02:00:06 [build] ✓ Completed in 74ms.
+02:00:06 [build] Building static entrypoints...
+02:00:06 [vite] ✓ built in 214ms
+02:00:06 [vite] ✓ built in 12ms
+02:00:06 [build] Rearranging server assets...
+
+ generating static routes 
+02:00:06   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+15ms) 
+02:00:07   ├─ /proposal/component-showcase/index.html (+9ms) 
+02:00:07   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+02:00:07   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+9ms) 
+02:00:07   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+8ms) 
+02:00:07   ├─ /proposal/migrated/deepseek-migration/index.html (+7ms) 
+02:00:07   ├─ /proposal/migrated/global-agent-harness/index.html (+5ms) 
+02:00:07   ├─ /proposal/migrated/icon-preview/index.html (+7ms) 
+02:00:07   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+6ms) 
+02:00:07   ├─ /proposal/migrated/market-council-report/index.html (+4ms) 
+02:00:07   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:00:07   ├─ /proposal/migrated/proposal-db-schema/index.html (+4ms) 
+02:00:07   ├─ /proposal/migrated/proposal-tags/index.html (+4ms) 
+02:00:07   ├─ /proposal/index.html (+3ms) 
+02:00:07   ├─ /index.html (+5ms) 
+02:00:07 ✓ Completed in 301ms.
+
+02:00:07 [build] ✓ Completed in 560ms.
+02:00:07 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:00:07 [build] 15 page(s) built in 638ms
+02:00:07 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       15 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:00:07
+[02:00:22] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:00:23 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:00:23 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:00:23 [types] Generated 28ms
+02:00:23 [build] output: "static"
+02:00:23 [build] mode: "static"
+02:00:23 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:00:23 [build] adapter: @astrojs/cloudflare
+02:00:23 [build] Collecting build info...
+02:00:23 [build] ✓ Completed in 59ms.
+02:00:23 [build] Building static entrypoints...
+02:00:23 [vite] ✓ built in 212ms
+02:00:23 [vite] ✓ built in 14ms
+02:00:23 [build] Rearranging server assets...
+
+ generating static routes 
+02:00:24   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+19ms) 
+02:00:24   ├─ /proposal/component-showcase/index.html (+12ms) 
+02:00:24   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+8ms) 
+02:00:24   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+10ms) 
+02:00:24   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+9ms) 
+02:00:24   ├─ /proposal/migrated/deepseek-migration/index.html (+9ms) 
+02:00:24   ├─ /proposal/migrated/global-agent-harness/index.html (+6ms) 
+02:00:24   ├─ /proposal/migrated/icon-preview/index.html (+8ms) 
+02:00:24   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+7ms) 
+02:00:24   ├─ /proposal/migrated/market-council-report/index.html (+6ms) 
+02:00:24   ├─ /proposal/migrated/nyam-training-plan/index.html (+5ms) 
+02:00:24   ├─ /proposal/migrated/proposal-db-schema/index.html (+6ms) 
+02:00:24   ├─ /proposal/migrated/proposal-tags/index.html (+5ms) 
+02:00:24   ├─ /proposal/migrated/sox-twse-alignment/index.html (+5ms) 
+02:00:24   ├─ /proposal/index.html (+4ms) 
+02:00:24   ├─ /index.html (+6ms) 
+02:00:24 ✓ Completed in 342ms.
+
+02:00:24 [build] ✓ Completed in 599ms.
+02:00:24 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:00:24 [build] 16 page(s) built in 664ms
+02:00:24 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       16 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:00:24
+[02:00:39] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:00:40 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:00:40 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:00:40 [types] Generated 26ms
+02:00:40 [build] output: "static"
+02:00:40 [build] mode: "static"
+02:00:40 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:00:40 [build] adapter: @astrojs/cloudflare
+02:00:40 [build] Collecting build info...
+02:00:40 [build] ✓ Completed in 55ms.
+02:00:40 [build] Building static entrypoints...
+02:00:40 [vite] ✓ built in 158ms
+02:00:40 [vite] ✓ built in 10ms
+02:00:40 [build] Rearranging server assets...
+
+ generating static routes 
+02:00:40   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+16ms) 
+02:00:40   ├─ /proposal/component-showcase/index.html (+9ms) 
+02:00:40   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+6ms) 
+02:00:40   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+8ms) 
+02:00:40   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+8ms) 
+02:00:40   ├─ /proposal/migrated/deepseek-migration/index.html (+7ms) 
+02:00:40   ├─ /proposal/migrated/global-agent-harness/index.html (+5ms) 
+02:00:40   ├─ /proposal/migrated/icon-preview/index.html (+7ms) 
+02:00:40   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+6ms) 
+02:00:40   ├─ /proposal/migrated/loops-engineering/index.html (+5ms) 
+02:00:40   ├─ /proposal/migrated/market-council-report/index.html (+4ms) 
+02:00:40   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:00:40   ├─ /proposal/migrated/proposal-db-schema/index.html (+4ms) 
+02:00:40   ├─ /proposal/migrated/proposal-tags/index.html (+4ms) 
+02:00:40   ├─ /proposal/migrated/sox-twse-alignment/index.html (+3ms) 
+02:00:40   ├─ /proposal/index.html (+4ms) 
+02:00:40   ├─ /index.html (+6ms) 
+02:00:40 ✓ Completed in 295ms.
+
+02:00:40 [build] ✓ Completed in 487ms.
+02:00:40 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:00:40 [build] 17 page(s) built in 547ms
+02:00:40 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       17 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:00:41
+[02:00:55] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:00:57 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:00:57 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:00:57 [types] Generated 30ms
+02:00:57 [build] output: "static"
+02:00:57 [build] mode: "static"
+02:00:57 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:00:57 [build] adapter: @astrojs/cloudflare
+02:00:57 [build] Collecting build info...
+02:00:57 [build] ✓ Completed in 67ms.
+02:00:57 [build] Building static entrypoints...
+02:00:57 [vite] ✓ built in 199ms
+02:00:57 [vite] ✓ built in 9ms
+02:00:57 [build] Rearranging server assets...
+
+ generating static routes 
+02:00:57   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+15ms) 
+02:00:57   ├─ /proposal/component-showcase/index.html (+10ms) 
+02:00:57   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+02:00:57   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+8ms) 
+02:00:57   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+7ms) 
+02:00:57   ├─ /proposal/migrated/deepseek-migration/index.html (+9ms) 
+02:00:57   ├─ /proposal/migrated/global-agent-harness/index.html (+6ms) 
+02:00:57   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+6ms) 
+02:00:57   ├─ /proposal/migrated/icon-preview/index.html (+6ms) 
+02:00:57   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+5ms) 
+02:00:57   ├─ /proposal/migrated/loops-engineering/index.html (+4ms) 
+02:00:57   ├─ /proposal/migrated/market-council-report/index.html (+4ms) 
+02:00:57   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:00:57   ├─ /proposal/migrated/proposal-db-schema/index.html (+4ms) 
+02:00:57   ├─ /proposal/migrated/proposal-tags/index.html (+4ms) 
+02:00:57   ├─ /proposal/migrated/sox-twse-alignment/index.html (+4ms) 
+02:00:57   ├─ /proposal/index.html (+6ms) 
+02:00:57   ├─ /index.html (+6ms) 
+02:00:57 ✓ Completed in 308ms.
+
+02:00:57 [build] ✓ Completed in 553ms.
+02:00:57 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:00:57 [build] 18 page(s) built in 626ms
+02:00:57 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       18 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:00:57
+[02:01:10] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:01:11 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:01:11 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:01:11 [types] Generated 26ms
+02:01:11 [build] output: "static"
+02:01:11 [build] mode: "static"
+02:01:11 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:01:11 [build] adapter: @astrojs/cloudflare
+02:01:11 [build] Collecting build info...
+02:01:11 [build] ✓ Completed in 55ms.
+02:01:11 [build] Building static entrypoints...
+02:01:12 [ERROR] [vite] ✗ Build failed in 113ms
+[CompilerError] Expected `}` but found `:`
+  Location:
+    [plugin astro:build] /Users/xy2024air15/Documents/cacoch-astro/src/pages/proposal/migrated/second-wave-batch-1.astro:10:8
+  Stack trace:
+    at handleCompileResultErrors (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/core/compile/compile.js:67:11)
+    at async compileAstro (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/vite-plugin-astro/compile.js:7:27)
+    at async plugin (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/rolldown/dist/shared/bindingify-input-options-XPJLJOD0.mjs:1511:16)
+    at aggregateBindingErrorsIntoJsError (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/rolldown/dist/shared/error-BHRSI0R7.mjs:48:18)
+    at #build (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/rolldown/dist/shared/rolldown-build-CtPvmZgJ.mjs:3276:34)
+    at async Object.build (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/vite/dist/node/chunks/node.js:33433:19)
+    at async Object.buildApp (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/vite/dist/node/chunks/node.js:33425:6)
+    at async viteBuild (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/core/build/static-build.js:68:3)
+BUILD FAILED (exit 1)
+[02:01:49] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:01:50 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:01:50 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:01:50 [types] Generated 28ms
+02:01:50 [build] output: "static"
+02:01:50 [build] mode: "static"
+02:01:50 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:01:50 [build] adapter: @astrojs/cloudflare
+02:01:50 [build] Collecting build info...
+02:01:50 [build] ✓ Completed in 57ms.
+02:01:50 [build] Building static entrypoints...
+02:01:51 [vite] ✓ built in 233ms
+02:01:51 [vite] ✓ built in 10ms
+02:01:51 [build] Rearranging server assets...
+
+ generating static routes 
+02:01:51   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+18ms) 
+02:01:51   ├─ /proposal/component-showcase/index.html (+12ms) 
+02:01:51   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+8ms) 
+02:01:51   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+12ms) 
+02:01:51   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+8ms) 
+02:01:51   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+9ms) 
+02:01:51   ├─ /proposal/migrated/deepseek-migration/index.html (+6ms) 
+02:01:51   ├─ /proposal/migrated/global-agent-harness/index.html (+7ms) 
+02:01:51   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+6ms) 
+02:01:51   ├─ /proposal/migrated/icon-preview/index.html (+5ms) 
+02:01:51   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+5ms) 
+02:01:51   ├─ /proposal/migrated/loops-engineering/index.html (+5ms) 
+02:01:51   ├─ /proposal/migrated/market-council-report/index.html (+5ms) 
+02:01:51   ├─ /proposal/migrated/nyam-training-plan/index.html (+5ms) 
+02:01:51   ├─ /proposal/migrated/proposal-db-schema/index.html (+5ms) 
+02:01:51   ├─ /proposal/migrated/proposal-tags/index.html (+5ms) 
+02:01:51   ├─ /proposal/migrated/sox-twse-alignment/index.html (+6ms) 
+02:01:51   ├─ /proposal/index.html (+5ms) 
+02:01:51   ├─ /index.html (+6ms) 
+02:01:51 ✓ Completed in 340ms.
+
+02:01:51 [build] ✓ Completed in 615ms.
+02:01:51 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:01:51 [build] 19 page(s) built in 678ms
+02:01:51 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       19 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:01:51
+[02:02:04] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:02:05 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:02:05 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:02:05 [types] Generated 27ms
+02:02:05 [build] output: "static"
+02:02:05 [build] mode: "static"
+02:02:05 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:02:05 [build] adapter: @astrojs/cloudflare
+02:02:05 [build] Collecting build info...
+02:02:05 [build] ✓ Completed in 69ms.
+02:02:05 [build] Building static entrypoints...
+02:02:06 [vite] ✓ built in 191ms
+02:02:06 [vite] ✓ built in 9ms
+02:02:06 [build] Rearranging server assets...
+
+ generating static routes 
+02:02:06   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+16ms) 
+02:02:06   ├─ /proposal/component-showcase/index.html (+11ms) 
+02:02:06   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+02:02:06   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+14ms) 
+02:02:06   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+8ms) 
+02:02:06   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+9ms) 
+02:02:06   ├─ /proposal/migrated/deepseek-migration/index.html (+5ms) 
+02:02:06   ├─ /proposal/migrated/global-agent-harness/index.html (+7ms) 
+02:02:06   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+6ms) 
+02:02:06   ├─ /proposal/migrated/icon-preview/index.html (+5ms) 
+02:02:06   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:02:06   ├─ /proposal/migrated/loops-engineering/index.html (+5ms) 
+02:02:06   ├─ /proposal/migrated/market-council-report/index.html (+4ms) 
+02:02:06   ├─ /proposal/migrated/nyam-key-charts/index.html (+4ms) 
+02:02:06   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:02:06   ├─ /proposal/migrated/proposal-db-schema/index.html (+6ms) 
+02:02:06   ├─ /proposal/migrated/proposal-tags/index.html (+5ms) 
+02:02:06   ├─ /proposal/migrated/sox-twse-alignment/index.html (+4ms) 
+02:02:06   ├─ /proposal/index.html (+6ms) 
+02:02:06   ├─ /index.html (+5ms) 
+02:02:06 ✓ Completed in 332ms.
+
+02:02:06 [build] ✓ Completed in 566ms.
+02:02:06 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:02:06 [build] 20 page(s) built in 641ms
+02:02:06 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       20 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:02:06
+[02:02:20] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:02:22 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:02:22 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:02:22 [types] Generated 27ms
+02:02:22 [build] output: "static"
+02:02:22 [build] mode: "static"
+02:02:22 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:02:22 [build] adapter: @astrojs/cloudflare
+02:02:22 [build] Collecting build info...
+02:02:22 [build] ✓ Completed in 57ms.
+02:02:22 [build] Building static entrypoints...
+02:02:22 [vite] ✓ built in 183ms
+02:02:22 [vite] ✓ built in 10ms
+02:02:22 [build] Rearranging server assets...
+
+ generating static routes 
+02:02:22   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+17ms) 
+02:02:22   ├─ /proposal/component-showcase/index.html (+11ms) 
+02:02:22   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+02:02:22   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+8ms) 
+02:02:22   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+13ms) 
+02:02:22   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+9ms) 
+02:02:22   ├─ /proposal/migrated/deepseek-migration/index.html (+6ms) 
+02:02:22   ├─ /proposal/migrated/global-agent-harness/index.html (+8ms) 
+02:02:22   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+8ms) 
+02:02:22   ├─ /proposal/migrated/icon-preview/index.html (+5ms) 
+02:02:22   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+6ms) 
+02:02:22   ├─ /proposal/migrated/loops-engineering/index.html (+7ms) 
+02:02:22   ├─ /proposal/migrated/market-council-report/index.html (+4ms) 
+02:02:22   ├─ /proposal/migrated/nyam-key-charts/index.html (+3ms) 
+02:02:22   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:02:22   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+5ms) 
+02:02:22   ├─ /proposal/migrated/proposal-db-schema/index.html (+6ms) 
+02:02:22   ├─ /proposal/migrated/proposal-tags/index.html (+5ms) 
+02:02:22   ├─ /proposal/migrated/sox-twse-alignment/index.html (+4ms) 
+02:02:22   ├─ /proposal/index.html (+6ms) 
+02:02:22   ├─ /index.html (+5ms) 
+02:02:22 ✓ Completed in 378ms.
+
+02:02:22 [build] ✓ Completed in 610ms.
+02:02:22 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:02:22 [build] 21 page(s) built in 673ms
+02:02:22 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       21 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:02:22
+[02:02:35] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:02:36 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:02:36 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:02:36 [types] Generated 29ms
+02:02:36 [build] output: "static"
+02:02:36 [build] mode: "static"
+02:02:36 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:02:36 [build] adapter: @astrojs/cloudflare
+02:02:36 [build] Collecting build info...
+02:02:36 [build] ✓ Completed in 81ms.
+02:02:36 [build] Building static entrypoints...
+02:02:36 [vite] ✓ built in 177ms
+02:02:36 [vite] ✓ built in 10ms
+02:02:36 [build] Rearranging server assets...
+
+ generating static routes 
+02:02:37   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+22ms) 
+02:02:37   ├─ /proposal/component-showcase/index.html (+12ms) 
+02:02:37   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+9ms) 
+02:02:37   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+11ms) 
+02:02:37   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+9ms) 
+02:02:37   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+9ms) 
+02:02:37   ├─ /proposal/migrated/deepseek-migration/index.html (+7ms) 
+02:02:37   ├─ /proposal/migrated/global-agent-harness/index.html (+9ms) 
+02:02:37   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+7ms) 
+02:02:37   ├─ /proposal/migrated/icon-preview/index.html (+4ms) 
+02:02:37   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+6ms) 
+02:02:37   ├─ /proposal/migrated/loops-engineering/index.html (+4ms) 
+02:02:37   ├─ /proposal/migrated/market-council-report/index.html (+5ms) 
+02:02:37   ├─ /proposal/migrated/nyam-key-charts/index.html (+5ms) 
+02:02:37   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:02:37   ├─ /proposal/migrated/nyam-training-plan/index.html (+5ms) 
+02:02:37   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+5ms) 
+02:02:37   ├─ /proposal/migrated/proposal-db-schema/index.html (+5ms) 
+02:02:37   ├─ /proposal/migrated/proposal-tags/index.html (+6ms) 
+02:02:37   ├─ /proposal/migrated/sox-twse-alignment/index.html (+7ms) 
+02:02:37   ├─ /proposal/index.html (+5ms) 
+02:02:37   ├─ /index.html (+10ms) 
+02:02:37 ✓ Completed in 433ms.
+
+02:02:37 [build] ✓ Completed in 654ms.
+02:02:37 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:02:37 [build] 22 page(s) built in 742ms
+02:02:37 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       22 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:02:37
+[02:02:50] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:02:51 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:02:51 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:02:51 [types] Generated 27ms
+02:02:51 [build] output: "static"
+02:02:51 [build] mode: "static"
+02:02:51 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:02:51 [build] adapter: @astrojs/cloudflare
+02:02:51 [build] Collecting build info...
+02:02:51 [build] ✓ Completed in 57ms.
+02:02:51 [build] Building static entrypoints...
+02:02:52 [ERROR] [vite] ✗ Build failed in 121ms
+[CompilerError] Expected `}` but found `:`
+  Location:
+    [plugin astro:build] /Users/xy2024air15/Documents/cacoch-astro/src/pages/proposal/migrated/wave2-batch-index.astro:9:8
+  Stack trace:
+    at handleCompileResultErrors (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/core/compile/compile.js:67:11)
+    at async compileAstro (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/vite-plugin-astro/compile.js:7:27)
+    at async plugin (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/rolldown/dist/shared/bindingify-input-options-XPJLJOD0.mjs:1511:16)
+    at aggregateBindingErrorsIntoJsError (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/rolldown/dist/shared/error-BHRSI0R7.mjs:48:18)
+    at #build (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/rolldown/dist/shared/rolldown-build-CtPvmZgJ.mjs:3276:34)
+    at async Object.build (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/vite/dist/node/chunks/node.js:33433:19)
+    at async Object.buildApp (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/vite/dist/node/chunks/node.js:33425:6)
+    at async viteBuild (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/core/build/static-build.js:68:3)
+BUILD FAILED (exit 1)
+[02:03:05] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:03:07 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:03:07 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:03:07 [types] Generated 27ms
+02:03:07 [build] output: "static"
+02:03:07 [build] mode: "static"
+02:03:07 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:03:07 [build] adapter: @astrojs/cloudflare
+02:03:07 [build] Collecting build info...
+02:03:07 [build] ✓ Completed in 57ms.
+02:03:07 [build] Building static entrypoints...
+02:03:07 [vite] ✓ built in 214ms
+02:03:07 [vite] ✓ built in 11ms
+02:03:07 [build] Rearranging server assets...
+
+ generating static routes 
+02:03:07   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+15ms) 
+02:03:07   ├─ /proposal/component-showcase/index.html (+10ms) 
+02:03:07   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+8ms) 
+02:03:07   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+8ms) 
+02:03:07   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+8ms) 
+02:03:07   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+8ms) 
+02:03:07   ├─ /proposal/migrated/deepseek-migration/index.html (+6ms) 
+02:03:07   ├─ /proposal/migrated/global-agent-harness/index.html (+8ms) 
+02:03:07   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+5ms) 
+02:03:07   ├─ /proposal/migrated/icon-preview/index.html (+5ms) 
+02:03:07   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:03:07   ├─ /proposal/migrated/loops-engineering/index.html (+4ms) 
+02:03:07   ├─ /proposal/migrated/market-council-report/index.html (+3ms) 
+02:03:07   ├─ /proposal/migrated/nyam-key-charts/index.html (+5ms) 
+02:03:07   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:03:07   ├─ /proposal/migrated/nyam-training-plan/index.html (+5ms) 
+02:03:07   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+5ms) 
+02:03:07   ├─ /proposal/migrated/proposal-db-schema/index.html (+5ms) 
+02:03:07   ├─ /proposal/migrated/proposal-tags/index.html (+5ms) 
+02:03:07   ├─ /proposal/migrated/sox-twse-alignment/index.html (+4ms) 
+02:03:07   ├─ /proposal/migrated/wave2-batch-index/index.html (+3ms) 
+02:03:07   ├─ /proposal/index.html (+5ms) 
+02:03:07   ├─ /index.html (+5ms) 
+02:03:07 ✓ Completed in 336ms.
+
+02:03:07 [build] ✓ Completed in 591ms.
+02:03:07 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:03:07 [build] 23 page(s) built in 654ms
+02:03:07 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       23 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:03:07
+[02:03:20] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:03:22 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:03:22 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:03:22 [types] Generated 33ms
+02:03:22 [build] output: "static"
+02:03:22 [build] mode: "static"
+02:03:22 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:03:22 [build] adapter: @astrojs/cloudflare
+02:03:22 [build] Collecting build info...
+02:03:22 [build] ✓ Completed in 66ms.
+02:03:22 [build] Building static entrypoints...
+02:03:22 [vite] ✓ built in 221ms
+02:03:22 [vite] ✓ built in 17ms
+02:03:22 [build] Rearranging server assets...
+
+ generating static routes 
+02:03:22   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+20ms) 
+02:03:22   ├─ /proposal/component-showcase/index.html (+12ms) 
+02:03:22   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+9ms) 
+02:03:23   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+14ms) 
+02:03:23   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+10ms) 
+02:03:23   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+9ms) 
+02:03:23   ├─ /proposal/migrated/deepseek-migration/index.html (+6ms) 
+02:03:23   ├─ /proposal/migrated/global-agent-harness/index.html (+9ms) 
+02:03:23   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+6ms) 
+02:03:23   ├─ /proposal/migrated/icon-preview/index.html (+6ms) 
+02:03:23   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+5ms) 
+02:03:23   ├─ /proposal/migrated/loops-engineering/index.html (+7ms) 
+02:03:23   ├─ /proposal/migrated/market-council-report/index.html (+7ms) 
+02:03:23   ├─ /proposal/migrated/nyam-key-charts/index.html (+6ms) 
+02:03:23   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+5ms) 
+02:03:23   ├─ /proposal/migrated/nyam-training-plan/index.html (+6ms) 
+02:03:23   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+6ms) 
+02:03:23   ├─ /proposal/migrated/proposal-db-schema/index.html (+6ms) 
+02:03:23   ├─ /proposal/migrated/proposal-tags/index.html (+7ms) 
+02:03:23   ├─ /proposal/migrated/sox-twse-alignment/index.html (+6ms) 
+02:03:23   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+5ms) 
+02:03:23   ├─ /proposal/migrated/wave2-batch-index/index.html (+6ms) 
+02:03:23   ├─ /proposal/index.html (+5ms) 
+02:03:23   ├─ /index.html (+6ms) 
+02:03:23 ✓ Completed in 407ms.
+
+02:03:23 [build] ✓ Completed in 678ms.
+02:03:23 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:03:23 [build] 24 page(s) built in 751ms
+02:03:23 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       24 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:03:23
+[02:03:36] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:03:38 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:03:38 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:03:38 [types] Generated 26ms
+02:03:38 [build] output: "static"
+02:03:38 [build] mode: "static"
+02:03:38 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:03:38 [build] adapter: @astrojs/cloudflare
+02:03:38 [build] Collecting build info...
+02:03:38 [build] ✓ Completed in 56ms.
+02:03:38 [build] Building static entrypoints...
+02:03:38 [vite] ✓ built in 163ms
+02:03:38 [vite] ✓ built in 11ms
+02:03:38 [build] Rearranging server assets...
+
+ generating static routes 
+02:03:38   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+18ms) 
+02:03:38   ├─ /proposal/component-showcase/index.html (+10ms) 
+02:03:38   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+02:03:38   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+8ms) 
+02:03:38   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+6ms) 
+02:03:38   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+8ms) 
+02:03:38   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+7ms) 
+02:03:38   ├─ /proposal/migrated/deepseek-migration/index.html (+7ms) 
+02:03:38   ├─ /proposal/migrated/global-agent-harness/index.html (+6ms) 
+02:03:38   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+4ms) 
+02:03:38   ├─ /proposal/migrated/icon-preview/index.html (+4ms) 
+02:03:38   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:03:38   ├─ /proposal/migrated/loops-engineering/index.html (+4ms) 
+02:03:38   ├─ /proposal/migrated/market-council-report/index.html (+4ms) 
+02:03:38   ├─ /proposal/migrated/nyam-key-charts/index.html (+4ms) 
+02:03:38   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+5ms) 
+02:03:38   ├─ /proposal/migrated/nyam-training-plan/index.html (+6ms) 
+02:03:38   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+24ms) 
+02:03:38   ├─ /proposal/migrated/proposal-db-schema/index.html (+12ms) 
+02:03:38   ├─ /proposal/migrated/proposal-tags/index.html (+16ms) 
+02:03:38   ├─ /proposal/migrated/sox-twse-alignment/index.html (+10ms) 
+02:03:38   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+7ms) 
+02:03:38   ├─ /proposal/migrated/wave2-batch-index/index.html (+9ms) 
+02:03:38   ├─ /proposal/index.html (+15ms) 
+02:03:38   ├─ /index.html (+5ms) 
+02:03:38 ✓ Completed in 393ms.
+
+02:03:38 [build] ✓ Completed in 593ms.
+02:03:38 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:03:38 [build] 25 page(s) built in 654ms
+02:03:38 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       25 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:03:38
+[02:03:51] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:03:52 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:03:52 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:03:52 [types] Generated 27ms
+02:03:52 [build] output: "static"
+02:03:52 [build] mode: "static"
+02:03:52 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:03:52 [build] adapter: @astrojs/cloudflare
+02:03:52 [build] Collecting build info...
+02:03:52 [build] ✓ Completed in 56ms.
+02:03:52 [build] Building static entrypoints...
+02:03:53 [vite] ✓ built in 169ms
+02:03:53 [vite] ✓ built in 11ms
+02:03:53 [build] Rearranging server assets...
+
+ generating static routes 
+02:03:53   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+19ms) 
+02:03:53   ├─ /proposal/component-showcase/index.html (+9ms) 
+02:03:53   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+8ms) 
+02:03:53   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+8ms) 
+02:03:53   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+7ms) 
+02:03:53   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+8ms) 
+02:03:53   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+7ms) 
+02:03:53   ├─ /proposal/migrated/deepseek-migration/index.html (+8ms) 
+02:03:53   ├─ /proposal/migrated/desktop-notifier/index.html (+6ms) 
+02:03:53   ├─ /proposal/migrated/global-agent-harness/index.html (+5ms) 
+02:03:53   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+4ms) 
+02:03:53   ├─ /proposal/migrated/icon-preview/index.html (+3ms) 
+02:03:53   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+3ms) 
+02:03:53   ├─ /proposal/migrated/loops-engineering/index.html (+5ms) 
+02:03:53   ├─ /proposal/migrated/market-council-report/index.html (+3ms) 
+02:03:53   ├─ /proposal/migrated/nyam-key-charts/index.html (+5ms) 
+02:03:53   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:03:53   ├─ /proposal/migrated/nyam-training-plan/index.html (+5ms) 
+02:03:53   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+3ms) 
+02:03:53   ├─ /proposal/migrated/proposal-db-schema/index.html (+4ms) 
+02:03:53   ├─ /proposal/migrated/proposal-tags/index.html (+3ms) 
+02:03:53   ├─ /proposal/migrated/sox-twse-alignment/index.html (+5ms) 
+02:03:53   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+3ms) 
+02:03:53   ├─ /proposal/migrated/wave2-batch-index/index.html (+4ms) 
+02:03:53   ├─ /proposal/index.html (+3ms) 
+02:03:53   ├─ /index.html (+5ms) 
+02:03:53 ✓ Completed in 332ms.
+
+02:03:53 [build] ✓ Completed in 539ms.
+02:03:53 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:03:53 [build] 26 page(s) built in 602ms
+02:03:53 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       26 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:03:53
+[02:04:06] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:04:08 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:04:08 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:04:08 [types] Generated 26ms
+02:04:08 [build] output: "static"
+02:04:08 [build] mode: "static"
+02:04:08 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:04:08 [build] adapter: @astrojs/cloudflare
+02:04:08 [build] Collecting build info...
+02:04:08 [build] ✓ Completed in 57ms.
+02:04:08 [build] Building static entrypoints...
+02:04:08 [vite] ✓ built in 167ms
+02:04:08 [vite] ✓ built in 10ms
+02:04:08 [build] Rearranging server assets...
+
+ generating static routes 
+02:04:08   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+16ms) 
+02:04:08   ├─ /proposal/component-showcase/index.html (+9ms) 
+02:04:08   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+02:04:08   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+8ms) 
+02:04:08   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+6ms) 
+02:04:08   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+7ms) 
+02:04:08   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+5ms) 
+02:04:08   ├─ /proposal/migrated/council-memory/index.html (+7ms) 
+02:04:08   ├─ /proposal/migrated/deepseek-migration/index.html (+6ms) 
+02:04:08   ├─ /proposal/migrated/desktop-notifier/index.html (+4ms) 
+02:04:08   ├─ /proposal/migrated/global-agent-harness/index.html (+5ms) 
+02:04:08   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+3ms) 
+02:04:08   ├─ /proposal/migrated/icon-preview/index.html (+4ms) 
+02:04:08   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:04:08   ├─ /proposal/migrated/loops-engineering/index.html (+3ms) 
+02:04:08   ├─ /proposal/migrated/market-council-report/index.html (+4ms) 
+02:04:08   ├─ /proposal/migrated/nyam-key-charts/index.html (+4ms) 
+02:04:08   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:04:08   ├─ /proposal/migrated/nyam-training-plan/index.html (+3ms) 
+02:04:08   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+4ms) 
+02:04:08   ├─ /proposal/migrated/proposal-db-schema/index.html (+3ms) 
+02:04:08   ├─ /proposal/migrated/proposal-tags/index.html (+5ms) 
+02:04:08   ├─ /proposal/migrated/sox-twse-alignment/index.html (+3ms) 
+02:04:08   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+4ms) 
+02:04:08   ├─ /proposal/migrated/wave2-batch-index/index.html (+3ms) 
+02:04:08   ├─ /proposal/index.html (+2ms) 
+02:04:08   ├─ /index.html (+5ms) 
+02:04:08 ✓ Completed in 323ms.
+
+02:04:08 [build] ✓ Completed in 527ms.
+02:04:08 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:04:08 [build] 27 page(s) built in 590ms
+02:04:08 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       27 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:04:08
+[02:04:22] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:04:23 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:04:23 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:04:23 [types] Generated 27ms
+02:04:23 [build] output: "static"
+02:04:23 [build] mode: "static"
+02:04:23 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:04:23 [build] adapter: @astrojs/cloudflare
+02:04:23 [build] Collecting build info...
+02:04:23 [build] ✓ Completed in 56ms.
+02:04:23 [build] Building static entrypoints...
+02:04:23 [vite] ✓ built in 165ms
+02:04:23 [vite] ✓ built in 11ms
+02:04:23 [build] Rearranging server assets...
+
+ generating static routes 
+02:04:23   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+15ms) 
+02:04:23   ├─ /proposal/component-showcase/index.html (+10ms) 
+02:04:23   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+02:04:23   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+8ms) 
+02:04:23   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+7ms) 
+02:04:23   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+9ms) 
+02:04:23   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+7ms) 
+02:04:23   ├─ /proposal/migrated/council-memory/index.html (+7ms) 
+02:04:23   ├─ /proposal/migrated/deepseek-migration/index.html (+5ms) 
+02:04:23   ├─ /proposal/migrated/desktop-notifier/index.html (+5ms) 
+02:04:23   ├─ /proposal/migrated/global-agent-harness/index.html (+4ms) 
+02:04:23   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+4ms) 
+02:04:23   ├─ /proposal/migrated/icon-preview/index.html (+4ms) 
+02:04:23   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:04:23   ├─ /proposal/migrated/loops-engineering/index.html (+3ms) 
+02:04:23   ├─ /proposal/migrated/market-council-report/index.html (+6ms) 
+02:04:23   ├─ /proposal/migrated/nyam-key-charts/index.html (+6ms) 
+02:04:23   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:04:23   ├─ /proposal/migrated/nyam-training-plan/index.html (+5ms) 
+02:04:23   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+4ms) 
+02:04:23   ├─ /proposal/migrated/proposal-db-schema/index.html (+4ms) 
+02:04:23   ├─ /proposal/migrated/proposal-tags/index.html (+4ms) 
+02:04:23   ├─ /proposal/migrated/sox-twse-alignment/index.html (+4ms) 
+02:04:23   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+3ms) 
+02:04:23   ├─ /proposal/migrated/telegram-consolidation/index.html (+3ms) 
+02:04:23   ├─ /proposal/migrated/wave2-batch-index/index.html (+4ms) 
+02:04:23   ├─ /proposal/index.html (+3ms) 
+02:04:23   ├─ /index.html (+5ms) 
+02:04:23 ✓ Completed in 347ms.
+
+02:04:23 [build] ✓ Completed in 553ms.
+02:04:23 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:04:23 [build] 28 page(s) built in 616ms
+02:04:23 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       28 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:04:23
+[02:04:36] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:04:38 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:04:38 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:04:38 [types] Generated 26ms
+02:04:38 [build] output: "static"
+02:04:38 [build] mode: "static"
+02:04:38 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:04:38 [build] adapter: @astrojs/cloudflare
+02:04:38 [build] Collecting build info...
+02:04:38 [build] ✓ Completed in 56ms.
+02:04:38 [build] Building static entrypoints...
+02:04:38 [vite] ✓ built in 184ms
+02:04:38 [vite] ✓ built in 10ms
+02:04:38 [build] Rearranging server assets...
+
+ generating static routes 
+02:04:38   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+16ms) 
+02:04:38   ├─ /proposal/component-showcase/index.html (+9ms) 
+02:04:38   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+6ms) 
+02:04:38   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+9ms) 
+02:04:38   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+7ms) 
+02:04:38   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+42ms) 
+02:04:38   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+15ms) 
+02:04:38   ├─ /proposal/migrated/council-memory/index.html (+10ms) 
+02:04:38   ├─ /proposal/migrated/deepseek-migration/index.html (+9ms) 
+02:04:38   ├─ /proposal/migrated/desktop-notifier/index.html (+11ms) 
+02:04:38   ├─ /proposal/migrated/global-agent-harness/index.html (+9ms) 
+02:04:38   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+5ms) 
+02:04:38   ├─ /proposal/migrated/icon-preview/index.html (+4ms) 
+02:04:38   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+5ms) 
+02:04:38   ├─ /proposal/migrated/laowang-method/index.html (+4ms) 
+02:04:38   ├─ /proposal/migrated/loops-engineering/index.html (+5ms) 
+02:04:38   ├─ /proposal/migrated/market-council-report/index.html (+4ms) 
+02:04:38   ├─ /proposal/migrated/nyam-key-charts/index.html (+5ms) 
+02:04:38   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:04:38   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:04:38   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+3ms) 
+02:04:38   ├─ /proposal/migrated/proposal-db-schema/index.html (+5ms) 
+02:04:38   ├─ /proposal/migrated/proposal-tags/index.html (+3ms) 
+02:04:38   ├─ /proposal/migrated/sox-twse-alignment/index.html (+5ms) 
+02:04:38   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+4ms) 
+02:04:38   ├─ /proposal/migrated/telegram-consolidation/index.html (+5ms) 
+02:04:38   ├─ /proposal/migrated/wave2-batch-index/index.html (+4ms) 
+02:04:38   ├─ /proposal/index.html (+4ms) 
+02:04:38   ├─ /index.html (+4ms) 
+02:04:38 ✓ Completed in 418ms.
+
+02:04:38 [build] ✓ Completed in 644ms.
+02:04:38 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:04:38 [build] 29 page(s) built in 707ms
+02:04:38 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       29 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:04:38
+[02:04:51] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:04:52 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:04:52 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:04:52 [types] Generated 28ms
+02:04:52 [build] output: "static"
+02:04:52 [build] mode: "static"
+02:04:52 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:04:52 [build] adapter: @astrojs/cloudflare
+02:04:52 [build] Collecting build info...
+02:04:52 [build] ✓ Completed in 59ms.
+02:04:52 [build] Building static entrypoints...
+02:04:53 [vite] ✓ built in 177ms
+02:04:53 [vite] ✓ built in 10ms
+02:04:53 [build] Rearranging server assets...
+
+ generating static routes 
+02:04:53   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+16ms) 
+02:04:53   ├─ /proposal/component-showcase/index.html (+9ms) 
+02:04:53   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+9ms) 
+02:04:53   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+9ms) 
+02:04:53   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+7ms) 
+02:04:53   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+8ms) 
+02:04:53   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+5ms) 
+02:04:53   ├─ /proposal/migrated/council-memory/index.html (+7ms) 
+02:04:53   ├─ /proposal/migrated/deepseek-migration/index.html (+6ms) 
+02:04:53   ├─ /proposal/migrated/desktop-notifier/index.html (+4ms) 
+02:04:53   ├─ /proposal/migrated/global-agent-harness/index.html (+5ms) 
+02:04:53   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+3ms) 
+02:04:53   ├─ /proposal/migrated/icon-preview/index.html (+4ms) 
+02:04:53   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:04:53   ├─ /proposal/migrated/laowang-method/index.html (+4ms) 
+02:04:53   ├─ /proposal/migrated/loops-engineering/index.html (+4ms) 
+02:04:53   ├─ /proposal/migrated/market-council-report/index.html (+5ms) 
+02:04:53   ├─ /proposal/migrated/nyam-key-charts/index.html (+5ms) 
+02:04:53   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:04:53   ├─ /proposal/migrated/nyam-training-plan/index.html (+3ms) 
+02:04:53   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+2ms) 
+02:04:53   ├─ /proposal/migrated/proposal-db-schema/index.html (+5ms) 
+02:04:53   ├─ /proposal/migrated/proposal-tags/index.html (+4ms) 
+02:04:53   ├─ /proposal/migrated/sox-twse-alignment/index.html (+4ms) 
+02:04:53   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+3ms) 
+02:04:53   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+4ms) 
+02:04:53   ├─ /proposal/migrated/telegram-consolidation/index.html (+3ms) 
+02:04:53   ├─ /proposal/migrated/wave2-batch-index/index.html (+4ms) 
+02:04:53   ├─ /proposal/index.html (+3ms) 
+02:04:53   ├─ /index.html (+4ms) 
+02:04:53 ✓ Completed in 354ms.
+
+02:04:53 [build] ✓ Completed in 571ms.
+02:04:53 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:04:53 [build] 30 page(s) built in 636ms
+02:04:53 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       30 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:04:53
+[02:05:13] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:05:14 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:05:14 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:05:14 [types] Generated 29ms
+02:05:14 [build] output: "static"
+02:05:14 [build] mode: "static"
+02:05:14 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:05:14 [build] adapter: @astrojs/cloudflare
+02:05:14 [build] Collecting build info...
+02:05:14 [build] ✓ Completed in 61ms.
+02:05:14 [build] Building static entrypoints...
+02:05:14 [vite] ✓ built in 205ms
+02:05:14 [vite] ✓ built in 10ms
+02:05:14 [build] Rearranging server assets...
+
+ generating static routes 
+02:05:14   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+15ms) 
+02:05:14   ├─ /proposal/component-showcase/index.html (+11ms) 
+02:05:14   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+8ms) 
+02:05:14   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+10ms) 
+02:05:14   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+8ms) 
+02:05:14   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+11ms) 
+02:05:14   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+6ms) 
+02:05:14   ├─ /proposal/migrated/council-memory/index.html (+8ms) 
+02:05:14   ├─ /proposal/migrated/deepseek-migration/index.html (+6ms) 
+02:05:14   ├─ /proposal/migrated/desktop-notifier/index.html (+4ms) 
+02:05:14   ├─ /proposal/migrated/global-agent-harness/index.html (+4ms) 
+02:05:14   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+4ms) 
+02:05:14   ├─ /proposal/migrated/icon-preview/index.html (+4ms) 
+02:05:14   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:05:14   ├─ /proposal/migrated/laowang-method/index.html (+5ms) 
+02:05:14   ├─ /proposal/migrated/loops-engineering/index.html (+5ms) 
+02:05:14   ├─ /proposal/migrated/market-council-report/index.html (+5ms) 
+02:05:14   ├─ /proposal/migrated/nyam-key-charts/index.html (+5ms) 
+02:05:14   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:05:14   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:05:14   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+5ms) 
+02:05:14   ├─ /proposal/migrated/proposal-db-schema/index.html (+5ms) 
+02:05:14   ├─ /proposal/migrated/proposal-tags/index.html (+4ms) 
+02:05:14   ├─ /proposal/migrated/sox-twse-alignment/index.html (+4ms) 
+02:05:14   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+4ms) 
+02:05:14   ├─ /proposal/migrated/task-cost-gate/index.html (+4ms) 
+02:05:14   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+4ms) 
+02:05:15   ├─ /proposal/migrated/telegram-consolidation/index.html (+5ms) 
+02:05:15   ├─ /proposal/migrated/wave2-batch-index/index.html (+4ms) 
+02:05:15   ├─ /proposal/index.html (+5ms) 
+02:05:15   ├─ /index.html (+5ms) 
+02:05:15 ✓ Completed in 390ms.
+
+02:05:15 [build] ✓ Completed in 644ms.
+02:05:15 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:05:15 [build] 31 page(s) built in 713ms
+02:05:15 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       31 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:05:15
+[02:05:31] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:05:32 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:05:32 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:05:32 [types] Generated 26ms
+02:05:32 [build] output: "static"
+02:05:32 [build] mode: "static"
+02:05:32 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:05:32 [build] adapter: @astrojs/cloudflare
+02:05:32 [build] Collecting build info...
+02:05:32 [build] ✓ Completed in 56ms.
+02:05:32 [build] Building static entrypoints...
+02:05:32 [vite] ✓ built in 170ms
+02:05:32 [vite] ✓ built in 9ms
+02:05:33 [build] Rearranging server assets...
+
+ generating static routes 
+02:05:33   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+16ms) 
+02:05:33   ├─ /proposal/component-showcase/index.html (+11ms) 
+02:05:33   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+8ms) 
+02:05:33   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+13ms) 
+02:05:33   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+10ms) 
+02:05:33   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+11ms) 
+02:05:33   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+7ms) 
+02:05:33   ├─ /proposal/migrated/council-memory/index.html (+9ms) 
+02:05:33   ├─ /proposal/migrated/deepseek-migration/index.html (+13ms) 
+02:05:33   ├─ /proposal/migrated/desktop-notifier/index.html (+10ms) 
+02:05:33   ├─ /proposal/migrated/global-agent-harness/index.html (+5ms) 
+02:05:33   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+5ms) 
+02:05:33   ├─ /proposal/migrated/hitl-cms-v4/index.html (+5ms) 
+02:05:33   ├─ /proposal/migrated/icon-preview/index.html (+5ms) 
+02:05:33   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+6ms) 
+02:05:33   ├─ /proposal/migrated/laowang-method/index.html (+5ms) 
+02:05:33   ├─ /proposal/migrated/loops-engineering/index.html (+6ms) 
+02:05:33   ├─ /proposal/migrated/market-council-report/index.html (+7ms) 
+02:05:33   ├─ /proposal/migrated/nyam-key-charts/index.html (+7ms) 
+02:05:33   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+7ms) 
+02:05:33   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:05:33   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+6ms) 
+02:05:33   ├─ /proposal/migrated/proposal-db-schema/index.html (+5ms) 
+02:05:33   ├─ /proposal/migrated/proposal-tags/index.html (+5ms) 
+02:05:33   ├─ /proposal/migrated/sox-twse-alignment/index.html (+6ms) 
+02:05:33   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+6ms) 
+02:05:33   ├─ /proposal/migrated/task-cost-gate/index.html (+5ms) 
+02:05:33   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+5ms) 
+02:05:33   ├─ /proposal/migrated/telegram-consolidation/index.html (+4ms) 
+02:05:33   ├─ /proposal/migrated/wave2-batch-index/index.html (+6ms) 
+02:05:33   ├─ /proposal/index.html (+3ms) 
+02:05:33   ├─ /index.html (+7ms) 
+02:05:33 ✓ Completed in 418ms.
+
+02:05:33 [build] ✓ Completed in 630ms.
+02:05:33 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:05:33 [build] 32 page(s) built in 694ms
+02:05:33 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       32 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:05:33
+[02:05:47] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:05:48 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:05:48 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:05:48 [types] Generated 31ms
+02:05:48 [build] output: "static"
+02:05:48 [build] mode: "static"
+02:05:48 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:05:48 [build] adapter: @astrojs/cloudflare
+02:05:48 [build] Collecting build info...
+02:05:48 [build] ✓ Completed in 64ms.
+02:05:48 [build] Building static entrypoints...
+02:05:48 [vite] ✓ built in 238ms
+02:05:48 [vite] ✓ built in 11ms
+02:05:48 [build] Rearranging server assets...
+
+ generating static routes 
+02:05:49   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+20ms) 
+02:05:49   ├─ /proposal/component-showcase/index.html (+14ms) 
+02:05:49   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+10ms) 
+02:05:49   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+12ms) 
+02:05:49   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+7ms) 
+02:05:49   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+9ms) 
+02:05:49   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+6ms) 
+02:05:49   ├─ /proposal/migrated/council-memory/index.html (+7ms) 
+02:05:49   ├─ /proposal/migrated/deepseek-migration/index.html (+7ms) 
+02:05:49   ├─ /proposal/migrated/desktop-notifier/index.html (+5ms) 
+02:05:49   ├─ /proposal/migrated/global-agent-harness/index.html (+4ms) 
+02:05:49   ├─ /proposal/migrated/harness-catalog/index.html (+5ms) 
+02:05:49   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+4ms) 
+02:05:49   ├─ /proposal/migrated/hitl-cms-v4/index.html (+5ms) 
+02:05:49   ├─ /proposal/migrated/icon-preview/index.html (+3ms) 
+02:05:49   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+5ms) 
+02:05:49   ├─ /proposal/migrated/laowang-method/index.html (+5ms) 
+02:05:49   ├─ /proposal/migrated/loops-engineering/index.html (+6ms) 
+02:05:49   ├─ /proposal/migrated/market-council-report/index.html (+5ms) 
+02:05:49   ├─ /proposal/migrated/nyam-key-charts/index.html (+4ms) 
+02:05:49   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:05:49   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:05:49   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+5ms) 
+02:05:49   ├─ /proposal/migrated/proposal-db-schema/index.html (+3ms) 
+02:05:49   ├─ /proposal/migrated/proposal-tags/index.html (+4ms) 
+02:05:49   ├─ /proposal/migrated/sox-twse-alignment/index.html (+3ms) 
+02:05:49   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+4ms) 
+02:05:49   ├─ /proposal/migrated/task-cost-gate/index.html (+4ms) 
+02:05:49   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+5ms) 
+02:05:49   ├─ /proposal/migrated/telegram-consolidation/index.html (+4ms) 
+02:05:49   ├─ /proposal/migrated/wave2-batch-index/index.html (+4ms) 
+02:05:49   ├─ /proposal/index.html (+4ms) 
+02:05:49   ├─ /index.html (+6ms) 
+02:05:49 ✓ Completed in 421ms.
+
+02:05:49 [build] ✓ Completed in 712ms.
+02:05:49 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:05:49 [build] 33 page(s) built in 786ms
+02:05:49 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       33 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:05:49
+[02:06:01] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:06:02 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:06:02 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:06:02 [types] Generated 26ms
+02:06:02 [build] output: "static"
+02:06:02 [build] mode: "static"
+02:06:02 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:06:02 [build] adapter: @astrojs/cloudflare
+02:06:02 [build] Collecting build info...
+02:06:02 [build] ✓ Completed in 55ms.
+02:06:02 [build] Building static entrypoints...
+02:06:03 [vite] ✓ built in 170ms
+02:06:03 [vite] ✓ built in 9ms
+02:06:03 [build] Rearranging server assets...
+
+ generating static routes 
+02:06:03   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+15ms) 
+02:06:03   ├─ /proposal/component-showcase/index.html (+9ms) 
+02:06:03   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+02:06:03   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+9ms) 
+02:06:03   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+7ms) 
+02:06:03   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+7ms) 
+02:06:03   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+5ms) 
+02:06:03   ├─ /proposal/migrated/council-memory/index.html (+7ms) 
+02:06:03   ├─ /proposal/migrated/deepseek-migration/index.html (+6ms) 
+02:06:03   ├─ /proposal/migrated/desktop-notifier/index.html (+4ms) 
+02:06:03   ├─ /proposal/migrated/global-agent-harness/index.html (+5ms) 
+02:06:03   ├─ /proposal/migrated/harness-catalog/index.html (+3ms) 
+02:06:03   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+4ms) 
+02:06:03   ├─ /proposal/migrated/hitl-cms-v4/index.html (+3ms) 
+02:06:03   ├─ /proposal/migrated/icon-preview/index.html (+4ms) 
+02:06:03   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:06:03   ├─ /proposal/migrated/laowang-method/index.html (+5ms) 
+02:06:03   ├─ /proposal/migrated/loops-engineering/index.html (+4ms) 
+02:06:03   ├─ /proposal/migrated/market-council-report/index.html (+4ms) 
+02:06:03   ├─ /proposal/migrated/nyam-key-charts/index.html (+3ms) 
+02:06:03   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+3ms) 
+02:06:03   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:06:03   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+3ms) 
+02:06:03   ├─ /proposal/migrated/proposal-db-schema/index.html (+4ms) 
+02:06:03   ├─ /proposal/migrated/proposal-tags/index.html (+3ms) 
+02:06:03   ├─ /proposal/migrated/sox-twse-alignment/index.html (+4ms) 
+02:06:03   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+4ms) 
+02:06:03   ├─ /proposal/migrated/task-cost-gate/index.html (+4ms) 
+02:06:03   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+3ms) 
+02:06:03   ├─ /proposal/migrated/telegram-consolidation/index.html (+3ms) 
+02:06:03   ├─ /proposal/migrated/vps-hermes/index.html (+4ms) 
+02:06:03   ├─ /proposal/migrated/wave2-batch-index/index.html (+3ms) 
+02:06:03   ├─ /proposal/index.html (+5ms) 
+02:06:03   ├─ /index.html (+4ms) 
+02:06:03 ✓ Completed in 348ms.
+
+02:06:03 [build] ✓ Completed in 558ms.
+02:06:03 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:06:03 [build] 34 page(s) built in 620ms
+02:06:03 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       34 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:06:03
+[02:06:17] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:06:18 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:06:18 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:06:18 [types] Generated 26ms
+02:06:18 [build] output: "static"
+02:06:18 [build] mode: "static"
+02:06:18 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:06:18 [build] adapter: @astrojs/cloudflare
+02:06:18 [build] Collecting build info...
+02:06:18 [build] ✓ Completed in 56ms.
+02:06:18 [build] Building static entrypoints...
+02:06:18 [vite] ✓ built in 212ms
+02:06:18 [vite] ✓ built in 10ms
+02:06:18 [build] Rearranging server assets...
+
+ generating static routes 
+02:06:19   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+17ms) 
+02:06:19   ├─ /proposal/component-showcase/index.html (+10ms) 
+02:06:19   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+02:06:19   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+8ms) 
+02:06:19   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+6ms) 
+02:06:19   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+7ms) 
+02:06:19   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+4ms) 
+02:06:19   ├─ /proposal/migrated/council-memory/index.html (+6ms) 
+02:06:19   ├─ /proposal/migrated/deepseek-migration/index.html (+6ms) 
+02:06:19   ├─ /proposal/migrated/desktop-notifier/index.html (+5ms) 
+02:06:19   ├─ /proposal/migrated/global-agent-harness/index.html (+5ms) 
+02:06:19   ├─ /proposal/migrated/harness-catalog/index.html (+3ms) 
+02:06:19   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+4ms) 
+02:06:19   ├─ /proposal/migrated/hitl-cms-v4/index.html (+3ms) 
+02:06:19   ├─ /proposal/migrated/icon-preview/index.html (+4ms) 
+02:06:19   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:06:19   ├─ /proposal/migrated/laowang-method/index.html (+4ms) 
+02:06:19   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+4ms) 
+02:06:19   ├─ /proposal/migrated/loops-engineering/index.html (+4ms) 
+02:06:19   ├─ /proposal/migrated/market-council-report/index.html (+3ms) 
+02:06:19   ├─ /proposal/migrated/nyam-key-charts/index.html (+3ms) 
+02:06:19   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:06:19   ├─ /proposal/migrated/nyam-training-plan/index.html (+3ms) 
+02:06:19   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+4ms) 
+02:06:19   ├─ /proposal/migrated/proposal-db-schema/index.html (+4ms) 
+02:06:19   ├─ /proposal/migrated/proposal-tags/index.html (+3ms) 
+02:06:19   ├─ /proposal/migrated/sox-twse-alignment/index.html (+3ms) 
+02:06:19   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+3ms) 
+02:06:19   ├─ /proposal/migrated/task-cost-gate/index.html (+4ms) 
+02:06:19   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+3ms) 
+02:06:19   ├─ /proposal/migrated/telegram-consolidation/index.html (+4ms) 
+02:06:19   ├─ /proposal/migrated/vps-hermes/index.html (+5ms) 
+02:06:19   ├─ /proposal/migrated/wave2-batch-index/index.html (+4ms) 
+02:06:19   ├─ /proposal/index.html (+3ms) 
+02:06:19   ├─ /index.html (+5ms) 
+02:06:19 ✓ Completed in 366ms.
+
+02:06:19 [build] ✓ Completed in 623ms.
+02:06:19 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:06:19 [build] 35 page(s) built in 687ms
+02:06:19 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       35 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:06:19
+[02:06:33] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:06:34 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:06:34 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:06:34 [types] Generated 26ms
+02:06:34 [build] output: "static"
+02:06:34 [build] mode: "static"
+02:06:34 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:06:34 [build] adapter: @astrojs/cloudflare
+02:06:34 [build] Collecting build info...
+02:06:34 [build] ✓ Completed in 55ms.
+02:06:34 [build] Building static entrypoints...
+02:06:34 [vite] ✓ built in 180ms
+02:06:34 [vite] ✓ built in 13ms
+02:06:34 [build] Rearranging server assets...
+
+ generating static routes 
+02:06:34   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+14ms) 
+02:06:34   ├─ /proposal/component-showcase/index.html (+9ms) 
+02:06:34   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+6ms) 
+02:06:34   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+7ms) 
+02:06:34   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+7ms) 
+02:06:34   ├─ /proposal/migrated/claudestyle-design-system/index.html (+7ms) 
+02:06:34   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+5ms) 
+02:06:34   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+6ms) 
+02:06:34   ├─ /proposal/migrated/council-memory/index.html (+6ms) 
+02:06:34   ├─ /proposal/migrated/deepseek-migration/index.html (+5ms) 
+02:06:34   ├─ /proposal/migrated/desktop-notifier/index.html (+4ms) 
+02:06:34   ├─ /proposal/migrated/global-agent-harness/index.html (+3ms) 
+02:06:34   ├─ /proposal/migrated/harness-catalog/index.html (+4ms) 
+02:06:34   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+3ms) 
+02:06:34   ├─ /proposal/migrated/hitl-cms-v4/index.html (+4ms) 
+02:06:34   ├─ /proposal/migrated/icon-preview/index.html (+4ms) 
+02:06:34   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:06:34   ├─ /proposal/migrated/laowang-method/index.html (+3ms) 
+02:06:34   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+4ms) 
+02:06:34   ├─ /proposal/migrated/loops-engineering/index.html (+3ms) 
+02:06:34   ├─ /proposal/migrated/market-council-report/index.html (+3ms) 
+02:06:34   ├─ /proposal/migrated/nyam-key-charts/index.html (+4ms) 
+02:06:34   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+3ms) 
+02:06:34   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:06:34   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+4ms) 
+02:06:34   ├─ /proposal/migrated/proposal-db-schema/index.html (+5ms) 
+02:06:34   ├─ /proposal/migrated/proposal-tags/index.html (+5ms) 
+02:06:34   ├─ /proposal/migrated/sox-twse-alignment/index.html (+4ms) 
+02:06:34   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+3ms) 
+02:06:34   ├─ /proposal/migrated/task-cost-gate/index.html (+4ms) 
+02:06:34   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+3ms) 
+02:06:34   ├─ /proposal/migrated/telegram-consolidation/index.html (+4ms) 
+02:06:34   ├─ /proposal/migrated/vps-hermes/index.html (+5ms) 
+02:06:34   ├─ /proposal/migrated/wave2-batch-index/index.html (+4ms) 
+02:06:34   ├─ /proposal/index.html (+4ms) 
+02:06:34   ├─ /index.html (+5ms) 
+02:06:34 ✓ Completed in 365ms.
+
+02:06:34 [build] ✓ Completed in 586ms.
+02:06:34 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:06:34 [build] 36 page(s) built in 648ms
+02:06:34 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       36 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:06:34
+[02:06:50] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:06:51 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:06:51 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:06:51 [types] Generated 26ms
+02:06:51 [build] output: "static"
+02:06:51 [build] mode: "static"
+02:06:51 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:06:51 [build] adapter: @astrojs/cloudflare
+02:06:51 [build] Collecting build info...
+02:06:51 [build] ✓ Completed in 56ms.
+02:06:51 [build] Building static entrypoints...
+02:06:51 [vite] ✓ built in 177ms
+02:06:51 [vite] ✓ built in 13ms
+02:06:51 [build] Rearranging server assets...
+
+ generating static routes 
+02:06:52   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+15ms) 
+02:06:52   ├─ /proposal/component-showcase/index.html (+9ms) 
+02:06:52   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+02:06:52   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+9ms) 
+02:06:52   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+7ms) 
+02:06:52   ├─ /proposal/migrated/claudestyle-design-system/index.html (+7ms) 
+02:06:52   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+5ms) 
+02:06:52   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+7ms) 
+02:06:52   ├─ /proposal/migrated/council-memory/index.html (+5ms) 
+02:06:52   ├─ /proposal/migrated/deepseek-migration/index.html (+4ms) 
+02:06:52   ├─ /proposal/migrated/desktop-notifier/index.html (+4ms) 
+02:06:52   ├─ /proposal/migrated/global-agent-harness/index.html (+4ms) 
+02:06:52   ├─ /proposal/migrated/harness-catalog/index.html (+3ms) 
+02:06:52   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+4ms) 
+02:06:52   ├─ /proposal/migrated/hitl-cms-v4/index.html (+3ms) 
+02:06:52   ├─ /proposal/migrated/icon-preview/index.html (+5ms) 
+02:06:52   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+3ms) 
+02:06:52   ├─ /proposal/migrated/laowang-method/index.html (+5ms) 
+02:06:52   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+3ms) 
+02:06:52   ├─ /proposal/migrated/loops-engineering/index.html (+4ms) 
+02:06:52   ├─ /proposal/migrated/market-council-report/index.html (+3ms) 
+02:06:52   ├─ /proposal/migrated/nyam-expert-agent/index.html (+4ms) 
+02:06:52   ├─ /proposal/migrated/nyam-key-charts/index.html (+3ms) 
+02:06:52   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+3ms) 
+02:06:52   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:06:52   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+3ms) 
+02:06:52   ├─ /proposal/migrated/proposal-db-schema/index.html (+4ms) 
+02:06:52   ├─ /proposal/migrated/proposal-tags/index.html (+4ms) 
+02:06:52   ├─ /proposal/migrated/sox-twse-alignment/index.html (+3ms) 
+02:06:52   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+4ms) 
+02:06:52   ├─ /proposal/migrated/task-cost-gate/index.html (+3ms) 
+02:06:52   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+4ms) 
+02:06:52   ├─ /proposal/migrated/telegram-consolidation/index.html (+4ms) 
+02:06:52   ├─ /proposal/migrated/vps-hermes/index.html (+4ms) 
+02:06:52   ├─ /proposal/migrated/wave2-batch-index/index.html (+3ms) 
+02:06:52   ├─ /proposal/index.html (+3ms) 
+02:06:52   ├─ /index.html (+5ms) 
+02:06:52 ✓ Completed in 361ms.
+
+02:06:52 [build] ✓ Completed in 580ms.
+02:06:52 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:06:52 [build] 37 page(s) built in 644ms
+02:06:52 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       37 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:06:52
+[02:07:06] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:07:07 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:07:07 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:07:07 [types] Generated 27ms
+02:07:07 [build] output: "static"
+02:07:07 [build] mode: "static"
+02:07:07 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:07:07 [build] adapter: @astrojs/cloudflare
+02:07:07 [build] Collecting build info...
+02:07:07 [build] ✓ Completed in 58ms.
+02:07:07 [build] Building static entrypoints...
+02:07:07 [vite] ✓ built in 183ms
+02:07:07 [vite] ✓ built in 14ms
+02:07:07 [build] Rearranging server assets...
+
+ generating static routes 
+02:07:08   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+16ms) 
+02:07:08   ├─ /proposal/component-showcase/index.html (+10ms) 
+02:07:08   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+5ms) 
+02:07:08   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+8ms) 
+02:07:08   ├─ /proposal/migrated/agent-os-90day/index.html (+7ms) 
+02:07:08   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+8ms) 
+02:07:08   ├─ /proposal/migrated/claudestyle-design-system/index.html (+6ms) 
+02:07:08   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+7ms) 
+02:07:08   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+5ms) 
+02:07:08   ├─ /proposal/migrated/council-memory/index.html (+5ms) 
+02:07:08   ├─ /proposal/migrated/deepseek-migration/index.html (+3ms) 
+02:07:08   ├─ /proposal/migrated/desktop-notifier/index.html (+4ms) 
+02:07:08   ├─ /proposal/migrated/global-agent-harness/index.html (+4ms) 
+02:07:08   ├─ /proposal/migrated/harness-catalog/index.html (+4ms) 
+02:07:08   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+3ms) 
+02:07:08   ├─ /proposal/migrated/hitl-cms-v4/index.html (+5ms) 
+02:07:08   ├─ /proposal/migrated/icon-preview/index.html (+3ms) 
+02:07:08   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:07:08   ├─ /proposal/migrated/laowang-method/index.html (+4ms) 
+02:07:08   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+3ms) 
+02:07:08   ├─ /proposal/migrated/loops-engineering/index.html (+4ms) 
+02:07:08   ├─ /proposal/migrated/market-council-report/index.html (+3ms) 
+02:07:08   ├─ /proposal/migrated/nyam-expert-agent/index.html (+4ms) 
+02:07:08   ├─ /proposal/migrated/nyam-key-charts/index.html (+3ms) 
+02:07:08   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:07:08   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:07:08   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+3ms) 
+02:07:08   ├─ /proposal/migrated/proposal-db-schema/index.html (+4ms) 
+02:07:08   ├─ /proposal/migrated/proposal-tags/index.html (+3ms) 
+02:07:08   ├─ /proposal/migrated/sox-twse-alignment/index.html (+4ms) 
+02:07:08   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+3ms) 
+02:07:08   ├─ /proposal/migrated/task-cost-gate/index.html (+5ms) 
+02:07:08   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+4ms) 
+02:07:08   ├─ /proposal/migrated/telegram-consolidation/index.html (+4ms) 
+02:07:08   ├─ /proposal/migrated/vps-hermes/index.html (+4ms) 
+02:07:08   ├─ /proposal/migrated/wave2-batch-index/index.html (+4ms) 
+02:07:08   ├─ /proposal/index.html (+4ms) 
+02:07:08   ├─ /index.html (+7ms) 
+02:07:08 ✓ Completed in 380ms.
+
+02:07:08 [build] ✓ Completed in 606ms.
+02:07:08 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:07:08 [build] 38 page(s) built in 672ms
+02:07:08 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       38 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:07:08
+[02:07:22] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:07:23 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:07:23 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:07:23 [types] Generated 27ms
+02:07:23 [build] output: "static"
+02:07:23 [build] mode: "static"
+02:07:23 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:07:23 [build] adapter: @astrojs/cloudflare
+02:07:23 [build] Collecting build info...
+02:07:23 [build] ✓ Completed in 56ms.
+02:07:23 [build] Building static entrypoints...
+02:07:23 [vite] ✓ built in 171ms
+02:07:23 [vite] ✓ built in 11ms
+02:07:23 [build] Rearranging server assets...
+
+ generating static routes 
+02:07:23   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+15ms) 
+02:07:23   ├─ /proposal/component-showcase/index.html (+9ms) 
+02:07:23   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+02:07:23   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+8ms) 
+02:07:23   ├─ /proposal/migrated/agent-os-90day/index.html (+6ms) 
+02:07:23   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+7ms) 
+02:07:23   ├─ /proposal/migrated/claudestyle-design-system/index.html (+4ms) 
+02:07:23   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+7ms) 
+02:07:23   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+6ms) 
+02:07:23   ├─ /proposal/migrated/council-memory/index.html (+4ms) 
+02:07:23   ├─ /proposal/migrated/deepseek-migration/index.html (+5ms) 
+02:07:23   ├─ /proposal/migrated/desktop-notifier/index.html (+3ms) 
+02:07:23   ├─ /proposal/migrated/global-agent-harness/index.html (+3ms) 
+02:07:23   ├─ /proposal/migrated/harness-catalog/index.html (+4ms) 
+02:07:23   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+3ms) 
+02:07:23   ├─ /proposal/migrated/hitl-cms-v4/index.html (+5ms) 
+02:07:23   ├─ /proposal/migrated/icon-preview/index.html (+3ms) 
+02:07:23   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:07:23   ├─ /proposal/migrated/laowang-method/index.html (+3ms) 
+02:07:23   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+4ms) 
+02:07:23   ├─ /proposal/migrated/loops-engineering/index.html (+4ms) 
+02:07:24   ├─ /proposal/migrated/market-council-report/index.html (+4ms) 
+02:07:24   ├─ /proposal/migrated/nyam-expert-agent/index.html (+4ms) 
+02:07:24   ├─ /proposal/migrated/nyam-key-charts/index.html (+3ms) 
+02:07:24   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:07:24   ├─ /proposal/migrated/nyam-training-plan/index.html (+3ms) 
+02:07:24   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+2ms) 
+02:07:24   ├─ /proposal/migrated/proposal-db-schema/index.html (+4ms) 
+02:07:24   ├─ /proposal/migrated/proposal-tags/index.html (+3ms) 
+02:07:24   ├─ /proposal/migrated/sox-twse-alignment/index.html (+4ms) 
+02:07:24   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+3ms) 
+02:07:24   ├─ /proposal/migrated/taiex-correlation/index.html (+5ms) 
+02:07:24   ├─ /proposal/migrated/task-cost-gate/index.html (+4ms) 
+02:07:24   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+3ms) 
+02:07:24   ├─ /proposal/migrated/telegram-consolidation/index.html (+4ms) 
+02:07:24   ├─ /proposal/migrated/vps-hermes/index.html (+3ms) 
+02:07:24   ├─ /proposal/migrated/wave2-batch-index/index.html (+4ms) 
+02:07:24   ├─ /proposal/index.html (+4ms) 
+02:07:24   ├─ /index.html (+5ms) 
+02:07:24 ✓ Completed in 362ms.
+
+02:07:24 [build] ✓ Completed in 575ms.
+02:07:24 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:07:24 [build] 39 page(s) built in 640ms
+02:07:24 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       39 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:07:24
+[02:07:37] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:07:38 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:07:38 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:07:38 [types] Generated 27ms
+02:07:38 [build] output: "static"
+02:07:38 [build] mode: "static"
+02:07:38 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:07:38 [build] adapter: @astrojs/cloudflare
+02:07:38 [build] Collecting build info...
+02:07:38 [build] ✓ Completed in 56ms.
+02:07:38 [build] Building static entrypoints...
+02:07:38 [vite] ✓ built in 181ms
+02:07:38 [vite] ✓ built in 11ms
+02:07:38 [build] Rearranging server assets...
+
+ generating static routes 
+02:07:38   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+17ms) 
+02:07:38   ├─ /proposal/component-showcase/index.html (+28ms) 
+02:07:38   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+10ms) 
+02:07:38   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+9ms) 
+02:07:38   ├─ /proposal/migrated/agent-os-90day/index.html (+17ms) 
+02:07:38   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+17ms) 
+02:07:38   ├─ /proposal/migrated/claudestyle-design-system/index.html (+7ms) 
+02:07:38   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+7ms) 
+02:07:38   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+7ms) 
+02:07:38   ├─ /proposal/migrated/council-memory/index.html (+5ms) 
+02:07:38   ├─ /proposal/migrated/deepseek-migration/index.html (+5ms) 
+02:07:38   ├─ /proposal/migrated/desktop-notifier/index.html (+5ms) 
+02:07:38   ├─ /proposal/migrated/global-agent-harness/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/harness-catalog/index.html (+3ms) 
+02:07:38   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/hitl-cms-v4/index.html (+5ms) 
+02:07:38   ├─ /proposal/migrated/icon-preview/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/laowang-method/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+3ms) 
+02:07:38   ├─ /proposal/migrated/loops-engineering/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/market-council-report/index.html (+3ms) 
+02:07:38   ├─ /proposal/migrated/nyam-expert-agent/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/nyam-key-charts/index.html (+3ms) 
+02:07:38   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+3ms) 
+02:07:38   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+3ms) 
+02:07:38   ├─ /proposal/migrated/proposal-db-schema/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/proposal-tags/index.html (+3ms) 
+02:07:38   ├─ /proposal/migrated/sector-heatmap/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/sox-twse-alignment/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+6ms) 
+02:07:38   ├─ /proposal/migrated/taiex-correlation/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/task-cost-gate/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/telegram-consolidation/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/vps-hermes/index.html (+4ms) 
+02:07:38   ├─ /proposal/migrated/wave2-batch-index/index.html (+5ms) 
+02:07:38   ├─ /proposal/index.html (+3ms) 
+02:07:38   ├─ /index.html (+6ms) 
+02:07:38 ✓ Completed in 435ms.
+
+02:07:38 [build] ✓ Completed in 656ms.
+02:07:38 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:07:38 [build] 40 page(s) built in 721ms
+02:07:38 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       40 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:07:38
+[02:07:52] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:07:53 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:07:53 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:07:53 [types] Generated 26ms
+02:07:53 [build] output: "static"
+02:07:53 [build] mode: "static"
+02:07:53 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:07:53 [build] adapter: @astrojs/cloudflare
+02:07:53 [build] Collecting build info...
+02:07:53 [build] ✓ Completed in 56ms.
+02:07:53 [build] Building static entrypoints...
+02:07:53 [vite] ✓ built in 174ms
+02:07:53 [vite] ✓ built in 13ms
+02:07:53 [build] Rearranging server assets...
+
+ generating static routes 
+02:07:53   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+16ms) 
+02:07:53   ├─ /proposal/component-showcase/index.html (+10ms) 
+02:07:53   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+02:07:53   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+8ms) 
+02:07:53   ├─ /proposal/migrated/agent-os-90day/index.html (+6ms) 
+02:07:53   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+6ms) 
+02:07:53   ├─ /proposal/migrated/claudestyle-design-system/index.html (+6ms) 
+02:07:53   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+7ms) 
+02:07:53   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+5ms) 
+02:07:53   ├─ /proposal/migrated/council-memory/index.html (+4ms) 
+02:07:53   ├─ /proposal/migrated/deepseek-migration/index.html (+4ms) 
+02:07:53   ├─ /proposal/migrated/desktop-notifier/index.html (+4ms) 
+02:07:53   ├─ /proposal/migrated/global-agent-harness/index.html (+4ms) 
+02:07:53   ├─ /proposal/migrated/harness-catalog/index.html (+4ms) 
+02:07:53   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+3ms) 
+02:07:53   ├─ /proposal/migrated/hitl-cms-v4/index.html (+5ms) 
+02:07:54   ├─ /proposal/migrated/icon-preview/index.html (+3ms) 
+02:07:54   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+5ms) 
+02:07:54   ├─ /proposal/migrated/laowang-method/index.html (+3ms) 
+02:07:54   ├─ /proposal/migrated/lifecycle-dashboard/index.html (+4ms) 
+02:07:54   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+3ms) 
+02:07:54   ├─ /proposal/migrated/loops-engineering/index.html (+5ms) 
+02:07:54   ├─ /proposal/migrated/market-council-report/index.html (+3ms) 
+02:07:54   ├─ /proposal/migrated/nyam-expert-agent/index.html (+3ms) 
+02:07:54   ├─ /proposal/migrated/nyam-key-charts/index.html (+5ms) 
+02:07:54   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+5ms) 
+02:07:54   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:07:54   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+4ms) 
+02:07:54   ├─ /proposal/migrated/proposal-db-schema/index.html (+4ms) 
+02:07:54   ├─ /proposal/migrated/proposal-tags/index.html (+4ms) 
+02:07:54   ├─ /proposal/migrated/sector-heatmap/index.html (+4ms) 
+02:07:54   ├─ /proposal/migrated/sox-twse-alignment/index.html (+6ms) 
+02:07:54   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+4ms) 
+02:07:54   ├─ /proposal/migrated/taiex-correlation/index.html (+4ms) 
+02:07:54   ├─ /proposal/migrated/task-cost-gate/index.html (+4ms) 
+02:07:54   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+4ms) 
+02:07:54   ├─ /proposal/migrated/telegram-consolidation/index.html (+4ms) 
+02:07:54   ├─ /proposal/migrated/vps-hermes/index.html (+5ms) 
+02:07:54   ├─ /proposal/migrated/wave2-batch-index/index.html (+4ms) 
+02:07:54   ├─ /proposal/index.html (+4ms) 
+02:07:54   ├─ /index.html (+5ms) 
+02:07:54 ✓ Completed in 400ms.
+
+02:07:54 [build] ✓ Completed in 616ms.
+02:07:54 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:07:54 [build] 41 page(s) built in 680ms
+02:07:54 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       41 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:07:54
+[02:08:08] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:08:09 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:08:09 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:08:09 [types] Generated 29ms
+02:08:09 [build] output: "static"
+02:08:09 [build] mode: "static"
+02:08:09 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:08:09 [build] adapter: @astrojs/cloudflare
+02:08:09 [build] Collecting build info...
+02:08:09 [build] ✓ Completed in 60ms.
+02:08:09 [build] Building static entrypoints...
+02:08:09 [vite] ✓ built in 188ms
+02:08:09 [vite] ✓ built in 9ms
+02:08:09 [build] Rearranging server assets...
+
+ generating static routes 
+02:08:09   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+16ms) 
+02:08:09   ├─ /proposal/component-showcase/index.html (+10ms) 
+02:08:09   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+6ms) 
+02:08:09   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+8ms) 
+02:08:09   ├─ /proposal/migrated/agent-os-90day/index.html (+6ms) 
+02:08:09   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+7ms) 
+02:08:09   ├─ /proposal/migrated/claudestyle-design-system/index.html (+5ms) 
+02:08:09   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+7ms) 
+02:08:09   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+6ms) 
+02:08:09   ├─ /proposal/migrated/council-memory/index.html (+5ms) 
+02:08:09   ├─ /proposal/migrated/deepseek-migration/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/desktop-notifier/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/global-agent-harness/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/harness-catalog/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/harness-loop-glossary/index.html (+3ms) 
+02:08:09   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+6ms) 
+02:08:09   ├─ /proposal/migrated/hitl-cms-v4/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/icon-preview/index.html (+5ms) 
+02:08:09   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+3ms) 
+02:08:09   ├─ /proposal/migrated/laowang-method/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/lifecycle-dashboard/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+5ms) 
+02:08:09   ├─ /proposal/migrated/loops-engineering/index.html (+3ms) 
+02:08:09   ├─ /proposal/migrated/market-council-report/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/nyam-expert-agent/index.html (+3ms) 
+02:08:09   ├─ /proposal/migrated/nyam-key-charts/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/proposal-db-schema/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/proposal-tags/index.html (+5ms) 
+02:08:09   ├─ /proposal/migrated/sector-heatmap/index.html (+5ms) 
+02:08:09   ├─ /proposal/migrated/sox-twse-alignment/index.html (+3ms) 
+02:08:09   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/taiex-correlation/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/task-cost-gate/index.html (+5ms) 
+02:08:09   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/telegram-consolidation/index.html (+6ms) 
+02:08:09   ├─ /proposal/migrated/vps-hermes/index.html (+4ms) 
+02:08:09   ├─ /proposal/migrated/wave2-batch-index/index.html (+5ms) 
+02:08:09   ├─ /proposal/index.html (+4ms) 
+02:08:09   ├─ /index.html (+5ms) 
+02:08:09 ✓ Completed in 411ms.
+
+02:08:09 [build] ✓ Completed in 640ms.
+02:08:09 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:08:09 [build] 42 page(s) built in 709ms
+02:08:09 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       42 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:08:09
+[02:08:24] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:08:25 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:08:25 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:08:25 [types] Generated 27ms
+02:08:25 [build] output: "static"
+02:08:25 [build] mode: "static"
+02:08:25 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:08:25 [build] adapter: @astrojs/cloudflare
+02:08:25 [build] Collecting build info...
+02:08:25 [build] ✓ Completed in 56ms.
+02:08:25 [build] Building static entrypoints...
+02:08:25 [vite] ✓ built in 186ms
+02:08:25 [vite] ✓ built in 10ms
+02:08:25 [build] Rearranging server assets...
+
+ generating static routes 
+02:08:25   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+17ms) 
+02:08:25   ├─ /proposal/component-showcase/index.html (+9ms) 
+02:08:25   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+02:08:25   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+9ms) 
+02:08:25   ├─ /proposal/migrated/agent-os-90day/index.html (+7ms) 
+02:08:25   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+5ms) 
+02:08:25   ├─ /proposal/migrated/claudestyle-design-system/index.html (+5ms) 
+02:08:25   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+6ms) 
+02:08:25   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+5ms) 
+02:08:25   ├─ /proposal/migrated/council-memory/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/deepseek-migration/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/desktop-notifier/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/global-agent-harness/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/harness-catalog/index.html (+5ms) 
+02:08:25   ├─ /proposal/migrated/harness-loop-glossary/index.html (+3ms) 
+02:08:25   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/hitl-cms-v4/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/icon-preview/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/laowang-method/index.html (+3ms) 
+02:08:25   ├─ /proposal/migrated/lifecycle-dashboard/index.html (+5ms) 
+02:08:25   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+3ms) 
+02:08:25   ├─ /proposal/migrated/loops-engineering/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/market-council-report/index.html (+3ms) 
+02:08:25   ├─ /proposal/migrated/nyam-expert-agent/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/nyam-key-charts/index.html (+3ms) 
+02:08:25   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/nyam-training-plan/index.html (+3ms) 
+02:08:25   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+3ms) 
+02:08:25   ├─ /proposal/migrated/proposal-db-schema/index.html (+5ms) 
+02:08:25   ├─ /proposal/migrated/proposal-tags/index.html (+3ms) 
+02:08:25   ├─ /proposal/migrated/sector-heatmap/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/sox-twse-alignment/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+5ms) 
+02:08:25   ├─ /proposal/migrated/taiex-correlation/index.html (+3ms) 
+02:08:25   ├─ /proposal/migrated/task-cost-gate/index.html (+5ms) 
+02:08:25   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+3ms) 
+02:08:25   ├─ /proposal/migrated/telegram-consolidation/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/vps-hermes/index.html (+3ms) 
+02:08:25   ├─ /proposal/migrated/wave2-batch-index/index.html (+4ms) 
+02:08:25   ├─ /proposal/migrated/workbuddy-research/index.html (+3ms) 
+02:08:25   ├─ /proposal/index.html (+3ms) 
+02:08:25   ├─ /index.html (+5ms) 
+02:08:25 ✓ Completed in 391ms.
+
+02:08:25 [build] ✓ Completed in 620ms.
+02:08:25 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:08:25 [build] 43 page(s) built in 686ms
+02:08:25 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       43 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:08:25
+[02:08:53] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:08:55 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:08:55 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:08:55 [types] Generated 28ms
+02:08:55 [build] output: "static"
+02:08:55 [build] mode: "static"
+02:08:55 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:08:55 [build] adapter: @astrojs/cloudflare
+02:08:55 [build] Collecting build info...
+02:08:55 [build] ✓ Completed in 61ms.
+02:08:55 [build] Building static entrypoints...
+02:08:55 [vite] ✓ built in 212ms
+02:08:55 [vite] ✓ built in 13ms
+02:08:55 [build] Rearranging server assets...
+
+ generating static routes 
+02:08:55   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+23ms) 
+02:08:55   ├─ /proposal/component-showcase/index.html (+20ms) 
+02:08:55   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+15ms) 
+02:08:55   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+17ms) 
+02:08:55   ├─ /proposal/migrated/agent-os-90day/index.html (+14ms) 
+02:08:55   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+9ms) 
+02:08:55   ├─ /proposal/migrated/claudestyle-design-system/index.html (+9ms) 
+02:08:55   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+12ms) 
+02:08:55   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+6ms) 
+02:08:55   ├─ /proposal/migrated/council-memory/index.html (+6ms) 
+02:08:55   ├─ /proposal/migrated/deepseek-migration/index.html (+5ms) 
+02:08:55   ├─ /proposal/migrated/desktop-notifier/index.html (+4ms) 
+02:08:55   ├─ /proposal/migrated/fleet-self-growth-loop/index.html (+5ms) 
+02:08:55   ├─ /proposal/migrated/global-agent-harness/index.html (+5ms) 
+02:08:55   ├─ /proposal/migrated/harness-catalog/index.html (+5ms) 
+02:08:55   ├─ /proposal/migrated/harness-loop-glossary/index.html (+4ms) 
+02:08:55   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+5ms) 
+02:08:55   ├─ /proposal/migrated/hitl-cms-v4/index.html (+5ms) 
+02:08:55   ├─ /proposal/migrated/icon-preview/index.html (+4ms) 
+02:08:55   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+4ms) 
+02:08:55   ├─ /proposal/migrated/laowang-method/index.html (+5ms) 
+02:08:55   ├─ /proposal/migrated/lifecycle-dashboard/index.html (+5ms) 
+02:08:55   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+4ms) 
+02:08:55   ├─ /proposal/migrated/loops-engineering/index.html (+6ms) 
+02:08:55   ├─ /proposal/migrated/market-council-report/index.html (+5ms) 
+02:08:55   ├─ /proposal/migrated/nyam-expert-agent/index.html (+4ms) 
+02:08:55   ├─ /proposal/migrated/nyam-key-charts/index.html (+4ms) 
+02:08:55   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+5ms) 
+02:08:55   ├─ /proposal/migrated/nyam-training-plan/index.html (+4ms) 
+02:08:55   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+4ms) 
+02:08:55   ├─ /proposal/migrated/proposal-db-schema/index.html (+5ms) 
+02:08:55   ├─ /proposal/migrated/proposal-tags/index.html (+6ms) 
+02:08:55   ├─ /proposal/migrated/sector-heatmap/index.html (+5ms) 
+02:08:55   ├─ /proposal/migrated/sox-twse-alignment/index.html (+3ms) 
+02:08:55   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+6ms) 
+02:08:55   ├─ /proposal/migrated/taiex-correlation/index.html (+7ms) 
+02:08:55   ├─ /proposal/migrated/task-cost-gate/index.html (+4ms) 
+02:08:56   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+5ms) 
+02:08:56   ├─ /proposal/migrated/telegram-consolidation/index.html (+4ms) 
+02:08:56   ├─ /proposal/migrated/vps-hermes/index.html (+6ms) 
+02:08:56   ├─ /proposal/migrated/wave2-batch-index/index.html (+8ms) 
+02:08:56   ├─ /proposal/migrated/workbuddy-research/index.html (+6ms) 
+02:08:56   ├─ /proposal/index.html (+4ms) 
+02:08:56   ├─ /index.html (+9ms) 
+02:08:56 ✓ Completed in 723ms.
+
+02:08:56 [build] ✓ Completed in 990ms.
+02:08:56 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:08:56 [build] 44 page(s) built in 1.06s
+02:08:56 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       44 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:08:56
+[02:09:11] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:09:13 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:09:13 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:09:13 [types] Generated 37ms
+02:09:13 [build] output: "static"
+02:09:13 [build] mode: "static"
+02:09:13 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:09:13 [build] adapter: @astrojs/cloudflare
+02:09:13 [build] Collecting build info...
+02:09:13 [build] ✓ Completed in 84ms.
+02:09:13 [build] Building static entrypoints...
+02:09:13 [vite] ✓ built in 290ms
+02:09:13 [vite] ✓ built in 15ms
+02:09:13 [build] Rearranging server assets...
+
+ generating static routes 
+02:09:14   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+25ms) 
+02:09:14   ├─ /proposal/component-showcase/index.html (+16ms) 
+02:09:14   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+12ms) 
+02:09:14   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+24ms) 
+02:09:14   ├─ /proposal/migrated/agent-os-90day/index.html (+14ms) 
+02:09:14   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+11ms) 
+02:09:14   ├─ /proposal/migrated/claudestyle-design-system/index.html (+9ms) 
+02:09:14   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+12ms) 
+02:09:14   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+10ms) 
+02:09:14   ├─ /proposal/migrated/council-memory/index.html (+7ms) 
+02:09:14   ├─ /proposal/migrated/deepseek-migration/index.html (+7ms) 
+02:09:14   ├─ /proposal/migrated/desktop-notifier/index.html (+7ms) 
+02:09:14   ├─ /proposal/migrated/fleet-self-growth-loop/index.html (+8ms) 
+02:09:14   ├─ /proposal/migrated/global-agent-harness/index.html (+7ms) 
+02:09:14   ├─ /proposal/migrated/harness-catalog/index.html (+7ms) 
+02:09:14   ├─ /proposal/migrated/harness-loop-glossary/index.html (+7ms) 
+02:09:14   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+7ms) 
+02:09:14   ├─ /proposal/migrated/hitl-cms-v4/index.html (+9ms) 
+02:09:14   ├─ /proposal/migrated/icon-preview/index.html (+5ms) 
+02:09:14   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+7ms) 
+02:09:14   ├─ /proposal/migrated/laowang-method/index.html (+6ms) 
+02:09:14   ├─ /proposal/migrated/lifecycle-dashboard/index.html (+9ms) 
+02:09:14   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+6ms) 
+02:09:14   ├─ /proposal/migrated/loops-engineering/index.html (+7ms) 
+02:09:14   ├─ /proposal/migrated/market-council-report/index.html (+7ms) 
+02:09:14   ├─ /proposal/migrated/nyam-expert-agent/index.html (+5ms) 
+02:09:14   ├─ /proposal/migrated/nyam-key-charts/index.html (+9ms) 
+02:09:14   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+9ms) 
+02:09:14   ├─ /proposal/migrated/nyam-training-plan/index.html (+8ms) 
+02:09:14   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+8ms) 
+02:09:14   ├─ /proposal/migrated/proposal-db-schema/index.html (+9ms) 
+02:09:14   ├─ /proposal/migrated/proposal-tags/index.html (+10ms) 
+02:09:14   ├─ /proposal/migrated/sector-heatmap/index.html (+8ms) 
+02:09:14   ├─ /proposal/migrated/sox-twse-alignment/index.html (+6ms) 
+02:09:14   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+9ms) 
+02:09:14   ├─ /proposal/migrated/superportia-interactive/index.html (+8ms) 
+02:09:14   ├─ /proposal/migrated/taiex-correlation/index.html (+8ms) 
+02:09:14   ├─ /proposal/migrated/task-cost-gate/index.html (+8ms) 
+02:09:14   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+6ms) 
+02:09:14   ├─ /proposal/migrated/telegram-consolidation/index.html (+9ms) 
+02:09:14   ├─ /proposal/migrated/vps-hermes/index.html (+6ms) 
+02:09:14   ├─ /proposal/migrated/wave2-batch-index/index.html (+9ms) 
+02:09:14   ├─ /proposal/migrated/workbuddy-research/index.html (+8ms) 
+02:09:14   ├─ /proposal/index.html (+7ms) 
+02:09:14   ├─ /index.html (+13ms) 
+02:09:14 ✓ Completed in 711ms.
+
+02:09:14 [build] ✓ Completed in 1.07s.
+02:09:14 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:09:14 [build] 45 page(s) built in 1.17s
+02:09:14 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       45 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:09:14
+[02:09:29] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:09:30 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:09:30 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:09:30 [types] Generated 37ms
+02:09:30 [build] output: "static"
+02:09:30 [build] mode: "static"
+02:09:30 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:09:30 [build] adapter: @astrojs/cloudflare
+02:09:30 [build] Collecting build info...
+02:09:30 [build] ✓ Completed in 77ms.
+02:09:30 [build] Building static entrypoints...
+02:09:30 [vite] ✓ built in 274ms
+02:09:30 [vite] ✓ built in 14ms
+02:09:30 [build] Rearranging server assets...
+
+ generating static routes 
+02:09:31   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+19ms) 
+02:09:31   ├─ /proposal/component-showcase/index.html (+13ms) 
+02:09:31   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+12ms) 
+02:09:31   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+16ms) 
+02:09:31   ├─ /proposal/migrated/agent-os-90day/index.html (+13ms) 
+02:09:31   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+10ms) 
+02:09:31   ├─ /proposal/migrated/claudestyle-design-system/index.html (+9ms) 
+02:09:31   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+11ms) 
+02:09:31   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+9ms) 
+02:09:31   ├─ /proposal/migrated/council-memory/index.html (+7ms) 
+02:09:31   ├─ /proposal/migrated/deepseek-migration/index.html (+8ms) 
+02:09:31   ├─ /proposal/migrated/desktop-notifier/index.html (+6ms) 
+02:09:31   ├─ /proposal/migrated/fleet-self-growth-loop/index.html (+7ms) 
+02:09:31   ├─ /proposal/migrated/global-agent-harness/index.html (+8ms) 
+02:09:31   ├─ /proposal/migrated/harness-catalog/index.html (+6ms) 
+02:09:31   ├─ /proposal/migrated/harness-loop-glossary/index.html (+8ms) 
+02:09:31   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+6ms) 
+02:09:31   ├─ /proposal/migrated/hitl-cms-v4/index.html (+7ms) 
+02:09:31   ├─ /proposal/migrated/icon-preview/index.html (+5ms) 
+02:09:31   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+6ms) 
+02:09:31   ├─ /proposal/migrated/laowang-method/index.html (+7ms) 
+02:09:31   ├─ /proposal/migrated/lifecycle-dashboard/index.html (+7ms) 
+02:09:31   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+5ms) 
+02:09:31   ├─ /proposal/migrated/loops-engineering/index.html (+7ms) 
+02:09:31   ├─ /proposal/migrated/market-council-report/index.html (+6ms) 
+02:09:31   ├─ /proposal/migrated/nyam-expert-agent/index.html (+6ms) 
+02:09:31   ├─ /proposal/migrated/nyam-key-charts/index.html (+5ms) 
+02:09:31   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+6ms) 
+02:09:31   ├─ /proposal/migrated/nyam-training-plan/index.html (+7ms) 
+02:09:31   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+6ms) 
+02:09:31   ├─ /proposal/migrated/portal-design-mock/index.html (+5ms) 
+02:09:31   ├─ /proposal/migrated/proposal-db-schema/index.html (+8ms) 
+02:09:31   ├─ /proposal/migrated/proposal-tags/index.html (+8ms) 
+02:09:31   ├─ /proposal/migrated/sector-heatmap/index.html (+7ms) 
+02:09:31   ├─ /proposal/migrated/sox-twse-alignment/index.html (+7ms) 
+02:09:31   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+9ms) 
+02:09:31   ├─ /proposal/migrated/superportia-interactive/index.html (+6ms) 
+02:09:31   ├─ /proposal/migrated/taiex-correlation/index.html (+6ms) 
+02:09:31   ├─ /proposal/migrated/task-cost-gate/index.html (+7ms) 
+02:09:31   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+6ms) 
+02:09:31   ├─ /proposal/migrated/telegram-consolidation/index.html (+6ms) 
+02:09:31   ├─ /proposal/migrated/vps-hermes/index.html (+6ms) 
+02:09:31   ├─ /proposal/migrated/wave2-batch-index/index.html (+6ms) 
+02:09:31   ├─ /proposal/migrated/workbuddy-research/index.html (+6ms) 
+02:09:31   ├─ /proposal/index.html (+6ms) 
+02:09:31   ├─ /index.html (+9ms) 
+02:09:31 ✓ Completed in 619ms.
+
+02:09:31 [build] ✓ Completed in 947ms.
+02:09:31 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:09:31 [build] 46 page(s) built in 1.03s
+02:09:31 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       46 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:09:31
+[02:09:45] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:09:46 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:09:46 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:09:46 [types] Generated 36ms
+02:09:46 [build] output: "static"
+02:09:46 [build] mode: "static"
+02:09:46 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:09:46 [build] adapter: @astrojs/cloudflare
+02:09:46 [build] Collecting build info...
+02:09:46 [build] ✓ Completed in 74ms.
+02:09:46 [build] Building static entrypoints...
+02:09:46 [ERROR] [vite] ✗ Build failed in 186ms
+[CompilerError] Expected `}` but found `:`
+  Location:
+    [plugin astro:build] /Users/xy2024air15/Documents/cacoch-astro/src/pages/proposal/migrated/wave3-batch-index.astro:10:8
+  Stack trace:
+    at handleCompileResultErrors (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/core/compile/compile.js:67:11)
+    at async compileAstro (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/vite-plugin-astro/compile.js:7:27)
+    at async plugin (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/rolldown/dist/shared/bindingify-input-options-XPJLJOD0.mjs:1511:16)
+    at aggregateBindingErrorsIntoJsError (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/rolldown/dist/shared/error-BHRSI0R7.mjs:48:18)
+    at #build (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/rolldown/dist/shared/rolldown-build-CtPvmZgJ.mjs:3276:34)
+    at async Object.build (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/vite/dist/node/chunks/node.js:33433:19)
+    at async Object.buildApp (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/vite/dist/node/chunks/node.js:33425:6)
+    at async viteBuild (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/core/build/static-build.js:68:3)
+BUILD FAILED (exit 1)
+[02:10:06] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:10:08 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:10:08 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:10:08 [types] Generated 41ms
+02:10:08 [build] output: "static"
+02:10:08 [build] mode: "static"
+02:10:08 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:10:08 [build] adapter: @astrojs/cloudflare
+02:10:08 [build] Collecting build info...
+02:10:08 [build] ✓ Completed in 83ms.
+02:10:08 [build] Building static entrypoints...
+02:10:08 [vite] ✓ built in 324ms
+02:10:08 [vite] ✓ built in 22ms
+02:10:08 [build] Rearranging server assets...
+
+ generating static routes 
+02:10:08   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+20ms) 
+02:10:08   ├─ /proposal/component-showcase/index.html (+15ms) 
+02:10:09   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+16ms) 
+02:10:09   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+20ms) 
+02:10:09   ├─ /proposal/migrated/agent-os-90day/index.html (+16ms) 
+02:10:09   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+13ms) 
+02:10:09   ├─ /proposal/migrated/claudestyle-design-system/index.html (+10ms) 
+02:10:09   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+16ms) 
+02:10:09   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+10ms) 
+02:10:09   ├─ /proposal/migrated/council-memory/index.html (+8ms) 
+02:10:09   ├─ /proposal/migrated/deepseek-migration/index.html (+9ms) 
+02:10:09   ├─ /proposal/migrated/desktop-notifier/index.html (+8ms) 
+02:10:09   ├─ /proposal/migrated/fleet-self-growth-loop/index.html (+8ms) 
+02:10:09   ├─ /proposal/migrated/global-agent-harness/index.html (+9ms) 
+02:10:09   ├─ /proposal/migrated/harness-catalog/index.html (+8ms) 
+02:10:09   ├─ /proposal/migrated/harness-loop-glossary/index.html (+9ms) 
+02:10:09   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/hitl-cms-v4/index.html (+8ms) 
+02:10:09   ├─ /proposal/migrated/icon-preview/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/laowang-method/index.html (+8ms) 
+02:10:09   ├─ /proposal/migrated/lifecycle-dashboard/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/loops-engineering/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/market-council-report/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/nyam-expert-agent/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/nyam-key-charts/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/nyam-training-plan/index.html (+6ms) 
+02:10:09   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/portal-design-mock/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/proposal-db-schema/index.html (+9ms) 
+02:10:09   ├─ /proposal/migrated/proposal-tags/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/sector-heatmap/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/sox-twse-alignment/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+9ms) 
+02:10:09   ├─ /proposal/migrated/superportia-interactive/index.html (+6ms) 
+02:10:09   ├─ /proposal/migrated/taiex-correlation/index.html (+6ms) 
+02:10:09   ├─ /proposal/migrated/task-cost-gate/index.html (+6ms) 
+02:10:09   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+8ms) 
+02:10:09   ├─ /proposal/migrated/telegram-consolidation/index.html (+7ms) 
+02:10:09   ├─ /proposal/migrated/vps-hermes/index.html (+8ms) 
+02:10:09   ├─ /proposal/migrated/wave2-batch-index/index.html (+6ms) 
+02:10:09   ├─ /proposal/migrated/wave3-batch-index/index.html (+6ms) 
+02:10:09   ├─ /proposal/migrated/workbuddy-research/index.html (+6ms) 
+02:10:09   ├─ /proposal/index.html (+6ms) 
+02:10:09   ├─ /index.html (+9ms) 
+02:10:09 ✓ Completed in 722ms.
+
+02:10:09 [build] ✓ Completed in 1.12s.
+02:10:09 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:10:09 [build] 47 page(s) built in 1.22s
+02:10:09 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       47 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:10:09
+[02:10:28] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:10:31 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:10:31 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:10:31 [types] Generated 59ms
+02:10:31 [build] output: "static"
+02:10:31 [build] mode: "static"
+02:10:31 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:10:31 [build] adapter: @astrojs/cloudflare
+02:10:31 [build] Collecting build info...
+02:10:31 [build] ✓ Completed in 129ms.
+02:10:31 [build] Building static entrypoints...
+02:10:31 [ERROR] [vite] ✗ Build failed in 271ms
+[CompilerError] Expected `}` but found `:`
+  Location:
+    [plugin astro:build] /Users/xy2024air15/Documents/cacoch-astro/src/pages/proposal/migrated/migration-complete.astro:10:8
+  Stack trace:
+    at handleCompileResultErrors (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/core/compile/compile.js:67:11)
+    at async compileAstro (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/vite-plugin-astro/compile.js:7:27)
+    at async plugin (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/rolldown/dist/shared/bindingify-input-options-XPJLJOD0.mjs:1511:16)
+    at aggregateBindingErrorsIntoJsError (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/rolldown/dist/shared/error-BHRSI0R7.mjs:48:18)
+    at #build (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/rolldown/dist/shared/rolldown-build-CtPvmZgJ.mjs:3276:34)
+    at async Object.build (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/vite/dist/node/chunks/node.js:33433:19)
+    at async Object.buildApp (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/vite/dist/node/chunks/node.js:33425:6)
+    at async viteBuild (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/core/build/static-build.js:68:3)
+BUILD FAILED (exit 1)
+[02:10:54] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:10:57 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:10:57 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:10:57 [types] Generated 63ms
+02:10:57 [build] output: "static"
+02:10:57 [build] mode: "static"
+02:10:57 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:10:57 [build] adapter: @astrojs/cloudflare
+02:10:57 [build] Collecting build info...
+02:10:57 [build] ✓ Completed in 131ms.
+02:10:57 [build] Building static entrypoints...
+02:10:58 [vite] ✓ built in 428ms
+02:10:58 [vite] ✓ built in 22ms
+02:10:58 [build] Rearranging server assets...
+
+ generating static routes 
+02:10:58   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+28ms) 
+02:10:58   ├─ /proposal/component-showcase/index.html (+19ms) 
+02:10:58   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+16ms) 
+02:10:58   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+21ms) 
+02:10:58   ├─ /proposal/migrated/agent-os-90day/index.html (+15ms) 
+02:10:58   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+13ms) 
+02:10:58   ├─ /proposal/migrated/claudestyle-design-system/index.html (+10ms) 
+02:10:58   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+16ms) 
+02:10:58   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+14ms) 
+02:10:58   ├─ /proposal/migrated/council-memory/index.html (+10ms) 
+02:10:58   ├─ /proposal/migrated/deepseek-migration/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/desktop-notifier/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/fleet-self-growth-loop/index.html (+9ms) 
+02:10:58   ├─ /proposal/migrated/global-agent-harness/index.html (+10ms) 
+02:10:58   ├─ /proposal/migrated/harness-catalog/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/harness-loop-glossary/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+7ms) 
+02:10:58   ├─ /proposal/migrated/hitl-cms-v4/index.html (+9ms) 
+02:10:58   ├─ /proposal/migrated/icon-preview/index.html (+7ms) 
+02:10:58   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+7ms) 
+02:10:58   ├─ /proposal/migrated/laowang-method/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/lifecycle-dashboard/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+7ms) 
+02:10:58   ├─ /proposal/migrated/loops-engineering/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/market-council-report/index.html (+6ms) 
+02:10:58   ├─ /proposal/migrated/nyam-expert-agent/index.html (+7ms) 
+02:10:58   ├─ /proposal/migrated/nyam-key-charts/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/nyam-training-plan/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/portal-design-mock/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/proposal-db-schema/index.html (+10ms) 
+02:10:58   ├─ /proposal/migrated/proposal-tags/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/sector-heatmap/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/sox-twse-alignment/index.html (+9ms) 
+02:10:58   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+11ms) 
+02:10:58   ├─ /proposal/migrated/superportia-interactive/index.html (+7ms) 
+02:10:58   ├─ /proposal/migrated/taiex-correlation/index.html (+7ms) 
+02:10:58   ├─ /proposal/migrated/task-cost-gate/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+10ms) 
+02:10:58   ├─ /proposal/migrated/telegram-consolidation/index.html (+6ms) 
+02:10:58   ├─ /proposal/migrated/vps-hermes/index.html (+7ms) 
+02:10:58   ├─ /proposal/migrated/wave2-batch-index/index.html (+8ms) 
+02:10:58   ├─ /proposal/migrated/wave3-batch-index/index.html (+7ms) 
+02:10:58   ├─ /proposal/migrated/workbuddy-research/index.html (+7ms) 
+02:10:58   ├─ /proposal/index.html (+6ms) 
+02:10:58   ├─ /index.html (+12ms) 
+02:10:58 ✓ Completed in 860ms.
+
+02:10:58 [build] ✓ Completed in 1.39s.
+02:10:58 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:10:58 [build] 47 page(s) built in 1.54s
+02:10:58 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       47 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:10:59
+[02:40:51] Building Astro 7...
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+02:40:52 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+02:40:52 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+02:40:52 [types] Generated 30ms
+02:40:52 [build] output: "static"
+02:40:52 [build] mode: "static"
+02:40:52 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+02:40:52 [build] adapter: @astrojs/cloudflare
+02:40:52 [build] Collecting build info...
+02:40:52 [build] ✓ Completed in 60ms.
+02:40:52 [build] Building static entrypoints...
+02:40:53 [vite] ✓ built in 223ms
+02:40:53 [vite] ✓ built in 9ms
+02:40:53 [build] Rearranging server assets...
+
+ generating static routes 
+02:40:53   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+15ms) 
+02:40:53   ├─ /proposal/component-showcase/index.html (+9ms) 
+02:40:53   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+7ms) 
+02:40:53   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+9ms) 
+02:40:53   ├─ /proposal/migrated/agent-os-90day/index.html (+8ms) 
+02:40:53   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+6ms) 
+02:40:53   ├─ /proposal/migrated/claudestyle-design-system/index.html (+6ms) 
+02:40:53   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+7ms) 
+02:40:53   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+6ms) 
+02:40:53   ├─ /proposal/migrated/council-memory/index.html (+6ms) 
+02:40:53   ├─ /proposal/migrated/deepseek-migration/index.html (+4ms) 
+02:40:53   ├─ /proposal/migrated/desktop-notifier/index.html (+5ms) 
+02:40:53   ├─ /proposal/migrated/fleet-self-growth-loop/index.html (+5ms) 
+02:40:53   ├─ /proposal/migrated/global-agent-harness/index.html (+4ms) 
+02:40:53   ├─ /proposal/migrated/harness-catalog/index.html (+3ms) 
+02:40:53   ├─ /proposal/migrated/harness-loop-glossary/index.html (+5ms) 
+02:40:53   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+4ms) 
+02:40:53   ├─ /proposal/migrated/hitl-cms-v4/index.html (+5ms) 
+02:40:53   ├─ /proposal/migrated/icon-preview/index.html (+3ms) 
+02:40:53   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+5ms) 
+02:40:53   ├─ /proposal/migrated/laowang-method/index.html (+4ms) 
+02:40:53   ├─ /proposal/migrated/lifecycle-dashboard/index.html (+5ms) 
+02:40:53   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+3ms) 
+02:40:53   ├─ /proposal/migrated/loops-engineering/index.html (+5ms) 
+02:40:53   ├─ /proposal/migrated/market-council-report/index.html (+4ms) 
+02:40:53   ├─ /proposal/migrated/nyam-expert-agent/index.html (+4ms) 
+02:40:53   ├─ /proposal/migrated/nyam-key-charts/index.html (+3ms) 
+02:40:53   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+4ms) 
+02:40:53   ├─ /proposal/migrated/nyam-training-plan/index.html (+3ms) 
+02:40:53   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+4ms) 
+02:40:53   ├─ /proposal/migrated/portal-design-mock/index.html (+3ms) 
+02:40:53   ├─ /proposal/migrated/proposal-db-schema/index.html (+3ms) 
+02:40:53   ├─ /proposal/migrated/proposal-tags/index.html (+6ms) 
+02:40:53   ├─ /proposal/migrated/sector-heatmap/index.html (+4ms) 
+02:40:53   ├─ /proposal/migrated/sox-twse-alignment/index.html (+5ms) 
+02:40:53   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+5ms) 
+02:40:53   ├─ /proposal/migrated/superportia-interactive/index.html (+3ms) 
+02:40:53   ├─ /proposal/migrated/taiex-correlation/index.html (+4ms) 
+02:40:53   ├─ /proposal/migrated/task-cost-gate/index.html (+3ms) 
+02:40:53   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+4ms) 
+02:40:53   ├─ /proposal/migrated/telegram-consolidation/index.html (+4ms) 
+02:40:53   ├─ /proposal/migrated/vps-hermes/index.html (+4ms) 
+02:40:53   ├─ /proposal/migrated/wave2-batch-index/index.html (+4ms) 
+02:40:53   ├─ /proposal/migrated/wave3-batch-index/index.html (+5ms) 
+02:40:53   ├─ /proposal/migrated/workbuddy-research/index.html (+4ms) 
+02:40:53   ├─ /proposal/index.html (+3ms) 
+02:40:53   ├─ /index.html (+5ms) 
+02:40:53 ✓ Completed in 445ms.
+
+02:40:53 [build] ✓ Completed in 709ms.
+02:40:53 [@astrojs/cloudflare] Injected immutable Cache-Control for /_astro/* into _headers.
+02:40:53 [build] 47 page(s) built in 779ms
+02:40:53 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed       47 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 02:40:53
+[03:02:28] Building Astro 7...
+
+> cacoch-astro@0.0.1 prebuild
+> node scripts/sync-hitl-corpus.mjs
+
+[sync-hitl-corpus] Wrote 77 entries to /Users/xy2024air15/Documents/cacoch-astro/src/data/hitl-corpus.json
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+03:02:29 [@astrojs/cloudflare] Enabling image processing with Cloudflare Images for production with the "IMAGES" Images binding.
+03:02:29 [@astrojs/cloudflare] Enabling sessions with Cloudflare KV with the "SESSION" KV binding.
+03:02:29 [types] Generated 27ms
+03:02:29 [build] output: "static"
+03:02:29 [build] mode: "server"
+03:02:29 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+03:02:29 [build] adapter: @astrojs/cloudflare
+03:02:29 [build] Collecting build info...
+03:02:29 [build] ✓ Completed in 58ms.
+03:02:29 [build] Building server entrypoints...
+03:02:29 [vite] ✓ built in 200ms
+03:02:29 [vite] ✓ built in 63ms
+03:02:29 [vite] ✓ built in 10ms
+⎔ Establishing remote connection...
+Failed to start the remote proxy session, see the error details below:
+
+Could not start remote dev session. Your auth token has expired and could not be refreshed, and the environment is non-interactive so browser login cannot be started.
+Either:
+ - Run `wrangler login` in an interactive terminal
+ - Set a CLOUDFLARE_API_TOKEN environment variable
+
+You can run `wrangler whoami` to check your current authentication status.
+  Location:
+    /Users/xy2024air15/Documents/cacoch-astro/node_modules/wrangler/wrangler-dist/cli.js:363818:11
+  Stack trace:
+    at /Users/xy2024air15/Documents/cacoch-astro/node_modules/wrangler/wrangler-dist/cli.js:363818:11
+    at async startRemoteProxySession (/Users/xy2024air15/Documents/cacoch-astro/node_modules/wrangler/wrangler-dist/cli.js:363791:18)
+    at async file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/@cloudflare/vite-plugin/dist/index.mjs:64556:80
+    at async getPreviewMiniflareOptions (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/@cloudflare/vite-plugin/dist/index.mjs:64552:19)
+    at async preview (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/vite/dist/node/chunks/node.js:35006:91)
+BUILD FAILED (exit 1)
+[03:05:07] Building Astro 7...
+
+> cacoch-astro@0.0.1 prebuild
+> node scripts/sync-hitl-corpus.mjs
+
+[sync-hitl-corpus] Wrote 77 entries to /Users/xy2024air15/Documents/cacoch-astro/src/data/hitl-corpus.json
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+03:05:07 [types] Generated 22ms
+03:05:07 [build] output: "static"
+03:05:07 [build] mode: "static"
+03:05:07 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+03:05:07 [build] Collecting build info...
+03:05:07 [build] ✓ Completed in 51ms.
+03:05:07 [build] Building static entrypoints...
+03:05:08 [vite] ✓ built in 229ms
+03:05:08 [vite] ✓ built in 14ms
+03:05:08 [build] Rearranging server assets...
+
+ generating static routes 
+03:05:08   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+9ms) 
+03:05:08   ├─ /proposal/component-showcase/index.html (+6ms) 
+03:05:08   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+3ms) 
+03:05:08   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/agent-os-90day/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+2ms) 
+03:05:08   ├─ /proposal/migrated/claudestyle-design-system/index.html (+4ms) 
+03:05:08   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+2ms) 
+03:05:08   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+3ms) 
+03:05:08   ├─ /proposal/migrated/council-memory/index.html (+2ms) 
+03:05:08   ├─ /proposal/migrated/deepseek-migration/index.html (+2ms) 
+03:05:08   ├─ /proposal/migrated/desktop-notifier/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/fleet-self-growth-loop/index.html (+2ms) 
+03:05:08   ├─ /proposal/migrated/global-agent-harness/index.html (+3ms) 
+03:05:08   ├─ /proposal/migrated/harness-catalog/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/harness-loop-glossary/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/hitl-cms-v4/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/icon-preview/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/laowang-method/index.html (+2ms) 
+03:05:08   ├─ /proposal/migrated/lifecycle-dashboard/index.html (+2ms) 
+03:05:08   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/loops-engineering/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/market-council-report/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/nyam-expert-agent/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/nyam-key-charts/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/nyam-training-plan/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+2ms) 
+03:05:08   ├─ /proposal/migrated/portal-design-mock/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/proposal-db-schema/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/proposal-tags/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/sector-heatmap/index.html (+2ms) 
+03:05:08   ├─ /proposal/migrated/sox-twse-alignment/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+2ms) 
+03:05:08   ├─ /proposal/migrated/superportia-interactive/index.html (+2ms) 
+03:05:08   ├─ /proposal/migrated/taiex-correlation/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/task-cost-gate/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/telegram-consolidation/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/vps-hermes/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/wave2-batch-index/index.html (+1ms) 
+03:05:08   ├─ /proposal/migrated/wave3-batch-index/index.html (+3ms) 
+03:05:08   ├─ /proposal/migrated/workbuddy-research/index.html (+1ms) 
+03:05:08   ├─ /proposal/index.html (+1ms) 
+03:05:08   ├─ /index.html (+2ms) 
+03:05:08 ✓ Completed in 88ms.
+
+03:05:08 [build] ✓ Completed in 355ms.
+03:05:08 [build] 47 page(s) built in 415ms
+03:05:08 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        0 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 03:05:08
+[03:05:33] Building Astro 7...
+
+> cacoch-astro@0.0.1 prebuild
+> node scripts/sync-hitl-corpus.mjs
+
+[sync-hitl-corpus] Wrote 77 entries to /Users/xy2024air15/Documents/cacoch-astro/src/data/hitl-corpus.json
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+[NoAdapterInstalled] Cannot use server-rendered pages without an adapter. Please install and configure the appropriate server adapter for your final deployment.
+  Hint:
+    See https://docs.astro.build/en/guides/on-demand-rendering/ for more information.
+  Error reference:
+    https://docs.astro.build/en/reference/errors/no-adapter-installed/
+  Location:
+    /Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/core/build/index.js:85:13
+  Stack trace:
+    at AstroBuilder.setup (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/core/build/index.js:85:13)
+    at async build (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/core/build/index.js:48:3)
+    at async runCommand (file:///Users/xy2024air15/Documents/cacoch-astro/node_modules/astro/dist/cli/index.js:192:7)
+BUILD FAILED (exit 1)
+[03:05:40] Building Astro 7...
+
+> cacoch-astro@0.0.1 prebuild
+> node scripts/sync-hitl-corpus.mjs
+
+[sync-hitl-corpus] Wrote 77 entries to /Users/xy2024air15/Documents/cacoch-astro/src/data/hitl-corpus.json
+
+> cacoch-astro@0.0.1 build
+> astro build
+
+03:05:41 [types] Generated 21ms
+03:05:41 [build] output: "static"
+03:05:41 [build] mode: "static"
+03:05:41 [build] directory: /Users/xy2024air15/Documents/cacoch-astro/dist/
+03:05:41 [build] Collecting build info...
+03:05:41 [build] ✓ Completed in 53ms.
+03:05:41 [build] Building static entrypoints...
+03:05:41 [vite] ✓ built in 187ms
+03:05:41 [vite] ✓ built in 13ms
+03:05:41 [build] Rearranging server assets...
+
+ generating static routes 
+03:05:41   ├─ /proposal/claudestyle-astro7-component-mapping/index.html (+9ms) 
+03:05:41   ├─ /proposal/component-showcase/index.html (+6ms) 
+03:05:41   ├─ /proposal/hitl-astro7-migration-20260710/index.html (+2ms) 
+03:05:41   ├─ /proposal/migrated/agent-ecosystem-reference/index.html (+2ms) 
+03:05:41   ├─ /proposal/migrated/agent-os-90day/index.html (+2ms) 
+03:05:41   ├─ /proposal/migrated/cacoch-agent-os-arch/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/claudestyle-design-system/index.html (+3ms) 
+03:05:41   ├─ /proposal/migrated/claudestyle-loop-diagrams/index.html (+3ms) 
+03:05:41   ├─ /proposal/migrated/clippings-weekly-loop/index.html (+2ms) 
+03:05:41   ├─ /proposal/migrated/council-memory/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/deepseek-migration/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/desktop-notifier/index.html (+2ms) 
+03:05:41   ├─ /proposal/migrated/fleet-self-growth-loop/index.html (+2ms) 
+03:05:41   ├─ /proposal/migrated/global-agent-harness/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/harness-catalog/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/harness-loop-glossary/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/hermes-deepseek-optimization/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/hitl-cms-v4/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/icon-preview/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/laowang-100-dashboard/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/laowang-method/index.html (+2ms) 
+03:05:41   ├─ /proposal/migrated/lifecycle-dashboard/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/loop-eng-adversarial/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/loops-engineering/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/market-council-report/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/nyam-expert-agent/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/nyam-key-charts/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/nyam-ohlcv-analysis/index.html (+2ms) 
+03:05:41   ├─ /proposal/migrated/nyam-training-plan/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/nyam-vturn-feature/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/portal-design-mock/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/proposal-db-schema/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/proposal-tags/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/sector-heatmap/index.html (+2ms) 
+03:05:41   ├─ /proposal/migrated/sox-twse-alignment/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/superportia-automation-hitl/index.html (+2ms) 
+03:05:41   ├─ /proposal/migrated/superportia-interactive/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/taiex-correlation/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/task-cost-gate/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/tee-nlm-pipeline/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/telegram-consolidation/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/vps-hermes/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/wave2-batch-index/index.html (+1ms) 
+03:05:41   ├─ /proposal/migrated/wave3-batch-index/index.html (+2ms) 
+03:05:41   ├─ /proposal/migrated/workbuddy-research/index.html (+1ms) 
+03:05:41   ├─ /proposal/index.html (+1ms) 
+03:05:41   ├─ /index.html (+2ms) 
+03:05:41 ✓ Completed in 86ms.
+
+03:05:41 [build] ✓ Completed in 310ms.
+03:05:41 [build] 47 page(s) built in 372ms
+03:05:41 [build] Complete!
+Build OK. Deploying to portal...
+✅ Deployed        0 pages
+   URL: https://hitl.superportia.dev/portal/astro-cacoch/
+Done. 03:05:41

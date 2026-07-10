@@ -1,0 +1,61 @@
+---
+interface Props {
+  tone: 'official' | 'etymology' | 'speculation' | 'clay' | 'cactus' | 'active' | 'default';
+}
+
+const { tone = 'default' } = Astro.props;
+const toneClass = `cl-badge-${tone}`;
+---
+
+<span class={`cl-badge ${toneClass}`}>
+  <slot />
+</span>
+
+<style>
+  .cl-badge {
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .6rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    padding: 2px 8px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    border: 1px solid var(--line, #e0d8c9);
+    background: var(--ivory-2, #f0eee6);
+    color: var(--slate-3, #6b655c);
+    white-space: nowrap;
+  }
+  .cl-badge-official {
+    background: var(--cactus, #d8e5df);
+    color: var(--cactus-deep, #4f6f63);
+    border-color: var(--cactus-deep, #4f6f63);
+  }
+  .cl-badge-etymology {
+    background: var(--clay-tint, #f3e3db);
+    color: var(--clay-deep, #a64a2c);
+    border-color: var(--clay, #d97757);
+  }
+  .cl-badge-speculation {
+    background: #efe8d8;
+    color: #7a6a3a;
+    border-color: #c4b89a;
+  }
+  .cl-badge-clay {
+    background: var(--clay-tint, #f3e3db);
+    color: var(--clay-deep, #a64a2c);
+    border-color: var(--clay, #d97757);
+  }
+  .cl-badge-cactus {
+    background: var(--cactus, #d8e5df);
+    color: var(--cactus-deep, #4f6f63);
+    border-color: var(--cactus-deep, #4f6f63);
+  }
+  .cl-badge-active {
+    background: #e0e8f0;
+    color: #3a5a7a;
+    border-color: #3a5a7a;
+  }
+</style>

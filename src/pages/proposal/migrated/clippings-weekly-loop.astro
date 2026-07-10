@@ -1,0 +1,39 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+import LifecycleLane from '../../../components/LifecycleLane.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Clippings Weekly Loop"
+  description="每週情報消化循環 — clipping → distillation → CKI 升級"
+  status="運作中"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Clippings Weekly Loop"
+    description="每週情報消化循環 — clipping → distillation → CKI 升級"
+    eyebrow="HITL 提案"
+    status="運作中"
+  />
+
+  <SectionLabel label="Pipeline" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Input" title="Clipping Collection" description="夏哥手動 clipping + 機器 intel-watch" status="運作中" />
+    <Card eyebrow="Process" title="Distillation" description="Gemma 4 免費層分桶→寫卡→收斂偵測" status="運作中" />
+    <Card eyebrow="Output" title="Weekly Report" description="艦隊成長週報 Telegram 送達" status="運作中" />
+    <Card eyebrow="CKI" title="Common Knowledge" description="通過 gate 的卡升級為全殼常識" status="運作中" />
+  </div>
+
+  <LifecycleLane items={[
+    { title: 'Double Source', desc: 'clipping × intel 雙源撞卡升權', status: 'done', tags: ['W1'] },
+    { title: 'Auto Digest', desc: 'intel-digest-weekly.sh 上線', status: 'done', tags: ['W2'] },
+    { title: 'Growth Gate', desc: 'growth-demo-gate.sh 跨殼驗證', status: 'done', tags: ['W3'] },
+  ]} />
+
+</ProposalLayout>

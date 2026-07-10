@@ -1,0 +1,59 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Badge from '../../../components/Badge.astro';
+import Card from '../../../components/Card.astro';
+import KPICard from '../../../components/KPICard.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Proposal DB Schema"
+  description="HITL 展廳資料庫 schema 設計 — collections, relations, index"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Proposal DB Schema"
+    description="HITL 展廳資料庫 schema 設計 — collections, relations, index"
+    eyebrow="HITL 常設展"
+    status="已完成"
+    tags={[{ label: 'schema', tone: 'cactus' }]}
+  />
+
+  <KPICard items={[
+    { label: 'Collections', value: '8', trend: 'flat' },
+    { label: 'Indexes', value: '12', trend: 'flat' },
+    { label: 'Relations', value: '6', trend: 'flat' },
+  ]} />
+
+  <SectionLabel label="Core Collections" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="collection" title="proposals" description="提案主體，含 frontmatter + markdown body" status="active" />
+    <Card eyebrow="collection" title="tags" description="GSTA layer / purpose_id / 自訂標籤" status="active" />
+    <Card eyebrow="collection" title="decisions" description="夏哥決策記錄（D1-D7）" status="active" />
+    <Card eyebrow="collection" title="council" description="5 顧問議會逐字稿" status="active" />
+  </div>
+
+  <SectionLabel label="Schema" />
+  <table class="mt">
+    <thead><tr><th>Field</th><th>Type</th><th>Required</th></tr></thead>
+    <tbody>
+      <tr><td>title</td><td>string</td><td><Badge tone="cactus">yes</Badge></td></tr>
+      <tr><td>type</td><td>enum</td><td><Badge tone="cactus">yes</Badge></td></tr>
+      <tr><td>status</td><td>enum</td><td><Badge tone="cactus">yes</Badge></td></tr>
+      <tr><td>gsta_layer</td><td>enum</td><td><Badge tone="clay">optional</Badge></td></tr>
+      <tr><td>purpose_id</td><td>string</td><td><Badge tone="clay">optional</Badge></td></tr>
+      <tr><td>tags</td><td>string[]</td><td><Badge tone="clay">optional</Badge></td></tr>
+    </tbody>
+  </table>
+
+</ProposalLayout>
+
+<style>
+  .mt { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .9rem; background: var(--white); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  .mt th { font-family: var(--sans); font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; padding: 8px 12px; background: var(--ivory-2); border-bottom: 2px solid var(--line); text-align: left; color: var(--slate-3); }
+  .mt td { padding: 8px 12px; border-bottom: 1px solid var(--line); }
+</style>

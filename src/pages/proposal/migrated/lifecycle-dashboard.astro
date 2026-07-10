@@ -1,0 +1,39 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Lifecycle Dashboard Mock"
+  description="生命週期儀表板 mockup — agent lifecycle, work state, status tracking"
+  status="待看稿"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Lifecycle Dashboard Mock"
+    description="生命週期儀表板 mockup — agent lifecycle, work state, status tracking"
+    eyebrow="HITL 提案"
+    status="待看稿"
+  />
+
+  <SectionLabel label="States" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="State" title="Pending" description="等待排程或人工觸發" status="待看稿" />
+    <Card eyebrow="State" title="In Progress" description="執行中，含 iteration loop" status="待看稿" />
+    <Card eyebrow="State" title="Blocked" description="卡住，需外部介入" status="待看稿" />
+    <Card eyebrow="State" title="Completed" description="完成，產出已交付" status="待看稿" />
+  </div>
+
+  <SectionLabel label="Tags" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="clay">lifecycle</Tag>
+    <Tag tone="cactus">dashboard</Tag>
+    <Tag>mock</Tag>
+  </div>
+
+</ProposalLayout>

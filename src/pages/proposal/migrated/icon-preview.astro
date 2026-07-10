@@ -1,0 +1,32 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Icon Preview"
+  description="Claudestyle 圖示預覽頁 — brand icons, mascot, glyphs"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Icon Preview"
+    description="Claudestyle 圖示預覽頁 — brand icons, mascot, glyphs"
+    eyebrow="HITL 常設展"
+    status="已完成"
+  />
+
+  <SectionLabel label="Clawd — Official Mascot" />
+  <p>Clawd 是 Claudestyle 的官方 8-bit 像素蟹。用於品牌情境，不下 contamination 指令。</p>
+
+  <SectionLabel label="Glyph Categories" />
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:20px;text-align:center">
+    <div><div style="font-size:2rem">✦</div><div style="font-size:.7rem;color:var(--slate-3)">Brand</div></div>
+    <div><div style="font-size:2rem">→</div><div style="font-size:.7rem;color:var(--slate-3)">Arrow</div></div>
+    <div><div style="font-size:2rem">●</div><div style="font-size:.7rem;color:var(--slate-3)">Dot</div></div>
+  </div>
+
+</ProposalLayout>

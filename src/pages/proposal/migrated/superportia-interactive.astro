@@ -1,0 +1,43 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+import FlowDiagram from '../../../components/FlowDiagram.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="SuperPortia Automation HITL Interactive"
+  description="SuperPortia 自動化 HITL 領域互動版 — Claude Code 生態系能力卡 + 驗證"
+  status="已完成"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="SuperPortia Automation HITL"
+    description="SuperPortia 自動化 HITL 領域 — 互動版能力驗證"
+    eyebrow="HITL 常設展"
+    status="已完成"
+  />
+
+  <SectionLabel label="Verified Capabilities" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="✅" title="Artifacts" description="Claude Code Artifact 工具實測 PASS" status="已完成" />
+    <Card eyebrow="✅" title="Routines" description="雲端排程 Agent 實測 PASS" status="已完成" />
+    <Card eyebrow="✅" title="Cowork" description="手機派工給桌機執行 PASS" status="已完成" />
+    <Card eyebrow="✅" title="Claude Design" description="DesignSync 雙向同步 PASS" status="已完成" />
+  </div>
+
+  <SectionLabel label="Pipeline" />
+  <FlowDiagram
+    title="Verification Flow"
+    layers={[
+      { label: 'Discover', nodes: ['Anthropic Blog', 'Changelog', 'Release Notes'] },
+      { label: 'Test', nodes: ['P0 Smoke', 'P1 Integration', 'P2 Cross-shell'] },
+      { label: 'CKI', nodes: ['Write Card', 'Inject 5 Shells', 'Monitor Usage'] },
+    ]}
+  />
+
+</ProposalLayout>

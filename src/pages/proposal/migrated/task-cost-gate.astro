@@ -1,0 +1,39 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Task Cost Gate"
+  description="任務成本閘門 — token 估算、模型路由、成本上限"
+  status="待看稿"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Task Cost Gate"
+    description="任務成本閘門 — token 估算、模型路由、成本上限"
+    eyebrow="HITL 提案"
+    status="待看稿"
+  />
+
+  <SectionLabel label="Gate Rules" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Layer 1" title="NLM CLI" description="零成本優先" status="運作中" />
+    <Card eyebrow="Layer 2" title="Antigravity/OpenCode" description="訂閱制，額度固定" status="運作中" />
+    <Card eyebrow="Layer 3" title="Claude Opus/Codex" description="高階訂閱，限額使用" status="運作中" />
+    <Card eyebrow="Layer 4" title="Hermes" description="OpenRouter API，按量計費" status="運作中" />
+  </div>
+
+  <SectionLabel label="Tags" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="clay">cost</Tag>
+    <Tag tone="cactus">routing</Tag>
+    <Tag>gate</Tag>
+  </div>
+
+</ProposalLayout>

@@ -1,0 +1,37 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="Council Memory Proposal"
+  description="統一入口提案 — CacoCh Council 評估結果與記憶共享機制"
+  status="待看稿"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="Council Memory Proposal"
+    description="統一入口提案 — CacoCh Council 評估結果與記憶共享機制"
+    eyebrow="HITL 提案"
+    status="待看稿"
+  />
+
+  <SectionLabel label="Council Overview" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="Goal" title="Unified Entry" description="所有 cacoch 提案的統一入口" status="已完成" />
+    <Card eyebrow="Outcome" title="Council Approved" description="5 顧問一致通過方向" status="已完成" />
+  </div>
+
+  <SectionLabel label="Tags" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="clay">council</Tag>
+    <Tag tone="cactus">memory</Tag>
+    <Tag>入口</Tag>
+  </div>
+
+</ProposalLayout>

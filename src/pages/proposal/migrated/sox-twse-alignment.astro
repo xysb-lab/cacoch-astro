@@ -1,0 +1,46 @@
+---
+import ProposalLayout from '../../../layouts/ProposalLayout.astro';
+import SectionLabel from '../../../components/SectionLabel.astro';
+import ExhibitHeader from '../../../components/ExhibitHeader.astro';
+import Card from '../../../components/Card.astro';
+import Tag from '../../../components/Tag.astro';
+import Badge from '../../../components/Badge.astro';
+---
+
+<ProposalLayout
+  showTitle={false}
+  title="SOX-TWSE Timezone Alignment"
+  description="費半 (SOX) 與台指期夜盤基差對台股隔日開盤的預測性研究"
+  status="待看稿"
+  ownerAgent="Hermes"
+  updatedAt="2026-07-10"
+>
+  <ExhibitHeader
+    title="SOX-TWSE Timezone Alignment"
+    description="費半 (SOX) 與台指期夜盤基差對台股隔日開盤的預測性研究"
+    eyebrow="HITL 提案"
+    status="待看稿"
+    tags={[{ label: 'research', tone: 'cactus' }, { label: 'G3' }]}
+  />
+
+  <SectionLabel label="Core Question" />
+  <div style="background:var(--white);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:1rem">
+    <p style="font-size:1rem;color:var(--slate-2);margin:0">費半收盤 → 台指期夜盤反應 → 隔日台股開盤缺口，三者之間的時間序列關係為何？</p>
+  </div>
+
+  <SectionLabel label="Data Sources" />
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+    <Card eyebrow="SOX" title="費城半導體指數" description="美股交易日收盤價" status="運作中" />
+    <Card eyebrow="台指期" title="台指期夜盤" description="台北時間 15:00-05:00" status="運作中" />
+    <Card eyebrow="加權指數" title="台股加權" description="隔日開盤價 vs 前日收盤" status="運作中" />
+    <Card eyebrow="CME" title="CME Calendar" description="假日對齊與交易日識別" status="運作中" />
+  </div>
+
+  <SectionLabel label="Status" />
+  <div style="display:flex;gap:6px;flex-wrap:wrap">
+    <Tag tone="clay">文獻研究</Tag>
+    <Tag tone="cactus">資料對齊</Tag>
+    <Badge tone="speculation">待驗證</Badge>
+  </div>
+
+</ProposalLayout>

@@ -1,0 +1,217 @@
+---
+interface Props {
+  id: string;
+  variant?: "metric" | "compact" | "mini" | "square";
+  title: string;
+  time?: string;
+  num: string | number;
+  unit?: string;
+  trend?: "up" | "down" | "flat";
+  spark?: number[];
+  line?: boolean;
+  draggable?: boolean;
+  onGripDown?: (e: MouseEvent) => void;
+  className?: string;
+}
+
+const {
+  id: cardId,
+  variant = "metric",
+  title,
+  time,
+  num,
+  unit,
+  trend = "flat",
+  spark,
+  line,
+  draggable = false,
+  onGripDown,
+  className = "",
+  ...rest
+} = Astro.props;
+
+const cls = [
+  "cs-dcard",
+  `cs-dcard--${variant}`,
+  `cs-dcard--${trend}`,
+  className,
+].filter(Boolean).join(" ");
+
+const grip = draggable ? `<span class="cs-dcard__grip" data-grip title="拖曳排序">⠿</span>` : "";
+const valHTML = `
+  <div class="cs-dcard__val">
+    <span class="cs-dcard__num">${num}</span>
+    ${unit ? `<span class="cs-dcard__unit">${unit}</span>` : ""}
+  </div>
+`;
+const timeHTML = time ? `<span class="cs-dcard__time">${time}</span>` : "";
+---
+
+{
+  variant === "compact" && (
+    <div class={cls} data-id={cardId} {...rest}>
+      <div class="cs-dcard__head">{grip}<span class="cs-dcard__title">{title}</span></div>
+      <div class="cs-dcard__foot">{valHTML}{timeHTML}</div>
+    </div>
+  )
+}
+
+{
+  variant === "mini" && (
+    <div class={cls} data-id={cardId} {...rest}>
+      <div class="cs-dcard__head">{grip}<span class="cs-dcard__title">{title}</span></div>
+      {valHTML}
+      {timeHTML}
+    </div>
+  )
+}
+
+{
+  variant === "square" && (
+    <div class={cls} data-id={cardId} {...rest}>
+      <div class="cs-dcard__head">{grip}<span class="cs-dcard__title">{title}</span></div>
+      <div class="cs-dcard__mid">
+        {valHTML}
+        {spark && <slot name="sparkline" />}
+      </div>
+      {timeHTML}
+    </div>
+  )
+}
+
+{
+  variant === "metric" && (
+    <div class={cls} data-id={cardId} {...rest}>
+      <div class="cs-dcard__head">{grip}<span class="cs-dcard__title">{title}</span>{timeHTML}</div>
+      {valHTML}
+      {spark && <slot name="sparkline" />}
+    </div>
+  )
+}
+
+<style>
+  .cs-dcard {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: var(--surface-card, #fff);
+    border: 1px solid var(--card-bd, #e8e1d4);
+    border-radius: 14px;
+    padding: 15px 16px;
+    box-shadow: var(--shadow-sm);
+  }
+  .cs-dcard__head {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .cs-dcard__title {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    font-size: 1.04rem;
+    color: var(--text-strong);
+    line-height: 1.3;
+    flex: 1;
+    min-width: 0;
+  }
+  .cs-dcard__time {
+    font-family: var(--font-mono);
+    font-size: .7rem;
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+  .cs-dcard__val {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .cs-dcard__num {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    font-size: 2rem;
+    line-height: 1;
+    letter-spacing: -.01em;
+    color: var(--_c, var(--text-strong));
+  }
+  .cs-dcard__unit {
+    font-family: var(--font-sans);
+    font-size: .92rem;
+    font-weight: 600;
+    color: var(--_c, var(--text-muted));
+    opacity: .85;
+  }
+  .cs-dcard--up {
+    --_c: #a64a2c;
+  }
+  .cs-dcard--down {
+    --_c: #3c6149;
+  }
+  .cs-dcard--flat {
+    --_c: #4a6b7a;
+  }
+  [data-theme="dark"] .cs-dcard--up {
+    --_c: #e0875f;
+  }
+  [data-theme="dark"] .cs-dcard--down {
+    --_c: #7fb08a;
+  }
+  [data-theme="dark"] .cs-dcard--flat {
+    --_c: #7fa6b8;
+  }
+  .cs-dcard__grip {
+    font-family: var(--font-mono);
+    cursor: grab;
+    user-select: none;
+    color: var(--text-muted);
+    opacity: .4;
+    font-size: 13px;
+    letter-spacing: -2px;
+    padding: 1px 2px;
+    margin: -2px 2px 0 -4px;
+    border-radius: 5px;
+    flex: none;
+  }
+  .cs-dcard__grip:hover {
+    opacity: 1;
+    color: var(--clay-deep);
+  }
+  .cs-dcard--compact .cs-dcard__foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .cs-dcard--mini {
+    padding: 12px 13px;
+    gap: 5px;
+  }
+  .cs-dcard--mini .cs-dcard__title {
+    font-size: .92rem;
+  }
+  .cs-dcard--mini .cs-dcard__num {
+    font-size: 1.5rem;
+  }
+  .cs-dcard--square {
+    aspect-ratio: 1/1;
+    gap: 4px;
+  }
+  .cs-dcard--square .cs-dcard__head {
+    flex-direction: column;
+  }
+  .cs-dcard--square .cs-dcard__title {
+    font-size: .92rem;
+  }
+  .cs-dcard--square .cs-dcard__mid {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 3px;
+    min-height: 0;
+  }
+  .cs-dcard--square .cs-dcard__num {
+    font-size: 1.7rem;
+    white-space: nowrap;
+  }
+</style>

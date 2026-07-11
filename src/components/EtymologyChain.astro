@@ -1,0 +1,61 @@
+---
+interface Step {
+  term: string;
+  lang?: string;
+  translit?: string;
+  gloss?: string;
+  accent?: boolean;
+}
+
+interface Props {
+  steps: Step[];
+  stacked?: boolean;
+  arrow?: string;
+  className?: string;
+}
+
+const {
+  steps = [],
+  stacked = false,
+  arrow = "→",
+  className = "",
+  ...rest
+} = Astro.props;
+
+const cls = ["cs-etym", stacked ? "cs-etym--stacked" : "", className].filter(Boolean).join(" ");
+---
+
+<div class={cls} {...rest}>
+  {steps.map((s, i) => (
+    <>
+      <span class="cs-etym__step">
+        {s.lang ? <span class="cs-etym__lang">{s.lang}</span> : null}
+        <span class={`cs-etym__term${(s.accent || i === steps.length - 1) ? " cs-etym__term--accent" : ""}`}>{s.term}</span>
+        {s.translit ? <span class="cs-etym__translit">{s.translit}</span> : null}
+        {s.gloss ? <span class="cs-etym__gloss">{s.gloss}</span> : null}
+      </span>
+      {i < steps.length - 1 ? <span class="cs-etym__arrow" aria-hidden="true">{arrow}</span> : null}
+    </>
+  ))}
+</div>
+
+<style>
+  .cs-etym{
+    display:flex; flex-wrap:wrap; align-items:center; gap:.4rem .55rem;
+    font-family:var(--font-serif);
+  }
+  .cs-etym__step{ display:inline-flex; align-items:baseline; gap:.4em; }
+  .cs-etym__term{ font-size:1.0625rem; color:var(--text-strong); font-weight:500; }
+  .cs-etym__term--accent{ color:var(--clay-deep); }
+  .cs-etym__translit{ font-size:.85em; font-style:italic; color:var(--text-muted); }
+  .cs-etym__lang{
+    font-family:var(--font-sans); font-size:.625rem; font-weight:600;
+    letter-spacing:.06em; text-transform:uppercase; color:var(--text-muted);
+    align-self:center; padding:.15em .4em; background:var(--ivory-2);
+    border-radius:var(--radius-xs); white-space:nowrap;
+  }
+  .cs-etym__gloss{ font-size:.9em; color:var(--text-body); }
+  .cs-etym__arrow{ color:var(--clay); font-family:var(--font-sans); font-size:1rem; line-height:1; align-self:center; }
+  .cs-etym--stacked{ flex-direction:column; align-items:flex-start; gap:.5rem; }
+  .cs-etym--stacked .cs-etym__arrow{ transform:rotate(90deg); margin:0 0 0 .2rem; }
+</style>

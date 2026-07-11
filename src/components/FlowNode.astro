@@ -1,0 +1,55 @@
+---
+interface Props {
+  id?: string;
+  icon?: string;
+  title?: string;
+  sub?: string;
+  accent?: 'clay' | 'sage' | 'kraft';
+  class?: string;
+  style?: Record<string, string>;
+}
+
+const {
+  id: nodeId,
+  icon,
+  title,
+  sub,
+  accent,
+  class: className = "",
+  style,
+  ...rest
+} = Astro.props;
+
+const cls = [
+  "cs-fnode",
+  accent ? `cs-fnode--${accent}` : "",
+  !sub ? "cs-fnode--solo" : "",
+  className
+].filter(Boolean).join(" ");
+
+const styleStr = style ? Object.entries(style).map(([k, v]) => `${k}:${v}`).join(";") : "";
+---
+
+<div class={cls} data-node={nodeId} style={styleStr} {...rest}>
+  {icon ? <span class="cs-fnode__ic">{icon}</span> : null}
+  <span class="cs-fnode__tx">
+    <span class="cs-fnode__t">{title}</span>
+    {sub ? <span class="cs-fnode__s">{sub}</span> : null}
+  </span>
+</div>
+
+<style>
+  .cs-fnode{ background:var(--surface-card,#fff); border:1px solid var(--border-soft,#e0d8c9); border-radius:var(--radius-md,12px);
+    padding:12px 14px; box-shadow:var(--shadow-sm); display:flex; align-items:center; gap:11px; min-height:62px; }
+  .cs-fnode--clay{ border-color:#e7c3b2; background:#faefe8; }
+  .cs-fnode--sage{ border-color:#bcd1ca; background:#e9f0ec; }
+  .cs-fnode--kraft{ border-color:#dcc6a3; background:#f1e9da; }
+  .cs-fnode__ic{ width:34px; height:34px; flex:none; display:grid; place-items:center; border-radius:9px; background:var(--ivory-2,#f0eee6); color:var(--clay-deep,#a64a2c); font-size:16px; font-family:var(--font-mono); line-height:1; }
+  .cs-fnode--clay .cs-fnode__ic{ background:#f4dccf; color:#a64a2c; }
+  .cs-fnode--sage .cs-fnode__ic{ background:#e4ece8; color:#4f6f63; border:1px solid #bcd1ca; }
+  .cs-fnode--kraft .cs-fnode__ic{ background:#e9dcc4; color:#8a6d44; }
+  .cs-fnode__tx{ min-width:0; }
+  .cs-fnode__t{ font-family:var(--font-serif); font-weight:600; font-size:1rem; color:var(--text-strong); line-height:1.2; }
+  .cs-fnode__s{ font-family:var(--font-mono); font-size:.66rem; color:var(--text-muted); margin-top:2px; display:block; }
+  .cs-fnode--solo{ justify-content:center; text-align:center; }
+</style>

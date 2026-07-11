@@ -1,0 +1,33 @@
+---
+interface Props {
+  factors?: { label: string; value: number }[];
+  className?: string;
+}
+
+const { factors = [], className = "" } = Astro.props;
+const max = Math.max(...factors.map(f => Math.abs(f.value)), 0.0001);
+const getClassList = () => ["cs-fb", className].filter(Boolean).join(" ");
+---
+
+<div class={getClassList()}>
+  {factors.map((f, i) => (
+    <div class="cs-fb__row">
+      <span class="cs-fb__lb">{f.label}</span>
+      <div class="cs-fb__trk">
+        <div class={`cs-fb__fl cs-fb__fl--${f.value >= 0 ? "pos" : "neg"}`} style={`width: ${(Math.abs(f.value) / max * 100).toFixed(0)}%`} />
+      </div>
+      <span class="cs-fb__vl">{(f.value < 0 ? "−" : "") + Math.abs(f.value).toFixed(2)}</span>
+    </div>
+  ))}
+</div>
+
+<style>
+  .cs-fb{ margin:4px 0; display:flex; flex-direction:column; gap:5px; }
+  .cs-fb__row{ display:flex; align-items:center; gap:8px; font-size:.76rem; }
+  .cs-fb__lb{ width:78px; flex:none; text-align:right; color:var(--text-muted); font-family:var(--font-sans); font-size:.72rem; }
+  .cs-fb__trk{ flex:1; height:14px; background:var(--bg-panel,#f0eee6); border-radius:7px; overflow:hidden; }
+  .cs-fb__fl{ height:100%; border-radius:7px; }
+  .cs-fb__fl--pos{ background:#a64a2c; } .cs-fb__fl--neg{ background:#3c6149; }
+  [data-theme="dark"] .cs-fb__fl--pos{ background:#e0875f; } [data-theme="dark"] .cs-fb__fl--neg{ background:#7fb08a; }
+  .cs-fb__vl{ width:42px; flex:none; font-family:var(--font-mono); font-size:.7rem; color:var(--text-muted); text-align:right; }
+</style>

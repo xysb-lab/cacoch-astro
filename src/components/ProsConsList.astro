@@ -1,0 +1,36 @@
+---
+interface Props {
+  pros?: string[];
+  cons?: string[];
+  proLabel?: string;
+  conLabel?: string;
+  className?: string;
+}
+
+const { pros = [], cons = [], proLabel = "優點 Pros", conLabel = "缺點 Cons", className = "" } = Astro.props;
+const finalClassName = ["cs-pc", className].filter(Boolean).join(" ");
+---
+
+<div class={finalClassName}>
+  <div class="cs-pccol cs-pccol--pro">
+    <div class="cs-pccol__h">{proLabel}</div>
+    {pros.map((t) => <div class="cs-pcitem">{t}</div>)}
+  </div>
+  <div class="cs-pccol cs-pccol--con">
+    <div class="cs-pccol__h">{conLabel}</div>
+    {cons.map((t) => <div class="cs-pcitem">{t}</div>)}
+  </div>
+</div>
+
+<style>
+  .cs-pc{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:560px){ .cs-pc{ grid-template-columns:1fr; } }
+  .cs-pccol{ background:var(--surface-card,#fff); border:1px solid var(--border-soft,#e0d8c9); border-radius:12px; padding:14px 16px; box-shadow:var(--shadow-sm); }
+  .cs-pccol__h{ font-family:var(--font-sans); font-size:.78rem; font-weight:700; letter-spacing:.04em; text-transform:uppercase; margin-bottom:10px; }
+  .cs-pccol--pro .cs-pccol__h{ color:#3c6149; } .cs-pccol--con .cs-pccol__h{ color:#a64a2c; }
+  .cs-pcitem{ display:flex; gap:9px; padding:6px 0; border-top:1px solid var(--border-hair,#9a938726); font-size:.92rem; color:var(--text-body); }
+  .cs-pcitem:first-child{ border-top:0; }
+  .cs-pcitem::before{ font-weight:700; flex:none; }
+  .cs-pccol--pro .cs-pcitem::before{ content:"✓"; color:#3c6149; }
+  .cs-pccol--con .cs-pcitem::before{ content:"✗"; color:#a64a2c; }
+</style>

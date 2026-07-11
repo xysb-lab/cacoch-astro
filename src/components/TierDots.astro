@@ -1,0 +1,44 @@
+---
+interface Props {
+  level?: number;
+  max?: number;
+  restricted?: boolean;
+  label?: string;
+  class?: string;
+  [key: string]: any;
+}
+
+const { level = 1, max = 4, restricted = false, label, class: className = "", ...rest } = Astro.props;
+
+const cls = ["cs-tier", restricted ? "cs-tier--restricted" : "", className].filter(Boolean).join(" ");
+
+const dots = [];
+for (let i = 0; i < max; i++) {
+  const on = i < level;
+  let mod = "";
+  if (restricted) mod = " cs-tier__dot--restricted";
+  else if (!on) mod = " cs-tier__dot--empty";
+  dots.push({ index: i, className: `cs-tier__dot${mod}` });
+}
+---
+
+<span class={cls} {...rest}>
+  <span class="cs-tier__dots" aria-hidden="true">
+    {dots.map(dot => <span class={dot.className} />)}
+  </span>
+  {label ? <span class="cs-tier__label">{label}</span> : null}
+</span>
+
+<style>
+  .cs-tier{ display:inline-flex; align-items:center; gap:.55em; font-family:var(--font-sans); }
+  .cs-tier__dots{ display:inline-flex; gap:.28em; }
+  .cs-tier__dot{ width:.5rem; height:.5rem; border-radius:50%; background:var(--clay); }
+  .cs-tier__dot--empty{ background:transparent; border:1.5px solid var(--clay-tint-2); }
+  .cs-tier__dot--restricted{
+    width:0; height:0; border-radius:0; background:transparent;
+    border-left:.32rem solid transparent; border-right:.32rem solid transparent;
+    border-bottom:.55rem solid var(--tier-speculation);
+}
+  .cs-tier__label{ font-size:var(--fs-label); font-weight:600; color:var(--text-muted); letter-spacing:.02em; }
+  .cs-tier--restricted .cs-tier__label{ color:var(--tier-speculation); }
+</style>

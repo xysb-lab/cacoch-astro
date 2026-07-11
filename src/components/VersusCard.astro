@@ -1,0 +1,58 @@
+---
+interface Row {
+  k: string;
+  v: string;
+}
+
+interface Option {
+  name: string;
+  rec?: boolean;
+  sub?: string;
+  rows?: Row[];
+}
+
+interface Props {
+  options?: Option[];
+  className?: string;
+  style?: Record<string, string>;
+  [key: string]: any;
+}
+
+const { options = [], className = "", style = {}, ...rest } = Astro.props;
+const cssVars = style;
+const colCount = options.length || 3;
+---
+
+<div class={["cs-vs", className].filter(Boolean).join(" ")} style={`--cs-vs-cols: ${colCount}; ${Object.entries(cssVars).map(([k, v]) => `${k}: ${v}`).join('; ')}`} {...rest}>
+  {options.map((o, i) => (
+    <div class={`cs-vscard${o.rec ? " cs-rec" : ""}`}>
+      <div class="cs-vscard__head">
+        <span class="cs-vscard__title">{o.name}</span>
+        {o.rec ? <span class="cs-vs-badge">推薦</span> : null}
+      </div>
+      {o.sub ? <div class="cs-vscard__sub">{o.sub}</div> : null}
+      <div class="cs-vscard__rows">
+        {(o.rows || []).map((r, j) => (
+          <div class="cs-vsrow"><span class="cs-k">{r.k}</span><span class="cs-v">{r.v}</span></div>
+        ))}
+      </div>
+    </div>
+  ))}
+</div>
+
+<style>
+  .cs-vs{ display:grid; gap:14px; grid-template-columns:repeat(var(--cs-vs-cols,3),1fr); }
+  @media (max-width:720px){ .cs-vs{ grid-template-columns:1fr; } }
+  .cs-vscard{ background:var(--surface-card,#fff); border:1px solid var(--border-soft,#e0d8c9); border-radius:12px; box-shadow:var(--shadow-sm); overflow:hidden; display:flex; flex-direction:column; }
+  .cs-vscard.cs-rec{ border-color:var(--clay,#d97757); box-shadow:0 0 0 3px var(--clay-tint,#f3e3db); }
+  .cs-vscard__head{ padding:13px 15px; background:var(--head-bg,#efe9dd); border-bottom:1px solid var(--border-soft,#e0d8c9); display:flex; align-items:center; gap:8px; }
+  .cs-vscard.cs-rec .cs-vscard__head{ background:var(--rec-bg,#fcf2ec); }
+  .cs-vscard__title{ font-family:var(--font-serif); font-weight:600; font-size:1.1rem; color:var(--text-strong); flex:1; }
+  .cs-vs-badge{ font-family:var(--font-sans); font-size:.6rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#fff; background:var(--clay,#d97757); padding:1px 7px; border-radius:999px; }
+  .cs-vscard__sub{ font-family:var(--font-mono); font-size:.66rem; color:var(--text-muted); padding:10px 15px 0; }
+  .cs-vscard__rows{ padding:11px 15px 15px; flex:1; }
+  .cs-vsrow{ padding:9px 0; border-top:1px solid var(--border-hair,#9a938726); }
+  .cs-vsrow:first-child{ border-top:0; }
+  .cs-vsrow .cs-k{ font-family:var(--font-sans); font-size:.7rem; font-weight:600; letter-spacing:.03em; text-transform:uppercase; color:var(--text-muted); display:block; margin-bottom:2px; }
+  .cs-vsrow .cs-v{ font-size:.92rem; color:var(--text-body); }
+</style>

@@ -1,0 +1,91 @@
+---
+interface Props {
+  title: string;
+  date?: string;
+  tier?: 'l1' | 'l2' | 'l3';
+  body?: string | string[];
+  defaultCollapsed?: boolean;
+  collapsed?: boolean;
+  onToggle?: (collapsed: boolean) => void;
+  pinned?: boolean;
+  onSetDefault?: (isCollapsed: boolean) => void;
+  draggable?: boolean;
+  onGripDown?: () => void;
+  className?: string;
+}
+
+const { 
+  title, 
+  date, 
+  tier, 
+  body = [], 
+  defaultCollapsed = false, 
+  collapsed, 
+  onToggle,
+  pinned = false, 
+  onSetDefault,
+  draggable = false, 
+  onGripDown, 
+  className = "" 
+} = Astro.props;
+
+const lines = Array.isArray(body) ? body : [body];
+const isCollapsed = collapsed != null ? collapsed : defaultCollapsed;
+const tierClass = tier ? `cs-cl-card--${String(tier).toLowerCase()}` : "";
+const cls = ["cs-cl-card", tierClass, isCollapsed ? "cs-cl-card--collapsed" : "", className].filter(Boolean).join(" ");
+---
+
+<article class={cls}>
+  <div class="cs-cl-card__head">
+    {draggable ? <button class="cs-cl-ico cs-cl-ico--grip" title="拖曳排序"
+      aria-label="drag">⠿</button> : null}
+    {tier ? <span class="cs-cl-card__tier">{tier}</span> : null}
+    <span class="cs-cl-card__title">{title}</span>
+    {date ? <span class="cs-cl-card__date">{date}</span> : null}
+    <span class="cs-cl-card__icons">
+      {onSetDefault ? <button class={pinned ? "cs-cl-ico cs-cl-ico--pinned" : "cs-cl-ico"}
+        title="設為預設狀態">◉</button> : null}
+      <button class="cs-cl-ico" title={isCollapsed ? "展開" : "收合"}
+        aria-expanded={!isCollapsed}>{isCollapsed ? "▸" : "▾"}</button>
+    </span>
+  </div>
+  <div class="cs-cl-card__body">
+    {lines.map((t, i) => (
+      <div class={"cs-cl-card__line" + (i === 0 ? " cs-cl-card__line--first" : "")}>{t}</div>
+    ))}
+  </div>
+</article>
+
+<style>
+  .cs-cl-card{
+    --_tc:var(--text-muted); --_tf:var(--ivory-2);
+    background:var(--surface-card); border:1px solid #ece4d6; border-radius:var(--radius-md,12px);
+    padding:12px 13px; display:flex; flex-direction:column; gap:8px; min-height:64px;
+    box-shadow:var(--shadow-sm); color:var(--text-body);
+    transition:transform var(--dur,200ms) var(--ease-out), border-color var(--dur,200ms) var(--ease-out), opacity var(--dur,200ms) var(--ease-out);
+  }
+  [data-theme="dark"] .cs-cl-card{ background:#241c16; border-color:#3a2f25; }
+  .cs-cl-card:hover{ transform:translateY(-2px); border-color:var(--clay-tint-2); }
+  .cs-cl-card--l1{ --_tc:#4f6f63; --_tf:#e4ece8; }
+  .cs-cl-card--l2{ --_tc:#9c6b3f; --_tf:#efe4d6; }
+  .cs-cl-card--l3{ --_tc:#a64a2c; --_tf:#f3e3db; }
+  [data-theme="dark"] .cs-cl-card--l1{ --_tc:#7fa394; --_tf:#22302b; }
+  [data-theme="dark"] .cs-cl-card--l2{ --_tc:#c79a63; --_tf:#33271a; }
+  [data-theme="dark"] .cs-cl-card--l3{ --_tc:#e0875f; --_tf:#3a261c; }
+
+  .cs-cl-card__head{ display:flex; align-items:center; gap:6px; }
+  .cs-cl-card__tier{ flex:none; font-family:var(--font-mono); font-size:9.5px; font-weight:700; padding:2px 6px; border-radius:var(--radius-full,999px); color:var(--_tc); background:var(--_tf); border:1px solid color-mix(in oklab, var(--_tc) 28%, transparent); }
+  .cs-cl-card__title{ font-family:var(--font-serif); font-weight:600; font-size:14.5px; color:var(--text-strong); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1; min-width:0; }
+  .cs-cl-card__date{ font-family:var(--font-mono); font-size:11px; color:var(--text-muted); flex:none; }
+  .cs-cl-card__icons{ display:flex; align-items:center; gap:1px; flex:none; }
+  .cs-cl-card__body{ display:flex; flex-direction:column; gap:5px; }
+  .cs-cl-card__line{ font-family:var(--font-serif); font-size:13px; color:var(--text-body); line-height:1.45; }
+  .cs-cl-card--collapsed .cs-cl-card__line:not(.cs-cl-card__line--first){ display:none; }
+  .cs-cl-card__line--first{ overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .cs-cl-card:not(.cs-cl-card--collapsed) .cs-cl-card__line--first{ white-space:normal; }
+
+  .cs-cl-ico{ font-family:var(--font-mono); width:26px; height:26px; flex:none; display:grid; place-items:center; cursor:pointer; user-select:none; border:1px solid transparent; border-radius:6px; background:transparent; color:var(--text-muted); font-size:13px; line-height:1; transition:all var(--dur,200ms) var(--ease-out); }
+  .cs-cl-ico:hover{ color:var(--clay-deep); background:var(--clay-tint); }
+  .cs-cl-ico--grip{ cursor:grab; letter-spacing:-2px; }
+  .cs-cl-ico--pinned{ color:var(--clay); background:var(--clay-tint); border-color:var(--clay-tint-2); }
+</style>

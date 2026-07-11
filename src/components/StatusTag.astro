@@ -1,0 +1,28 @@
+---
+interface Props {
+  status: 'ok' | 'half' | 'no';
+  className?: string;
+}
+
+const { status = 'half', className = '', ...rest } = Astro.props;
+
+const LABELS = { ok: '已固化', half: '需固化', no: '待建' };
+
+const cls = ['cs-stag', `cs-stag--${status}`, className].filter(Boolean).join(' ');
+---
+
+<span class={cls} {...rest}>
+  <slot>{LABELS[status] || status}</slot>
+</span>
+
+<style>
+  .cs-stag{ display:inline-block; font-family:var(--font-sans); font-size:.66rem; font-weight:600; letter-spacing:.02em;
+    padding:1px 8px; border-radius:3px; border:1px solid; white-space:nowrap; line-height:1.5;
+    color:var(--_c); border-color:var(--_bd); background:var(--_bg); }
+  .cs-stag--ok{ --_c:#4f6f63; --_bd:#bcd1ca; --_bg:#e4ece8; }
+  .cs-stag--half{ --_c:#8a7d62; --_bd:#dccfb4; --_bg:#efe8d8; }
+  .cs-stag--no{ --_c:#a64a2c; --_bd:#ecd2c6; --_bg:#f3e3db; }
+  [data-theme="dark"] .cs-stag--ok{ --_c:#7fa394; --_bd:#2f4039; --_bg:#22302b; }
+  [data-theme="dark"] .cs-stag--half{ --_c:#c2ab82; --_bd:#3a3120; --_bg:#2c2618; }
+  [data-theme="dark"] .cs-stag--no{ --_c:#e0875f; --_bd:#4a3326; --_bg:#3a261c; }
+</style>

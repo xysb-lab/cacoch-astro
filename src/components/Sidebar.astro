@@ -1,0 +1,108 @@
+---
+interface Link {
+  url?: string;
+  title?: string;
+}
+
+interface Group {
+  name?: string;
+  links?: Link[];
+  collapsed?: boolean;
+}
+
+interface Props {
+  brand?: string;
+  groups?: Group[];
+  pinned?: Link[];
+  recent?: Link[];
+  className?: string;
+}
+
+const { brand = "站群", groups = [], pinned = [], recent = [], className = "" } = Astro.props;
+
+const host = (u: string) => { try { return new URL(u).hostname; } catch(e) { return ""; } };
+const letter = (t: string) => (t || "?").trim().charAt(0).toUpperCase();
+---
+
+<aside class={`cs-side ${className}`}>
+  <div class="cs-side__brand">{brand}</div>
+  {
+    groups.map((g) => (
+      <div class="cs-side__g">
+        <div class="cs-side__ghead">
+          <span class="cs-side__caret">{g.collapsed ? "▸" : "▾"}</span>
+          <span class="cs-side__gname">{g.name}</span>
+          <span class="cs-side__gcnt">{(g.links || []).length}</span>
+        </div>
+        <div class="cs-side__links">
+          {(g.collapsed ? (g.links || []).slice(0, 1) : (g.links || [])).map((l) => {
+            const h = host(l.url || "");
+            const fav = h ? `https://www.google.com/s2/favicons?domain=${h}&sz=32` : "";
+            return (
+              <a class="cs-side__link" href={l.url || "#"} target="_blank" rel="noopener">
+                <span class="cs-side__fav">
+                  {fav ? (
+                    <img src={fav} width="17" height="17" alt="" />
+                  ) : (
+                    letter(l.title || "")
+                  )}
+                </span>
+                <span class="cs-side__lt">{l.title}</span>
+              </a>
+            );
+          })}
+        </div>
+      </div>
+    ))
+  }
+  {
+    pinned.length ? (
+      <>
+        <div class="cs-side__sub">📌 釘選</div>
+        <div class="cs-side__chips">
+          {pinned.map((p) => (
+            <a class="cs-side__chip" href={p.url || "#"} target="_blank" rel="noopener">
+              <span class="cs-side__dot"></span>
+              {p.title}
+            </a>
+          ))}
+        </div>
+      </>
+    ) : null
+  }
+  {
+    recent.length ? (
+      <>
+        <div class="cs-side__sub">最近</div>
+        <div class="cs-side__chips">
+          {recent.map((p) => (
+            <a class="cs-side__chip" href={p.url || "#"} target="_blank" rel="noopener">
+              {p.title}
+            </a>
+          ))}
+        </div>
+      </>
+    ) : null
+  }
+</aside>
+
+<style>
+.cs-side{ width:264px; background:var(--bg-side,#f6f2e9); border:1px solid var(--border-soft,#e0d8c9); border-radius:14px; padding:14px 12px; font-family:var(--font-serif); }
+.cs-side__brand{ font-family:var(--font-serif); font-weight:600; font-size:1.05rem; color:var(--text-strong); margin-bottom:12px; padding:0 3px; }
+.cs-side__sub{ font-family:var(--font-sans); font-size:.64rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--text-muted); margin:14px 0 6px 4px; }
+.cs-side__g{ margin-bottom:2px; }
+.cs-side__ghead{ display:flex; align-items:center; gap:6px; padding:5px 4px; border-radius:6px; cursor:pointer; }
+.cs-side__ghead:hover{ background:var(--clay-tint,#f3e3db); }
+.cs-side__caret{ font-family:var(--font-mono); font-size:11px; color:var(--text-muted); width:16px; text-align:center; }
+.cs-side__gname{ font-family:var(--font-serif); font-size:.98rem; font-weight:600; color:var(--text-strong); flex:1; }
+.cs-side__gcnt{ font-family:var(--font-mono); font-size:10px; color:var(--text-muted); }
+.cs-side__links{ padding:2px 0 5px 8px; display:flex; flex-direction:column; gap:1px; }
+.cs-side__link{ display:flex; align-items:center; gap:9px; padding:5px 7px; border-radius:7px; text-decoration:none; color:var(--text-body); }
+.cs-side__link:hover{ background:var(--clay-tint,#f3e3db); color:var(--clay-deep); }
+.cs-side__fav{ width:17px; height:17px; border-radius:4px; flex:none; object-fit:cover; background:var(--ivory-2,#f0eee6); display:grid; place-items:center; font-family:var(--font-sans); font-size:9px; font-weight:700; color:var(--clay-deep); overflow:hidden; }
+.cs-side__lt{ font-family:var(--font-sans); font-size:.87rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.cs-side__chips{ display:flex; flex-wrap:wrap; gap:5px; padding:0 2px; }
+.cs-side__chip{ display:inline-flex; align-items:center; gap:6px; font-family:var(--font-sans); font-size:.78rem; padding:4px 9px; border-radius:999px; border:1px solid var(--border-soft,#e0d8c9); background:var(--surface-card,#fff); color:var(--text-body); text-decoration:none; }
+.cs-side__chip:hover{ border-color:var(--clay); color:var(--clay-deep); }
+.cs-side__dot{ width:6px; height:6px; border-radius:50%; background:var(--clay); }
+</style>

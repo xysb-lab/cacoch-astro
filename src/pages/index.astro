@@ -1,9 +1,5 @@
 ---
-import { getCollection } from 'astro:content';
-
-const proposals = await getCollection('proposal');
-// Sort by created date, newest first
-proposals.sort((a, b) => (b.data.created || '').localeCompare(a.data.created || ''));
+import { proposals } from '../data/proposals';
 ---
 
 <!doctype html>
@@ -108,13 +104,13 @@ proposals.sort((a, b) => (b.data.created || '').localeCompare(a.data.created || 
     </div>
     <div class="grid">
       {proposals.map((p) => (
-        <a href={`/proposal/${p.slug}`} class="card">
-          <div class="type-tag">{p.data.type || 'proposal'}</div>
-          <h2>{p.data.title}</h2>
-          <p>{p.data.description}</p>
+        <a href={`/proposal/migrated/${p.slug}`} class="card">
+          <div class="type-tag">提案</div>
+          <h2>{p.title}</h2>
+          <p>{p.description}</p>
           <div class="meta">
-            <span>{p.data.ownerAgent || '—'}</span>
-            <span class="status">{p.data.status || '—'}</span>
+            <span>{p.ownerAgent || '—'}</span>
+            <span class="status">{p.status || '—'}</span>
           </div>
         </a>
       ))}

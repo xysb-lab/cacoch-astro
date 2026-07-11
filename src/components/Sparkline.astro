@@ -1,0 +1,52 @@
+---
+interface Props {
+  bars?: number[];
+  line?: number[];
+  trend?: 'up' | 'down' | 'flat';
+  height?: number | string;
+  className?: string;
+  style?: string;
+}
+
+const { bars = [], line, trend = "flat", height = 46, className = "", style = "", ...rest } = Astro.props;
+
+const max = Math.max(...bars, 1);
+let linePts = "", dots: number[][] = [];
+if (line && line.length) {
+  const lmax = Math.max(...line, 1), lmin = Math.min(...line, 0), rng = (lmax - lmin) || 1;
+  dots = line.map((v, i) => {
+    const x = (i / (line.length - 1)) * 100;
+    const y = 100 - ((v - lmin) / rng) * 90 - 5;
+    return [x, y];
+  });
+  linePts = dots.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" ");
+}
+
+const heightValue = typeof height === "number" ? `${height}px` : height;
+const styleString = `--cs-spark-h: ${heightValue}; ${style}`;
+const classList = ["cs-spark", `cs-spark--${trend}`, className].filter(Boolean).join(" ");
+const restProps = Object.entries(rest).map(([k, v]) => `${k}="${v}"`).join(" ");
+---
+
+<div class={classList} style={styleString} set:html={restProps}>
+  {bars.map((v) => (
+    <div class="cs-spark__bar" style={`height: ${Math.max(8, (v / max) * 100)}%`} />
+  ))}
+  {line && line.length ? (
+    <svg class="cs-spark__svg" viewBox="0 0 100 100" preserveAspectRatio="none">
+      <polyline points={linePts} fill="none" stroke="#3c6149" stroke-width="1.6" stroke-linejoin="round" />
+      {dots.map(([x, y]) => (
+        <circle cx={x.toFixed(1)} cy={y.toFixed(1)} r="2" fill="#3c6149" />
+      ))}
+    </svg>
+  ) : null}
+</div>
+
+<style>
+  .cs-spark{ position:relative; display:flex; align-items:flex-end; gap:3px; height:var(--cs-spark-h,46px); }
+  .cs-spark__bar{ flex:1; min-width:2px; border-radius:2px 2px 0 0; opacity:.9; background:var(--_b,#c9d6e0); }
+  .cs-spark--up .cs-spark__bar{ --_b:color-mix(in oklab,#a64a2c 34%,#f0eee6); }
+  .cs-spark--down .cs-spark__bar{ --_b:color-mix(in oklab,#3c6149 34%,#f0eee6); }
+  .cs-spark--flat .cs-spark__bar{ --_b:color-mix(in oklab,#4a6b7a 32%,#f0eee6); }
+  .cs-spark__svg{ position:absolute; inset:0; width:100%; height:100%; overflow:visible; pointer-events:none; }
+</style>

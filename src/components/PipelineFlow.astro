@@ -1,0 +1,31 @@
+---
+interface Step {
+  b: string;
+  s?: string;
+}
+
+interface Props {
+  steps?: Step[];
+  className?: string;
+  [key: string]: any;
+}
+
+const { steps = [], className = "", ...rest } = Astro.props;
+
+const classes = ["cs-pipe", className].filter(Boolean).join(" ");
+---
+
+<div class={classes} {...rest}>
+  {steps.map((p) => (
+    <div class="cs-pipe__step"><b>{p.b}</b>{p.s && <span>{p.s}</span>}</div>
+  ))}
+</div>
+
+<style>
+  .cs-pipe{ display:flex; gap:8px; flex-wrap:wrap; align-items:stretch; }
+  .cs-pipe__step{ flex:1; min-width:140px; background:var(--surface-card,#fff); border:1px solid var(--border-soft,#e0d8c9); border-radius:8px; padding:11px 13px; position:relative; box-shadow:var(--shadow-sm); }
+  .cs-pipe__step b{ font-family:var(--font-serif); font-size:.98rem; color:var(--text-strong); font-weight:600; display:block; }
+  .cs-pipe__step span{ font-family:var(--font-mono); font-size:.64rem; color:var(--text-muted); }
+  .cs-pipe__step:not(:last-child)::after{ content:"\2192"; position:absolute; right:-12px; top:50%; transform:translateY(-50%); color:var(--clay,#d97757); font-family:var(--font-sans); z-index:1; }
+  @media (max-width:560px){ .cs-pipe__step:not(:last-child)::after{ display:none; } }
+</style>

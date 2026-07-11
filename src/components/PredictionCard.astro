@@ -1,0 +1,84 @@
+---
+interface Props {
+  label: string;
+  when?: string;
+  time?: string;
+  direction?: 'up' | 'down' | 'flat';
+  headline: string;
+  strength?: number;
+  verifyLabel?: string;
+  verifyState?: 'pending' | 'hit' | 'miss';
+  verifyValue?: string;
+  verifyNote?: string;
+  className?: string;
+}
+
+const {
+  label,
+  when,
+  time,
+  direction = 'up',
+  headline,
+  strength,
+  verifyLabel = '盤後驗證',
+  verifyState = 'pending',
+  verifyValue = '待驗證',
+  verifyNote,
+  className = ''
+} = Astro.props;
+
+const ARROW = { up: '↑', down: '↓', flat: '→' };
+
+const mainClasses = ['cs-pred', className].filter(Boolean).join(' ');
+const arrowClasses = `cs-pred__arr cs-pred__arr--${direction}`;
+const verifyValueClasses = `cs-pred__pv cs-pred__pv--${verifyState}`;
+const strengthStyle = strength != null ? `width: ${strength}%` : '';
+---
+
+<div class={mainClasses}>
+  <div class="cs-pred__main">
+    <div class="cs-pred__top">
+      <span class="cs-pred__lab">{label}{when ? <span class="cs-pred__when">{when}</span> : null}</span>
+      {time ? <span class="cs-pred__time">{time}</span> : null}
+    </div>
+    <div class="cs-pred__dir">
+      <span class={arrowClasses}>{ARROW[direction]}</span>
+      {headline}
+      {strength != null ? (
+        <span class="cs-pred__str">訊號強度
+          <span class="cs-pred__bar"><span class="cs-pred__fill" style={strengthStyle} /></span>
+          {strength}%
+        </span>
+      ) : null}
+    </div>
+    <div class="cs-pred__reason"><slot /></div>
+  </div>
+  <div class="cs-pred__side">
+    <span class="cs-pred__pl">{verifyLabel}</span>
+    <span class={verifyValueClasses}>{verifyValue}</span>
+    {verifyNote ? <span class="cs-pred__pn">{verifyNote}</span> : null}
+  </div>
+</div>
+
+<style>
+  .cs-pred{ display:flex; gap:16px; align-items:stretch; background:var(--surface-card,#fff); border:1px solid var(--border-soft,#e0d8c9); border-left:4px solid var(--clay,#d97757); border-radius:12px; padding:16px; box-shadow:var(--shadow-sm); }
+  @media (max-width:680px){ .cs-pred{ flex-direction:column; } }
+  .cs-pred__main{ flex:1; display:flex; flex-direction:column; gap:6px; min-width:0; }
+  .cs-pred__top{ display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap; }
+  .cs-pred__lab{ font-family:var(--font-sans); font-size:.8rem; font-weight:700; letter-spacing:.03em; text-transform:uppercase; color:var(--text-strong); display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+  .cs-pred__when{ font-family:var(--font-mono); font-weight:400; font-size:.74rem; text-transform:none; color:var(--text-muted); }
+  .cs-pred__time{ font-family:var(--font-mono); font-size:.68rem; color:var(--text-dim,#9a948a); }
+  .cs-pred__dir{ font-family:var(--font-serif); font-size:1.7rem; font-weight:600; display:flex; align-items:center; gap:9px; flex-wrap:wrap; color:var(--text-strong); }
+  .cs-pred__arr{ font-size:2rem; font-family:var(--font-sans); line-height:1; }
+  .cs-pred__arr--up{ color:#a64a2c; } .cs-pred__arr--down{ color:#3c6149; } .cs-pred__arr--flat{ color:#4a6b7a; }
+  .cs-pred__str{ display:inline-flex; align-items:center; gap:6px; font-family:var(--font-sans); font-size:.74rem; font-weight:600; color:var(--text-muted); }
+  .cs-pred__bar{ display:inline-block; width:84px; height:6px; background:var(--bg-panel,#f0eee6); border-radius:3px; overflow:hidden; }
+  .cs-pred__fill{ display:block; height:100%; border-radius:3px; background:var(--clay,#d97757); }
+  .cs-pred__reason{ font-size:.86rem; line-height:1.65; color:var(--text-body); } .cs-pred__reason strong{ color:var(--text-strong); }
+  .cs-pred__side{ width:150px; flex:none; display:flex; flex-direction:column; justify-content:center; gap:6px; padding-left:16px; border-left:1px solid var(--border-soft,#e0d8c9); }
+  @media (max-width:680px){ .cs-pred__side{ width:auto; border-left:0; border-top:1px solid var(--border-soft,#e0d8c9); padding-left:0; padding-top:12px; } }
+  .cs-pred__pl{ font-family:var(--font-sans); font-size:.64rem; color:var(--text-dim,#9a948a); text-transform:uppercase; letter-spacing:.05em; }
+  .cs-pred__pv{ font-family:var(--font-serif); font-size:1.1rem; font-weight:600; }
+  .cs-pred__pv--pending{ color:var(--text-muted); } .cs-pred__pv--hit{ color:#a64a2c; } .cs-pred__pv--miss{ color:#3c6149; }
+  .cs-pred__pn{ font-size:.65rem; color:var(--text-dim,#9a948a); font-family:var(--font-mono); }
+</style>

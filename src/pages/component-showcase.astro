@@ -1,0 +1,534 @@
+---
+import AnalysisNote from '../components/AnalysisNote.astro';
+import Badge from '../components/Badge.astro';
+import BookmarkCard from '../components/BookmarkCard.astro';
+import Button from '../components/Button.astro';
+import Card from '../components/Card.astro';
+import CollapsibleCard from '../components/CollapsibleCard.astro';
+import CollapsibleSection from '../components/CollapsibleSection.astro';
+import ComparisonTable from '../components/ComparisonTable.astro';
+import CorrelationMatrix from '../components/CorrelationMatrix.astro';
+import DataCard from '../components/DataCard.astro';
+import EtymologyChain from '../components/EtymologyChain.astro';
+import ExhibitHeader from '../components/ExhibitHeader.astro';
+import FactorBars from '../components/FactorBars.astro';
+import FeatureMatrix from '../components/FeatureMatrix.astro';
+import FlowDiagram from '../components/FlowDiagram.astro';
+import FlowLayer from '../components/FlowLayer.astro';
+import FlowLegend from '../components/FlowLegend.astro';
+import FlowNode from '../components/FlowNode.astro';
+import KPICard from '../components/KPICard.astro';
+import LifecycleLane from '../components/LifecycleLane.astro';
+import PipelineFlow from '../components/PipelineFlow.astro';
+import PredictionCard from '../components/PredictionCard.astro';
+import ProsConsList from '../components/ProsConsList.astro';
+import QuadrantCard from '../components/QuadrantCard.astro';
+import SectionLabel from '../components/SectionLabel.astro';
+import Sidebar from '../components/Sidebar.astro';
+import Sparkline from '../components/Sparkline.astro';
+import StatCard from '../components/StatCard.astro';
+import StatTableCard from '../components/StatTableCard.astro';
+import StatusDot from '../components/StatusDot.astro';
+import StatusTag from '../components/StatusTag.astro';
+import SwimLane from '../components/SwimLane.astro';
+import Tag from '../components/Tag.astro';
+import TierDots from '../components/TierDots.astro';
+import VersusCard from '../components/VersusCard.astro';
+import WeekCalendar from '../components/WeekCalendar.astro';
+import WorkCard from '../components/WorkCard.astro';
+---
+
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claudestyle 元件庫 · Component Showcase</title>
+  <style>
+    :root {
+      --ivory: #faf9f5; --ivory-2: #f0eee6;
+      --clay: #d97757; --clay-deep: #a64a2c; --clay-tint: #f3e3db;
+      --slate: #141413; --slate-2: #3d3a35; --slate-3: #6b655c;
+      --white: #fff; --cactus: #d8e5df; --cactus-deep: #4f6f63;
+      --line: #e0d8c9; --radius: 10px;
+      --serif: 'Newsreader','Noto Serif TC',Georgia,serif;
+      --sans: 'Hanken Grotesk','Noto Sans TC',system-ui,sans-serif;
+    }
+    body{background:var(--ivory);font-family:var(--serif,Georgia,serif);color:var(--slate-2);margin:0}
+    .showcase-grid { padding: 40px 20px; max-width: 1400px; margin: 0 auto; }
+    .comp-card { border:1px solid var(--line);border-radius:10px;padding:20px;margin:16px; background: var(--white); }
+    .comp-label{font-family:ui-monospace,monospace;font-size:11px;color:var(--slate-3);margin-bottom:10px}
+    h1 { font-family: var(--serif); color: var(--slate); margin-bottom: 40px; }
+    h2 { font-family: var(--serif); color: var(--slate-2); margin-top: 60px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <div class="showcase-grid">
+    <h1>Claudestyle 元件庫 · Component Showcase</h1>
+
+    <h2>Core</h2>
+    <div class="comp-card">
+      <div class="comp-label">Button</div>
+      <Button tone="primary">主要按鈕</Button>
+      <Button tone="ghost">次要按鈕</Button>
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">Card</div>
+      <Card 
+        eyebrow="範例"
+        title="卡片標題"
+        description="這是一張卡片的描述內容"
+        status="進行中"
+        date="2026-07-11"
+        tags={["設計", "開發"]}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">SectionLabel</div>
+      <SectionLabel label="區段標籤" />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">Tag</div>
+      <Tag tone="clay">陶土色標籤</Tag>
+      <Tag tone="cactus">仙人掌標籤</Tag>
+      <Tag tone="default">預設標籤</Tag>
+    </div>
+
+    <h2>Status</h2>
+    <div class="comp-card">
+      <div class="comp-label">Badge</div>
+      <Badge tone="official" />
+      <Badge tone="etymology" />
+      <Badge tone="speculation" />
+      <Badge tone="clay" />
+      <Badge tone="cactus" />
+      <Badge tone="active" />
+      <Badge tone="default" />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">StatusDot</div>
+      <StatusDot status="ok" chip={false} />
+      <StatusDot status="warn" chip={false} />
+      <StatusDot status="info" chip={false} />
+      <StatusDot status="ok" chip={true} />
+      <StatusDot status="warn" chip={true} />
+      <StatusDot status="info" chip={true} />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">StatusTag</div>
+      <StatusTag status="ok" />
+      <StatusTag status="half" />
+      <StatusTag status="no" />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">TierDots</div>
+      <TierDots level={3} max={4} label="等級指示器" />
+      <TierDots level={2} max={5} restricted={true} label="限制等級" />
+    </div>
+
+    <h2>Stats/Data</h2>
+    <div class="comp-card">
+      <div class="comp-label">DataCard</div>
+      <DataCard 
+        id="data-card-1"
+        variant="metric"
+        title="流量數據"
+        time="今日"
+        num="1,234"
+        unit="次"
+        trend="up"
+        spark={[10, 15, 12, 18, 14, 20, 16]}
+        line={true}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">FactorBars</div>
+      <FactorBars 
+        factors={[
+          { label: "技術", value: 85 },
+          { label: "設計", value: 72 },
+          { label: "產品", value: 65 },
+          { label: "行銷", value: 58 }
+        ]}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">KPICard</div>
+      <KPICard 
+        items={[
+          { label: "用戶增長", value: "+12.5%", change: "+2.3%", trend: "up" },
+          { label: "留存率", value: "68.2%", change: "-1.1%", trend: "down" },
+          { label: "活躍度", value: "45.8%", change: "0%", trend: "flat" }
+        ]}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">PredictionCard</div>
+      <PredictionCard 
+        label="技術趨勢"
+        when="2026 Q3"
+        time="7月11日"
+        direction="up"
+        headline="AI 驅動的開發工具將成主流"
+        strength={85}
+        verifyLabel="驗證狀態"
+        verifyState="pending"
+        verifyValue="待觀察"
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">Sparkline</div>
+      <Sparkline 
+        bars={[8, 12, 6, 15, 9, 11, 14, 7, 13, 10]}
+        trend="up"
+        height={46}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">StatCard</div>
+      <StatCard 
+        label="總訪問量"
+        value="128,456"
+        sub="較上週 +8.3%"
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">StatTableCard</div>
+      <StatTableCard 
+        title="性能指標"
+        sub="最新數據"
+        rows={[
+          { lbl: "加載時間", sub: "首頁", v: "1.2s", c: "good", trend: "down" },
+          { lbl: "響應時間", sub: "API", v: "85ms", c: "good", trend: "down" },
+          { lbl: "錯誤率", sub: "系統", v: "0.02%", c: "warn", trend: "up" }
+        ]}
+      />
+    </div>
+
+    <h2>Compare</h2>
+    <div class="comp-card">
+      <div class="comp-label">ComparisonTable</div>
+      <ComparisonTable 
+        left={{
+          title: "選項 A",
+          items: [
+            { label: "成本", value: "$500" },
+            { label: "時間", value: "2 週" },
+            { label: "品質", value: "中等" }
+          ]
+        }}
+        right={{
+          title: "選項 B",
+          items: [
+            { label: "成本", value: "$800" },
+            { label: "時間", value: "4 週" },
+            { label: "品質", value: "優良" }
+          ]
+        }}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">FeatureMatrix</div>
+      <FeatureMatrix 
+        featLabel="功能"
+        options={[
+          { id: "opt1", name: "方案一", rec: true },
+          { id: "opt2", name: "方案二" },
+          { id: "opt3", name: "方案三" }
+        ]}
+        rows={[
+          { feat: "即時通訊", marks: { opt1: "y", opt2: "y", opt3: "p" } },
+          { feat: "檔案分享", marks: { opt1: "y", opt2: "n", opt3: "y" } },
+          { feat: "API 整合", marks: { opt1: "p", opt2: "y", opt3: "y" } }
+        ]}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">ProsConsList</div>
+      <ProsConsList 
+        pros={["速度快", "易於使用", "成本低廉"]}
+        cons={["功能有限", "客製化不足", "依賴外部服務"]}
+        proLabel="優點 Pros"
+        conLabel="缺點 Cons"
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">VersusCard</div>
+      <VersusCard 
+        options={[
+          { 
+            name: "方案 A",
+            rec: true,
+            sub: "推薦選擇",
+            rows: [
+              { k: "成本", v: "$500" },
+              { k: "時間", v: "2週" }
+            ]
+          },
+          { 
+            name: "方案 B",
+            sub: "替代選擇",
+            rows: [
+              { k: "成本", v: "$800" },
+              { k: "時間", v: "4週" }
+            ]
+          }
+        ]}
+      />
+    </div>
+
+    <h2>Flow</h2>
+    <div class="comp-card">
+      <div class="comp-label">FlowDiagram</div>
+      <FlowDiagram 
+        title="開發流程"
+        layers={[
+          { label: "需求", nodes: ["需求分析", "用戶研究", "功能定義"] },
+          { label: "設計", nodes: ["UI/UX設計", "原型製作", "設計審核"] },
+          { label: "開發", nodes: ["前端開發", "後端開發", "測試驗證"] }
+        ]}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">FlowLayer</div>
+      <FlowLayer 
+        label="需求層"
+        showLabel={true}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">FlowLegend</div>
+      <FlowLegend 
+        items={[
+          { kind: "complete", label: "已完成" },
+          { kind: "active", label: "進行中" },
+          { kind: "pending", label: "待開始" }
+        ]}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">FlowNode</div>
+      <FlowNode 
+        icon="📋"
+        title="需求分析"
+        sub="第一階段"
+        accent="clay"
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">PipelineFlow</div>
+      <PipelineFlow 
+        steps={[
+          { b: "收集數據", s: "Data" },
+          { b: "處理分析", s: "Process" },
+          { b: "產出報告", s: "Report" }
+        ]}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">SwimLane</div>
+      <SwimLane 
+        lanes={[
+          { 
+            label: "前端",
+            nodes: [
+              { name: "UI開發", accent: true },
+              { name: "測試" },
+              { name: "部署" }
+            ]
+          },
+          { 
+            label: "後端",
+            nodes: [
+              { name: "API設計" },
+              { name: "資料庫" },
+              { name: "測試" }
+            ]
+          }
+        ]}
+        connector="→"
+      />
+    </div>
+
+    <h2>Exhibition/Layout</h2>
+    <div class="comp-card">
+      <div class="comp-label">AnalysisNote</div>
+      <AnalysisNote 
+        title="市場分析筆記"
+        tags={[{ label: "研究" }, { label: "數據" }]}
+        accent="clay"
+        points={[
+          "第一項重點觀察",
+          "第二項關鍵發現",
+          "第三項重要結論"
+        ]}
+        more="查看完整分析報告"
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">CollapsibleCard</div>
+      <CollapsibleCard 
+        title="可折疊卡片"
+        date="2026-07-11"
+        tier="l2"
+        body={[
+          "第一段內容",
+          "第二段內容",
+          "第三段內容"
+        ]}
+        defaultCollapsed={false}
+        pinned={false}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">CollapsibleSection</div>
+      <details>
+        <CollapsibleSection label="可折疊區段" open={true} />
+        <div style="padding: 10px; background: var(--ivory-2); border-radius: 8px;">
+          這是區段的詳細內容
+        </div>
+      </details>
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">EtymologyChain</div>
+      <EtymologyChain 
+        steps={[
+          { term: "design", lang: "English", gloss: "設計" },
+          { term: "designare", lang: "Latin", gloss: "標記、規劃", accent: true },
+          { term: "de-", lang: "Latin", gloss: "從" },
+          { term: "signare", lang: "Latin", gloss: "標記" }
+        ]}
+        arrow="→"
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">ExhibitHeader</div>
+      <ExhibitHeader 
+        title="展覽標題"
+        description="這是一個展示內容的描述文字，用來解釋展覽的主題和目的"
+        eyebrow="特別展覽"
+        status="開幕中"
+        tags={[{ label: "設計" }, { label: "創新" }]}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">QuadrantCard</div>
+      <QuadrantCard 
+        title="四象限分析"
+        sub="市場定位"
+        cells={[
+          { lbl: "高成本/高收益", v: "策略區", hot: true },
+          { lbl: "低成本/低收益", v: "維持區", hot: false },
+          { lbl: "高成本/低收益", v: "風險區", hot: false },
+          { lbl: "低成本/高收益", v: "優勢區", hot: true }
+        ]}
+      />
+    </div>
+
+    <h2>Lifecycle</h2>
+    <div class="comp-card">
+      <div class="comp-label">LifecycleLane</div>
+      <LifecycleLane 
+        items={[
+          { 
+            title: "需求分析",
+            desc: "收集並整理用戶需求",
+            status: "done",
+            tags: ["完成"]
+          },
+          { 
+            title: "設計階段",
+            desc: "UI/UX 設計與原型製作",
+            status: "active",
+            tags: ["進行中"]
+          },
+          { 
+            title: "開發實作",
+            desc: "前端與後端開發",
+            status: "pending",
+            tags: ["待開始"]
+          }
+        ]}
+      />
+    </div>
+
+    <h2>Correlation</h2>
+    <div class="comp-card">
+      <div class="comp-label">CorrelationMatrix</div>
+      <CorrelationMatrix 
+        headers={["A", "B", "C", "D"]}
+        rows={[
+          [1.00, 0.85, 0.45, -0.65],
+          [0.85, 1.00, 0.32, -0.48],
+          [0.45, 0.32, 1.00, -0.25],
+          [-0.65, -0.48, -0.25, 1.00]
+        ]}
+        mode="corr"
+      />
+    </div>
+
+    <h2>Site</h2>
+    <div class="comp-card">
+      <div class="comp-label">BookmarkCard</div>
+      <BookmarkCard 
+        name="有用的資源"
+        desc="這是一個重要的參考網站"
+        url="https://example.com"
+        need="A"
+        defaultOpen={false}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">Sidebar</div>
+      <Sidebar 
+        brand="我的網站"
+        groups={[
+          { 
+            name: "主要內容",
+            links: [
+              { title: "首頁", url: "/" },
+              { title: "關於我們", url: "/about" },
+              { title: "聯絡方式", url: "/contact" }
+            ]
+          }
+        ]}
+        pinned={[
+          { title: "搜尋", url: "/search" }
+        ]}
+        recent={[
+          { title: "最新文章", url: "/latest" }
+        ]}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">WeekCalendar</div>
+      <WeekCalendar 
+        today="2026-07-11"
+        days={7}
+        maxPerCell={3}
+        events={{
+          "2026-07-11": [
+            { tier: "l1", time: "09:00", title: "團隊會議" },
+            { tier: "l2", time: "14:00", title: "程式審查" }
+          ],
+          "2026-07-12": [
+            { tier: "l1", time: "10:00", title: "產品發布" }
+          ]
+        }}
+      />
+    </div>
+    <div class="comp-card">
+      <div class="comp-label">WorkCard</div>
+      <WorkCard 
+        title="專案任務"
+        body="完成核心功能的開發與測試"
+        meta="優先級：高"
+        status="進行中"
+        statusText="預計本週完成"
+      />
+    </div>
+
+    <h2>Misc</h2>
+  </div>
+</body>
+</html>

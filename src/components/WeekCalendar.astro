@@ -1,0 +1,169 @@
+---
+interface Props {
+  today?: string;
+  days?: number;
+  maxPerCell?: number;
+  events?: Record<string, Array<{tier?: string; time: string; title: string}>>;
+  onDayClick?: (key: string) => void;
+  onEventClick?: (event: any, key: string) => void;
+  className?: string;
+}
+
+const {
+  today = `${new Date().getFullYear()}-${String(new Date().getMonth() + 1).padStart(2, '0')}-${String(new Date().getDate()).padStart(2, '0')}`,
+  days = 9,
+  maxPerCell = 3,
+  events = {},
+  onDayClick,
+  onEventClick,
+  className = ""
+} = Astro.props;
+
+const WD = ["週日", "週一", "週二", "週三", "週四", "週五", "週六"];
+const pad = (n: any) => String(n).padStart(2, "0");
+const fmtKey = (d: Date) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const fmtMD = (d: Date) => `${d.getMonth() + 1}/${d.getDate()}`;
+
+function parseDate(s: string) {
+  const [y, m, d] = s.split("-").map(Number);
+  return new Date(y, m - 1, d);
+}
+
+const start = parseDate(today);
+const list = Array.from({ length: days }, (_, i) => {
+  const dt = new Date(start);
+  dt.setDate(start.getDate() + i);
+  return dt;
+});
+---
+
+<div class={["cs-wc", className].filter(Boolean).join(" ")}>
+  <div class="cs-wc__grid">
+    {list.map((dt, i) => {
+      const key = fmtKey(dt);
+      const isToday = i === 0;
+      const evs = events[key] || [];
+      const shown = evs.slice(0, maxPerCell);
+      const extra = evs.length - shown.length;
+      return (
+        <div class={"cs-wc__cell" + (isToday ? " cs-wc__cell--today" : "")}>
+          <div class="cs-wc__head">
+            {isToday ? <span class="cs-wc__pin" aria-hidden="true">📌</span> : null}
+            <span class="cs-wc__wd">{WD[dt.getDay()]}</span>
+            <span class="cs-wc__date">{fmtMD(dt)}</span>
+            {isToday ? <span class="cs-wc__todaytag">今天</span> : null}
+          </div>
+          {evs.length === 0 ? (
+            <div class="cs-wc__events"><span class="cs-wc__empty">無事件</span></div>
+          ) : (
+            <>
+              <div class="cs-wc__events">
+                {shown.map((e, j) => (
+                  <a
+                    class={"cs-wc__ev cs-wc__ev--" + (e.tier || "L1").toLowerCase()}
+                    href={"#" + key}
+                    data-event-click
+                  >
+                    <span class="cs-wc__tier">{e.tier || "L1"}</span>
+                    <span class="cs-wc__time">{e.time}</span>
+                    <span class="cs-wc__title">{e.title}</span>
+                  </a>
+                ))}
+              </div>
+                {extra > 0 ? (
+                  <div class="cs-wc__more" data-more-click data-key={key}>
+                    另有 <b>{extra}</b> 筆，點入日視角 →
+</div>
+
+<script>
+  const { onEventClick, onDayClick } = Astro.props;
+  
+  document.querySelectorAll('[data-event-click]').forEach((a) => {
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const key = a.getAttribute('href')?.substring(1) || '';
+      if (onEventClick) {
+        onEventClick(e, key);
+      }
+    });
+  });
+  
+  document.querySelectorAll('[data-more-click]').forEach((div) => {
+    div.addEventListener('click', () => {
+      const key = div.getAttribute('data-key') || '';
+      if (onDayClick) {
+        onDayClick(key);
+      }
+    });
+  });
+</script>
+                ) : null}
+            </>
+          )}
+        </div>
+      );
+    })}
+  </div>
+</div>
+
+<style>
+  .cs-wc{ font-family:var(--font-serif); color:var(--text-body); }
+
+  /* event impact tiers — scoped fallbacks so the component is self-sufficient */
+  .cs-wc{
+    --wc-l1:#4f6f63; --wc-l1-fill:#e4ece8;
+    --wc-l2:#9c6b3f; --wc-l2-fill:#efe4d6;
+    --wc-l3:#a64a2c; --wc-l3-fill:#f3e3db;
+    --wc-cell-bg:var(--ivory-2); --wc-cell-bd:#e0d8c9;
+    --wc-today-bg:#fcf2ec; --wc-today-bd:var(--clay); --wc-today-ring:var(--clay-tint);
+    --wc-ev-bg:var(--white); --wc-ev-bd:#ece4d6;
+  }
+  [data-theme="dark"] .cs-wc{
+    --wc-l1:#7fa394; --wc-l1-fill:#22302b;
+    --wc-l2:#c79a63; --wc-l2-fill:#33271a;
+    --wc-l3:#e0875f; --wc-l3-fill:#3a261c;
+    --wc-cell-bg:#221b16; --wc-cell-bd:#332a22;
+    --wc-today-bg:#2c2014; --wc-today-bd:#d98a5c; --wc-today-ring:rgba(217,138,92,.12);
+    --wc-ev-bg:#2a2119; --wc-ev-bd:#3a2f25;
+  }
+
+  .cs-wc__grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  @media (max-width:880px){ .cs-wc__grid{ grid-template-columns:repeat(2,1fr); } }
+  @media (max-width:600px){ .cs-wc__grid{ grid-template-columns:1fr; } }
+
+  .cs-wc__cell{
+    background:var(--wc-cell-bg); border:1px solid var(--wc-cell-bd);
+    border-radius:var(--radius-md,12px); padding:14px 14px 12px; min-height:158px;
+    display:flex; flex-direction:column; gap:9px;
+    transition:transform var(--dur,200ms) var(--ease-out), box-shadow var(--dur,200ms) var(--ease-out), border-color var(--dur,200ms) var(--ease-out);
+  }
+  .cs-wc__cell:hover{ transform:translateY(-2px); box-shadow:var(--shadow-sm); border-color:var(--clay-tint-2); }
+  .cs-wc__cell--today{ background:var(--wc-today-bg); border:2px solid var(--wc-today-bd); box-shadow:0 0 0 4px var(--wc-today-ring); }
+
+  .cs-wc__head{ display:flex; align-items:center; gap:7px; }
+  .cs-wc__pin{ color:var(--clay); font-size:13px; line-height:1; }
+  .cs-wc__wd{ font-family:var(--font-sans); font-size:12px; font-weight:600; letter-spacing:.04em; color:var(--text-muted); }
+  .cs-wc__date{ font-family:var(--font-serif); font-size:16px; font-weight:600; color:var(--text-strong); }
+  .cs-wc__cell--today .cs-wc__wd, .cs-wc__cell--today .cs-wc__date{ color:var(--clay-deep); }
+  .cs-wc__todaytag{ margin-left:auto; font-family:var(--font-sans); font-size:10.5px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--clay-deep); }
+
+  .cs-wc__events{ display:flex; flex-direction:column; gap:6px; flex:1; }
+  .cs-wc__ev{
+    display:flex; align-items:center; gap:8px; text-decoration:none;
+    background:var(--wc-ev-bg); border:1px solid var(--wc-ev-bd);
+    border-radius:7px; padding:6px 9px; cursor:pointer;
+    transition:border-color var(--dur,200ms) var(--ease-out);
+  }
+  .cs-wc__ev:hover{ border-color:var(--clay); }
+  .cs-wc__tier{ flex:none; font-family:var(--font-mono); font-size:10px; font-weight:700; padding:2px 6px; border-radius:var(--radius-full,999px); color:var(--_tc); background:var(--_tf); border:1px solid color-mix(in oklab, var(--_tc) 30%, transparent); }
+  .cs-wc__ev--l1{ --_tc:var(--wc-l1); --_tf:var(--wc-l1-fill); }
+  .cs-wc__ev--l2{ --_tc:var(--wc-l2); --_tf:var(--wc-l2-fill); }
+  .cs-wc__ev--l3{ --_tc:var(--wc-l3); --_tf:var(--wc-l3-fill); }
+  .cs-wc__time{ flex:none; font-family:var(--font-mono); font-size:12px; font-weight:700; color:var(--_tc); }
+  .cs-wc__title{ font-family:var(--font-serif); font-size:13.5px; color:var(--text-body); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+
+  .cs-wc__empty{ font-family:var(--font-sans); font-size:12.5px; color:var(--text-muted); }
+  .cs-wc__more{ font-family:var(--font-sans); font-size:11.5px; color:var(--text-muted); border-top:1px solid var(--wc-cell-bd); padding-top:7px; cursor:pointer; transition:color var(--dur,200ms) var(--ease-out); }
+  .cs-wc__more:hover{ color:var(--clay-deep); }
+  .cs-wc__more b{ color:var(--clay-deep); font-weight:600; }
+</style>

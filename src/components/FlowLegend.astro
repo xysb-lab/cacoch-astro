@@ -1,0 +1,37 @@
+---
+interface Props {
+  items?: Array<{
+    kind: string;
+    label: string;
+  }>;
+  className?: string;
+  [key: string]: any;
+}
+
+const { items = [], className = "", ...rest } = Astro.props;
+const combinedClasses = [`cs-flegend`, className].filter(Boolean).join(" ");
+---
+
+<div class={combinedClasses} {...rest}>
+  {
+    items.map((L) => {
+      const dashed = L.kind === "dashed";
+      const c = dashed ? "#8a8275" : "#a64a2c";
+      const strokeDasharray = dashed ? "5 4" : undefined;
+      return (
+        <span class="cs-flegend__i">
+          <svg width="34" height="10" aria-hidden="true">
+            <line x1="1" y1="5" x2="27" y2="5" stroke={c} stroke-width="2" stroke-dasharray={strokeDasharray} />
+            <path d={`M27 1 L33 5 L27 9 Z`} fill={c} />
+          </svg>
+          {L.label}
+        </span>
+      );
+    })
+  }
+</div>
+
+<style>
+  .cs-flegend{ display:flex; gap:20px; flex-wrap:wrap; margin-top:16px; padding-top:14px; border-top:1px solid var(--border-soft,#e0d8c9); }
+  .cs-flegend__i{ display:flex; align-items:center; gap:9px; font-family:var(--font-sans); font-size:.8rem; color:var(--text-body); }
+</style>

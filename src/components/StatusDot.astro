@@ -1,0 +1,96 @@
+---
+type Status = 'ok' | 'warn' | 'info';
+
+interface Props {
+  status?: Status;
+  chip?: boolean;
+  className?: string;
+}
+
+const { status = 'info', chip = false, className = '', ...rest } = Astro.props;
+
+const baseClass = chip ? 'cs-schip' : 'cs-sdot';
+const statusClass = `${baseClass}--${status}`;
+const cls = [baseClass, statusClass, className].filter(Boolean).join(' ');
+
+const LABELS: Record<Status, string> = {
+  ok: '已驗證',
+  warn: '待複核',
+  info: '資訊'
+};
+
+const label = LABELS[status] || status;
+---
+
+<span class={cls} {...rest}>
+  <slot>{label}</slot>
+</span>
+
+<style>
+  .cs-sdot {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-family: var(--font-sans);
+    font-size: .78rem;
+    color: var(--text-body);
+  }
+  .cs-sdot::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex: none;
+    background: var(--_c);
+  }
+  .cs-sdot--ok {
+    --_c: #4f6f63;
+  }
+  .cs-sdot--warn {
+    --_c: #8a7d62;
+  }
+  .cs-sdot--info {
+    --_c: #5a7c8a;
+  }
+  .cs-schip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-sans);
+    font-size: .66rem;
+    font-weight: 700;
+    letter-spacing: .04em;
+    padding: 2px 9px;
+    border-radius: 999px;
+    color: var(--_c);
+    background: var(--_bg);
+  }
+  .cs-schip::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--_c);
+  }
+  .cs-schip--ok {
+    --_c: #4f6f63;
+    --_bg: #e4ece8;
+  }
+  .cs-schip--warn {
+    --_c: #8a7d62;
+    --_bg: #efe8d8;
+  }
+  .cs-schip--info {
+    --_c: #5a7c8a;
+    --_bg: #e1ecef;
+  }
+  :global([data-theme="dark"]) .cs-schip--ok {
+    --_bg: #22302b;
+  }
+  :global([data-theme="dark"]) .cs-schip--warn {
+    --_bg: #2c2618;
+  }
+  :global([data-theme="dark"]) .cs-schip--info {
+    --_bg: #1e2a2f;
+  }
+</style>

@@ -1,0 +1,48 @@
+---
+interface Props {
+  label?: string | null;
+  value: string;
+  sub?: string | null;
+  className?: string;
+  [key: string]: any;
+}
+
+const { label, value, sub, className = "", ...rest } = Astro.props;
+const allClassNames = ["cs-stat", className].filter(Boolean).join(" ");
+---
+
+<div class={allClassNames} {...rest}>
+  {label != null ? <div class="cs-stat__lbl">{label}</div> : null}
+  <div class="cs-stat__num">{value}</div>
+  {sub != null ? <div class="cs-stat__sub">{sub}</div> : null}
+</div>
+
+<style>
+  .cs-stat {
+    background: var(--surface-card, #fff);
+    border: 1px solid var(--border-soft, #e0d8c9);
+    border-radius: 12px;
+    padding: 16px 18px;
+    box-shadow: var(--shadow-sm);
+  }
+  .cs-stat__lbl {
+    font-family: var(--font-sans);
+    font-size: .74rem;
+    font-weight: 600;
+    letter-spacing: .04em;
+    color: var(--text-muted);
+  }
+  .cs-stat__num {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    font-size: 2.1rem;
+    color: var(--text-strong);
+    line-height: 1.1;
+    margin: 4px 0 3px;
+  }
+  .cs-stat__sub {
+    font-family: var(--font-mono);
+    font-size: .68rem;
+    color: var(--text-muted);
+  }
+</style>

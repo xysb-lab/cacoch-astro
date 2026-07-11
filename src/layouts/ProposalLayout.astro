@@ -547,52 +547,54 @@ const {
       // ── AI Widget ──
       const aiToggle = document.getElementById('aiToggle');
       const aiPanel = document.getElementById('aiPanel');
-      const aiInput = document.getElementById('aiInput');
+      const aiInput = document.getElementById('aiInput') as HTMLInputElement | null;
       const aiAnswer = document.getElementById('aiAnswer');
 
-      aiToggle.addEventListener('click', () => {
-        aiPanel.classList.toggle('open');
-        if (aiPanel.classList.contains('open')) {
-          aiInput.focus();
-        }
-      });
-
-      aiInput.addEventListener('keydown', async (e) => {
-        if (e.key !== 'Enter' || !aiInput.value.trim()) return;
-        const question = aiInput.value.trim();
-        aiAnswer.innerHTML = '<div class="loading">思考中…</div>';
-
-        // Try CF Workers AI endpoint if available
-        try {
-          const res = await fetch('/api/ask', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              question,
-              context: document.title + ' — ' + (document.querySelector('.article')?.textContent?.substring(0, 2000) || ''),
-            }),
-          });
-          if (res.ok) {
-            const data = await res.json();
-            aiAnswer.textContent = data.answer || '無法回答';
-          } else {
-            throw new Error('API unavailable');
+      if (aiToggle && aiPanel && aiInput && aiAnswer) {
+        aiToggle.addEventListener('click', () => {
+          aiPanel.classList.toggle('open');
+          if (aiPanel.classList.contains('open')) {
+            aiInput.focus();
           }
-        } catch {
-          // Fallback: extract relevant text from page
-          const article = document.querySelector('.article');
-          if (article) {
-            const text = article.textContent || '';
-            const words = question.split(/\s+/).filter((w) => w.length > 1);
-            const found = words.some((w) => text.includes(w));
-            aiAnswer.textContent = found
-              ? '找到相關內容，請參考上方文章段落。'
-              : '此問題未在當前提案中直接提及。請試著在頁面中搜尋關鍵字。';
-          } else {
-            aiAnswer.textContent = '無法取得頁面內容進行分析。';
+        });
+
+        aiInput.addEventListener('keydown', async (e) => {
+          if (e.key !== 'Enter' || !aiInput.value.trim()) return;
+          const question = aiInput.value.trim();
+          aiAnswer.innerHTML = '<div class="loading">思考中…</div>';
+
+          // Try CF Workers AI endpoint if available
+          try {
+            const res = await fetch('/api/ask', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                question,
+                context: document.title + ' — ' + (document.querySelector('.article')?.textContent?.substring(0, 2000) || ''),
+              }),
+            });
+            if (res.ok) {
+              const data = await res.json();
+              aiAnswer.textContent = data.answer || '無法回答';
+            } else {
+              throw new Error('API unavailable');
+            }
+          } catch {
+            // Fallback: extract relevant text from page
+            const article = document.querySelector('.article');
+            if (article) {
+              const text = article.textContent || '';
+              const words = question.split(/\s+/).filter((w) => w.length > 1);
+              const found = words.some((w) => text.includes(w));
+              aiAnswer.textContent = found
+                ? '找到相關內容，請參考上方文章段落。'
+                : '此問題未在當前提案中直接提及。請試著在頁面中搜尋關鍵字。';
+            } else {
+              aiAnswer.textContent = '無法取得頁面內容進行分析。';
+            }
           }
-        }
-      });
+        });
+      }
     </script>
   </body>
 </html>

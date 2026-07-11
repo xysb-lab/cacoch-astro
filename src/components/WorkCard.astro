@@ -1,0 +1,53 @@
+---
+interface Props {
+  title: string;
+  body?: string;
+  meta?: string;
+  status?: string;
+  statusText?: string;
+  className?: string;
+}
+
+const { title, body, meta, status, statusText, className = "", ...rest } = Astro.props;
+const classNames = ["cs-work", className].filter(Boolean).join(" ");
+---
+
+<div class={classNames} {...rest}>
+  <b class="cs-work__title">{title}</b>
+  {body && <p class="cs-work__p">{body}</p>}
+  {meta && <span class="cs-work__m">{meta}</span>}
+  {status && <slot name="status-tag">{statusText}</slot>}
+</div>
+
+<style>
+  .cs-work {
+    background: var(--surface-card, #fff);
+    border: 1px solid var(--border-hair, #9a938726);
+    border-radius: 8px;
+    padding: 12px 13px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-height: 120px;
+    box-shadow: var(--shadow-sm);
+  }
+  .cs-work__title {
+    font-family: var(--font-serif);
+    font-size: 1.05rem;
+    color: var(--text-strong);
+    font-weight: 600;
+  }
+  .cs-work__p {
+    font-size: .88rem;
+    color: var(--text-body);
+  }
+  .cs-work__m {
+    font-family: var(--font-mono);
+    font-size: .68rem;
+    color: var(--text-muted);
+  }
+  .cs-work :global(.cs-stag) {
+    align-self: flex-start;
+    margin-top: auto;
+  }
+</style>

@@ -1,0 +1,63 @@
+---
+interface Feature {
+  feat: string;
+  marks?: Record<string, 'y' | 'p' | 'n'>;
+}
+
+interface Option {
+  id: string;
+  name: string;
+  rec?: boolean;
+}
+
+interface Props {
+  featLabel?: string;
+  options?: Option[];
+  rows?: Feature[];
+  class?: string;
+}
+
+const {
+  featLabel = "功能",
+  options = [],
+  rows = [],
+  class: className = ""
+} = Astro.props;
+
+const GLYPH = { y: "✓", p: "◐", n: "✗" };
+---
+
+<div class={["cs-fm-wrap", className].filter(Boolean).join(" ")}>
+  <table class="cs-fm">
+    <colgroup>
+      <col />
+      {options.map((o) => <col class={o.rec ? "cs-rec" : ""} />)}
+    </colgroup>
+    <thead>
+      <tr><th>{featLabel}</th>{options.map((o) => <th class={o.rec ? "cs-rec" : ""}>{o.name}</th>)}</tr>
+    </thead>
+    <tbody>
+      {rows.map((r) => (
+        <tr>
+          <td>{r.feat}</td>
+          {options.map((o) => {
+            const m = (r.marks && r.marks[o.id]) || "n";
+            return <td class={o.rec ? "cs-rec" : ""}><span class={"cs-fm__dot " + m}>{GLYPH[m]}</span></td>;
+          })}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<style>
+  .cs-fm-wrap{ overflow-x:auto; border:1px solid var(--border-soft,#e0d8c9); border-radius:12px; background:var(--surface-card,#fff); box-shadow:var(--shadow-sm); }
+  .cs-fm{ width:100%; border-collapse:separate; border-spacing:0; min-width:480px; }
+  .cs-fm th,.cs-fm td{ padding:9px 12px; border-bottom:1px solid var(--border-hair,#9a938726); font-size:.88rem; text-align:center; }
+  .cs-fm th:first-child,.cs-fm td:first-child{ text-align:left; font-family:var(--font-serif); font-weight:600; color:var(--text-strong); white-space:nowrap; }
+  .cs-fm thead th{ background:var(--head-bg,#efe9dd); font-family:var(--font-sans); font-size:.78rem; font-weight:700; }
+  .cs-fm tbody tr:last-child td{ border-bottom:0; }
+  .cs-fm__dot{ font-size:1rem; }
+  .cs-fm__dot.y{ color:#3c6149; } .cs-fm__dot.n{ color:var(--border-soft,#e0d8c9); } .cs-fm__dot.p{ color:#d4a27f; }
+  .cs-fm col.cs-rec,.cs-fm td.cs-rec,.cs-fm th.cs-rec{ background:var(--rec-bg,#fcf2ec); }
+</style>

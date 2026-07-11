@@ -1,0 +1,102 @@
+---
+interface Props {
+  name: string;
+  desc?: string;
+  url?: string;
+  need?: 'A' | 'B';
+  defaultOpen?: boolean;
+  open?: boolean;
+  className?: string;
+}
+
+const { 
+  name, 
+  desc, 
+  url, 
+  need = 'A', 
+  defaultOpen = false, 
+  open = undefined,
+  className = ''
+} = Astro.props;
+
+// Helper functions
+const host = (u: string | undefined) => {
+  if (!u) return '';
+  try { 
+    return new URL(u).hostname; 
+  } catch(e) { 
+    return ''; 
+  }
+};
+
+const letter = (t: string) => (t || '?').trim().charAt(0).toUpperCase();
+
+const h = host(url);
+const initialOpen = open !== undefined ? open : defaultOpen;
+const needClass = `cs-bk__need--${need === 'B' ? 'B' : 'A'}`;
+const needLabel = need === 'B' ? '自用 B' : '公开 A';
+const favUrl = h ? `https://www.google.com/s2/favicons?domain=${h}&sz=32` : '';
+---
+
+<div class={`cs-bk ${className}`} data-open={String(initialOpen)}>
+  <div class="cs-bk__top">
+    <span class="cs-bk__fav">
+      {favUrl ? <img src={favUrl} width="18" height="18" alt="" /> : letter(name)}
+    </span>
+    <span class="cs-bk__name">{name}</span>
+    <a class="cs-bk__open" href={url || '#'} target="_blank" rel="noopener">↗</a>
+    <button class="cs-bk__caret" aria-expanded={initialOpen} data-toggle>{initialOpen ? '▾' : '▸'}</button>
+  </div>
+  {initialOpen && (
+    <div class="cs-bk__body">
+      {desc && <div class="cs-bk__desc">{desc}</div>}
+      <div class="cs-bk__meta">
+        <span class={`cs-bk__need ${needClass}`}>{needLabel}</span>
+        {url && <span class="cs-bk__url">{url}</span>}
+      </div>
+    </div>
+  )}
+</div>
+
+<script>
+  const buttons = document.querySelectorAll('[data-toggle]');
+  buttons.forEach((button) => {
+    button.addEventListener('click', (e) => {
+      const card = (e.target as HTMLElement).closest('[data-open]');
+      if (card) {
+        const isOpen = card.getAttribute('data-open') === 'true';
+        card.setAttribute('data-open', String(!isOpen));
+        (e.target as HTMLElement).setAttribute('aria-expanded', String(!isOpen));
+        (e.target as HTMLElement).textContent = !isOpen ? '▾' : '▸';
+      }
+    });
+  });
+  
+  // Handle image errors
+  const favIcons = document.querySelectorAll('.cs-bk__fav img');
+  favIcons.forEach((img) => {
+    img.addEventListener('error', (e) => {
+      const card = (e.target as HTMLElement).closest('.cs-bk');
+      const name = card?.querySelector('.cs-bk__name')?.textContent || '?';
+      (e.target as HTMLElement).replaceWith(document.createTextNode(name.charAt(0).toUpperCase()));
+    });
+  });
+</script>
+
+<style>
+  .cs-bk{ background:var(--surface-card,#fff); border:1px solid var(--card-bd,#ece4d6); border-radius:8px; padding:8px 10px; box-shadow:var(--shadow-sm); }
+  .cs-bk__top{ display:flex; align-items:center; gap:7px; }
+  .cs-bk__fav{ width:18px; height:18px; border-radius:4px; flex:none; object-fit:cover; background:var(--ivory-2,#f0eee6); display:grid; place-items:center; font-family:var(--font-sans); font-size:10px; font-weight:700; color:var(--clay-deep); overflow:hidden; }
+  .cs-bk__name{ font-family:var(--font-serif); font-weight:600; font-size:1rem; color:var(--text-strong); flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .cs-bk__open{ color:var(--clay-deep); text-decoration:none; font-size:.78rem; font-family:var(--font-sans); font-weight:600; border:1px solid var(--clay-tint-2,#ecd2c6); border-radius:4px; padding:1px 7px; }
+  .cs-bk__open:hover{ background:var(--clay-tint,#f3e3db); }
+  .cs-bk__caret{ cursor:pointer; border:0; background:none; font-family:var(--font-mono); font-size:.72rem; color:var(--text-muted); padding:2px 4px; }
+  .cs-bk__caret:hover{ color:var(--clay-deep); }
+  .cs-bk__body{ margin-top:6px; }
+  .cs-bk__desc{ font-size:.85rem; color:var(--text-body); }
+  .cs-bk__meta{ display:flex; gap:6px; align-items:center; margin-top:5px; flex-wrap:wrap; }
+  .cs-bk__url{ font-family:var(--font-mono); font-size:10.5px; color:var(--text-muted); word-break:break-all; }
+  .cs-bk__need{ font-family:var(--font-sans); font-size:.63rem; font-weight:700; padding:1px 6px; border-radius:3px; border:1px solid; }
+  .cs-bk__need--A{ color:#4f6f63; border-color:#bcd1ca; background:#e4ece8; }
+  .cs-bk__need--B{ color:#a64a2c; border-color:#ecd2c6; background:#f3e3db; }
+</style>

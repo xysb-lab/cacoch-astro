@@ -1,0 +1,45 @@
+---
+interface Props {
+  title?: string;
+  sub?: string;
+  rows?: Array<{
+    lbl: string;
+    sub?: string;
+    v: string;
+    c: string;
+    trend?: 'up' | 'down' | 'flat';
+  }>;
+  className?: string;
+}
+
+const { title, sub, rows = [], className = "", ...rest } = Astro.props;
+const containerClass = ["cs-stc", className].filter(Boolean).join(" ");
+---
+
+<div class={containerClass} {...rest}>
+  {title ? <div class="cs-stc__title">{title}</div> : null}
+  {sub ? <div class="cs-stc__sub">{sub}</div> : null}
+  <div class="cs-stc__rows">
+    {rows.map((r, i) => (
+      <div class="cs-stc__row">
+        <span class="cs-stc__lbl">{r.lbl}{r.sub ? <small>{r.sub}</small> : null}</span>
+        <span class="cs-stc__v">{r.v}</span>
+        <span class={`cs-stc__c cs-stc__c--${r.trend || "flat"}`}>{r.c}</span>
+      </div>
+    ))}
+  </div>
+</div>
+
+<style>
+  .cs-stc{ display:flex; flex-direction:column; gap:6px; background:var(--surface-card,#fff); border:1px solid var(--card-bd,#e8e1d4); border-radius:14px; padding:15px 16px; box-shadow:var(--shadow-sm); }
+  .cs-stc__title{ font-family:var(--font-serif); font-weight:600; font-size:1.04rem; color:var(--text-strong); line-height:1.3; }
+  .cs-stc__sub{ font-family:var(--font-mono); font-size:.7rem; color:var(--text-muted); }
+  .cs-stc__rows{ display:flex; flex-direction:column; margin-top:4px; }
+  .cs-stc__row{ display:grid; grid-template-columns:1fr auto auto; gap:10px; align-items:baseline; padding:7px 0; border-top:1px solid var(--border-hair,#9a938726); }
+  .cs-stc__row:first-child{ border-top:0; }
+  .cs-stc__lbl{ font-family:var(--font-sans); font-size:.86rem; color:var(--text-body); }
+  .cs-stc__lbl small{ display:block; font-family:var(--font-mono); font-size:.62rem; color:var(--text-muted); margin-top:1px; }
+  .cs-stc__v{ font-family:var(--font-mono); font-size:.92rem; color:var(--text-strong); font-weight:700; }
+  .cs-stc__c{ font-family:var(--font-mono); font-size:.82rem; font-weight:700; }
+  .cs-stc__c--up{ color:#a64a2c; } .cs-stc__c--down{ color:#3c6149; } .cs-stc__c--flat{ color:#4a6b7a; }
+</style>

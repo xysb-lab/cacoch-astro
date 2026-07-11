@@ -1,0 +1,64 @@
+---
+interface Props {
+  headers?: string[];
+  rows?: any[][];
+  mode?: "corr" | "signif";
+  className?: string;
+  [key: string]: any;
+}
+
+const { headers = [], rows = [], mode = "corr", className = "", ...rest } = Astro.props;
+
+const combinedClassName = ["cs-hm", className].filter(Boolean).join(" ");
+
+function cls(v: any, mode: string) {
+  if (mode === "signif") return v < 0.01 ? "p3" : v < 0.05 ? "p2" : v < 0.10 ? "p1" : "z";
+  if (v >= 0.7) return "p3";
+  if (v >= 0.4) return "p2";
+  if (v >= 0.15) return "p1";
+  if (v <= -0.7) return "n3";
+  if (v <= -0.4) return "n2";
+  if (v <= -0.15) return "n1";
+  return "z";
+}
+
+function fmt(v: any, mode: string) {
+  if (mode === "signif") return v < 0.01 ? "***" : v < 0.05 ? "**" : v < 0.10 ? "*" : "n.s.";
+  return (v < 0 ? "−" : "") + Math.abs(v).toFixed(2);
+}
+---
+
+<div class={combinedClassName} {...rest}>
+  <table>
+    <thead>
+      <tr>
+        <th></th>
+        {headers.map((h: string) => <th>{h}</th>)}
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map((row: any[]) => (
+        <tr>
+          <td>{row[0]}</td>
+          {row.slice(1).map((v: any) => (
+            <td class={cls(v, mode)}>{fmt(v, mode)}</td>
+          ))}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+
+<style>
+  .cs-hm{ width:100%; overflow-x:auto; }
+  .cs-hm table{ border-collapse:collapse; width:100%; font-family:var(--font-mono); font-size:.7rem; }
+  .cs-hm th{ padding:4px; font-weight:600; color:var(--text-dim,#9a948a); font-size:.62rem; text-align:center; border-bottom:1px solid var(--border-soft,#e0d8c9); }
+  .cs-hm th:first-child{ text-align:right; padding-right:6px; }
+  .cs-hm td{ padding:5px 3px; text-align:center; border-radius:3px; font-weight:700; font-size:.68rem; color:var(--text-body,#3d3a35); }
+  .cs-hm td:first-child{ color:var(--text-muted); font-weight:500; text-align:right; padding-right:6px; font-family:var(--font-sans); }
+  .cs-hm .p3{ background:#e6c9b8; color:#7a3a20; } .cs-hm .p2{ background:#eed8c9; color:#8a4a2a; } .cs-hm .p1{ background:#f4e7dc; }
+  .cs-hm .z{ background:#eeede7; color:var(--text-dim,#9a948a); }
+  .cs-hm .n1{ background:#dde7e0; } .cs-hm .n2{ background:#c6d8cc; color:#2c4a38; } .cs-hm .n3{ background:#aecbb8; color:#234032; }
+  [data-theme="dark"] .cs-hm .p3{ background:#5a3320; color:#e6c9b8; } [data-theme="dark"] .cs-hm .p2{ background:#46291a; } [data-theme="dark"] .cs-hm .p1{ background:#332016; }
+  [data-theme="dark"] .cs-hm .z{ background:#242a26; } [data-theme="dark"] .cs-hm .n1{ background:#22302a; } [data-theme="dark"] .cs-hm .n2{ background:#2c4034; color:#aecbb8; } [data-theme="dark"] .cs-hm .n3{ background:#37503f; color:#cfe3d6; }
+</style>

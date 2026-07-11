@@ -1,0 +1,74 @@
+---
+interface Props {
+  title: string;
+  tags?: Array<{ kind?: string; label: string }>;
+  accent?: 'clay' | 'green' | 'down';
+  points?: string[];
+  more?: string;
+  className?: string;
+}
+
+const {
+  title,
+  tags = [],
+  accent = 'clay',
+  points = [],
+  more = '',
+  className = '',
+} = Astro.props;
+
+const toneClass = `cs-note--${accent}`;
+
+let moreOpen = false;
+---
+
+<div class={['cs-note', toneClass, className].filter(Boolean).join(' ')}>
+  <div class="cs-note__t">
+    {title}
+    {tags.map((t) => <span class={`cs-note__tag cs-note__tag--${t.kind || 'overall'}`}>{t.label}</span>)}
+  </div>
+  <div class="cs-note__body">
+    <slot />
+  </div>
+  {points.length ? (
+    <div class="cs-note__kps">
+      {points.map((p) => <span class="cs-note__kp">{p}</span>)}
+    </div>
+  ) : null}
+  {more ? (
+    <fragment>
+      <span class={`cs-note__more ${moreOpen ? 'open' : ''}`} data-more-toggle>
+        <span class="ar">▶</span> {moreOpen ? '收起' : 'More'}
+      </span>
+      {moreOpen ? <div class="cs-note__mc">{more}</div> : null}
+    </fragment>
+  ) : null}
+</div>
+
+<script>
+  const moreToggle = document.querySelector('[data-more-toggle]');
+  if (moreToggle) {
+    moreToggle.addEventListener('click', () => {
+      moreToggle.classList.toggle('open');
+      const mc = document.querySelector('.cs-note__mc');
+      if (mc) mc.remove();
+    });
+  }
+</script>
+
+<style>
+  .cs-note{ margin-top:11px; padding:12px; background:var(--bg-panel,#f0eee6); border-radius:8px; border-left:3px solid var(--_ac,#d97757); }
+  .cs-note__t{ font-family:var(--font-sans); font-size:.72rem; font-weight:700; color:var(--_ac-deep,#a64a2c); text-transform:uppercase; letter-spacing:.04em; margin-bottom:6px; display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+  .cs-note--clay{ --_ac:#d97757; --_ac-deep:#a64a2c; } .cs-note--green{ --_ac:#3c6149; --_ac-deep:#3c6149; } .cs-note--down{ --_ac:#a64a2c; --_ac-deep:#a64a2c; }
+  .cs-note__tag{ font-family:var(--font-sans); font-size:.6rem; font-weight:600; padding:1px 7px; border-radius:999px; text-transform:none; letter-spacing:0; }
+  .cs-note__tag--overall{ background:#d97757; color:#fff; } .cs-note__tag--nlm{ background:#3a7a7a; color:#fff; }
+  .cs-note__tag--pred{ background:#a64a2c; color:#fff; } .cs-note__tag--verify{ background:#3c6149; color:#fff; }
+  .cs-note__body{ font-size:.84rem; color:var(--text-strong); line-height:1.65; }
+  .cs-note__body p{ margin:0 0 6px; } .cs-note__body strong{ color:var(--text-strong); }
+  .cs-note__kps{ display:flex; flex-wrap:wrap; gap:6px; margin:7px 0; }
+  .cs-note__kp{ background:var(--surface-card,#fff); border:1px solid var(--border-soft,#e0d8c9); border-radius:6px; padding:5px 9px; font-size:.74rem; display:flex; align-items:center; gap:5px; color:var(--text-body); }
+  .cs-note__more{ font-family:var(--font-sans); font-size:.74rem; color:var(--_ac-deep,#a64a2c); cursor:pointer; font-weight:600; display:inline-flex; align-items:center; gap:5px; user-select:none; }
+  .cs-note__more:hover{ text-decoration:underline; }
+  .cs-note__more .ar{ transition:transform .16s; } .cs-note__more.open .ar{ transform:rotate(90deg); }
+  .cs-note__mc{ margin-top:7px; padding-top:7px; border-top:1px solid var(--border-soft,#e0d8c9); font-size:.8rem; color:var(--text-muted); line-height:1.7; }
+</style>

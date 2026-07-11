@@ -19,6 +19,11 @@ const { items } = Astro.props;
       <div class="cl-lifecycle-dot"></div>
       <div class="cl-lifecycle-body">
         <div class="cl-lifecycle-title">{item.title}</div>
+        {item.status && (
+          <span class={`cl-lifecycle-status cl-lifecycle-status-${item.status}`}>
+            {item.status === 'done' ? '✓ 已完成' : item.status === 'active' ? '▶ 進行中' : '○ 待處理'}
+          </span>
+        )}
         <div class="cl-lifecycle-desc">{item.desc}</div>
         {item.tags && (
           <div class="cl-lifecycle-tags">
@@ -50,6 +55,7 @@ const { items } = Astro.props;
     padding: 0 0 20px 28px;
   }
   .cl-lifecycle-item:last-child { padding-bottom: 0; }
+  
   .cl-lifecycle-dot {
     position: absolute;
     left: 0;
@@ -60,22 +66,68 @@ const { items } = Astro.props;
     background: var(--cactus-deep, #4f6f63);
     border: 3px solid var(--white, #fff);
     box-shadow: 0 0 0 2px var(--cactus-deep, #4f6f63);
+    z-index: 1;
   }
+
+  /* Done: Filled dot with white checkmark */
+  .cl-lifecycle-done .cl-lifecycle-dot {
+    background: var(--cactus-deep, #4f6f63);
+    box-shadow: 0 0 0 2px var(--cactus-deep, #4f6f63);
+  }
+  .cl-lifecycle-done .cl-lifecycle-dot::after {
+    content: '✓';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  /* Active: Filled dot with center ring */
   .cl-lifecycle-active .cl-lifecycle-dot {
     background: var(--clay, #d97757);
     box-shadow: 0 0 0 2px var(--clay, #d97757);
   }
+  .cl-lifecycle-active .cl-lifecycle-dot::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    border: 1.5px solid #fff;
+  }
+
+  /* Pending: Hollow ring dot */
   .cl-lifecycle-pending .cl-lifecycle-dot {
-    background: var(--ivory-2, #f0eee6);
+    background: transparent;
     box-shadow: 0 0 0 2px var(--line, #e0d8c9);
   }
+
   .cl-lifecycle-title {
     font-family: var(--sans, 'Hanken Grotesk', sans-serif);
     font-size: .88rem;
     font-weight: 700;
     color: var(--slate, #141413);
     margin-bottom: 2px;
+    display: inline-block;
   }
+  
+  .cl-lifecycle-status {
+    font-family: var(--sans, 'Hanken Grotesk', sans-serif);
+    font-size: .72rem;
+    font-weight: 600;
+    margin-left: 8px;
+  }
+  .cl-lifecycle-status-done { color: var(--cactus-deep, #4f6f63); }
+  .cl-lifecycle-status-active { color: var(--clay, #d97757); }
+  .cl-lifecycle-status-pending { color: var(--slate-3, #6b655c); }
+
   .cl-lifecycle-desc {
     font-size: .8rem;
     color: var(--slate-3, #6b655c);
